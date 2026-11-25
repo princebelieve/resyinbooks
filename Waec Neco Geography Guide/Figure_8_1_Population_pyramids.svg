@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500">
+<rect width="100%" height="100%" fill="#fff"/><style>text{font-family:Arial,sans-serif;fill:#172a3a}.title{font-size:20px;font-weight:bold}.lab{font-size:13px}.axis{stroke:#334;stroke-width:1}.grid{stroke:#ccd3db;stroke-width:1}.bar1{fill:#377eb8}.bar2{fill:#e07b39}</style>
+<text x="480" y="28" text-anchor="middle" class="title">Schematic age–sex population-pyramid profiles</text>
+<text x="480" y="484" text-anchor="middle" class="lab">Relative cohort width (conceptual; no measured values)</text>
+<text x="170" y="58" text-anchor="middle" class="title">Expansive</text><text x="480" y="58" text-anchor="middle" class="title">Near-stationary</text><text x="790" y="58" text-anchor="middle" class="title">Constrictive</text>
+<g class="grid"><path d="M90 90V442 M250 90V442 M400 90V442 M560 90V442 M710 90V442 M870 90V442"/></g>
+<g class="axis"><path d="M170 90V442 M480 90V442 M790 90V442"/></g>
+<g class="lab" text-anchor="middle"><text x="170" y="78">Male ← | → Female</text><text x="480" y="78">Male ← | → Female</text><text x="790" y="78">Male ← | → Female</text></g>
+<g class="lab" text-anchor="end"><text x="74" y="111">75+</text><text x="74" y="153">60–74</text><text x="74" y="195">45–59</text><text x="74" y="237">30–44</text><text x="74" y="279">15–29</text><text x="74" y="321">0–14</text></g>
+<g class="bar1"><rect x="145" y="95" width="15" height="28"/><rect x="136" y="137" width="24" height="28"/><rect x="124" y="179" width="36" height="28"/><rect x="112" y="221" width="48" height="28"/><rect x="98" y="263" width="62" height="28"/><rect x="86" y="305" width="74" height="28"/></g>
+<g class="bar2"><rect x="170" y="95" width="15" height="28"/><rect x="170" y="137" width="24" height="28"/><rect x="170" y="179" width="36" height="28"/><rect x="170" y="221" width="48" height="28"/><rect x="170" y="263" width="62" height="28"/><rect x="170" y="305" width="74" height="28"/></g>
+<g class="bar1"><rect x="465" y="95" width="25" height="28"/><rect x="454" y="137" width="36" height="28"/><rect x="447" y="179" width="43" height="28"/><rect x="444" y="221" width="46" height="28"/><rect x="442" y="263" width="48" height="28"/><rect x="440" y="305" width="50" height="28"/></g>
+<g class="bar2"><rect x="490" y="95" width="25" height="28"/><rect x="490" y="137" width="36" height="28"/><rect x="490" y="179" width="43" height="28"/><rect x="490" y="221" width="46" height="28"/><rect x="490" y="263" width="48" height="28"/><rect x="490" y="305" width="50" height="28"/></g>
+<g class="bar1"><rect x="778" y="95" width="37" height="28"/><rect x="768" y="137" width="47" height="28"/><rect x="752" y="179" width="63" height="28"/><rect x="741" y="221" width="74" height="28"/><rect x="746" y="263" width="69" height="28"/><rect x="754" y="305" width="61" height="28"/></g>
+<g class="bar2"><rect x="815" y="95" width="37" height="28"/><rect x="815" y="137" width="47" height="28"/><rect x="815" y="179" width="63" height="28"/><rect x="815" y="221" width="74" height="28"/><rect x="815" y="263" width="69" height="28"/><rect x="815" y="305" width="61" height="28"/></g>
+<text x="480" y="461" text-anchor="middle" class="lab">Profile shape summarises age structure; it does not identify a unique cause.</text>
+</svg>

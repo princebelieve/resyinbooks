@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440">
+<rect width="100%" height="100%" fill="#fff"/><style>text{font-family:Arial,sans-serif;fill:#183044}.title{font-size:22px;font-weight:bold}.head{font-size:16px;font-weight:bold}.lab{font-size:13px}.box{stroke:#506676;stroke-width:2;rx:14}.arrow{stroke:#587487;stroke-width:3;fill:none;marker-end:url(#m)}.loop{stroke:#548267;stroke-width:3;fill:none;stroke-dasharray:7 5;marker-end:url(#g)}</style><defs><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L0 6L9 3z" fill="#587487"/></marker><marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L0 6L9 3z" fill="#548267"/></marker></defs>
+<text x="480" y="32" text-anchor="middle" class="title">Resource use requires monitoring and management</text>
+<rect class="box" x="45" y="120" width="175" height="92" fill="#e5f0dc"/><text x="132" y="157" text-anchor="middle" class="head">Assess</text><text x="132" y="183" text-anchor="middle" class="lab">Location • stock • users</text>
+<rect class="box" x="285" y="120" width="175" height="92" fill="#f4e8d1"/><text x="372" y="157" text-anchor="middle" class="head">Use or capture</text><text x="372" y="183" text-anchor="middle" class="lab">Extract • harvest • convert</text>
+<rect class="box" x="525" y="120" width="175" height="92" fill="#dcecf4"/><text x="612" y="157" text-anchor="middle" class="head">Distribute</text><text x="612" y="183" text-anchor="middle" class="lab">Process • transport</text>
+<rect class="box" x="765" y="120" width="150" height="92" fill="#efe0ef"/><text x="840" y="157" text-anchor="middle" class="head">Use</text><text x="840" y="183" text-anchor="middle" class="lab">Consume • provide</text>
+<path class="arrow" d="M220 166H277"/><path class="arrow" d="M460 166H517"/><path class="arrow" d="M700 166H757"/>
+<rect class="box" x="300" y="285" width="360" height="92" fill="#e4efe8"/><text x="480" y="320" text-anchor="middle" class="head">Manage, monitor and restore</text><text x="480" y="347" text-anchor="middle" class="lab">Efficiency • safeguards • rehabilitation • fair access</text>
+<path class="loop" d="M820 212C820 310 690 330 668 330"/><path class="loop" d="M300 330C190 330 130 276 130 220"/>
+<text x="480" y="414" text-anchor="middle" class="lab">Some stocks can regenerate; finite geological resources cannot be restored after extraction.</text>
+</svg>

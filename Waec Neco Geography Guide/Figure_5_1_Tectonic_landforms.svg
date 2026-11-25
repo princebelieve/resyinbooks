@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">Fold, fault-block and volcanic landforms</title>
+  <desc id="desc">Three labelled schematic cross-sections show folded rock strata, normal faults with raised and down-dropped blocks, and a volcanic cone with a vent, crater and lava flow.</desc>
+  <defs><style>.panel{fill:#fbfdff;stroke:#c3d1dd;stroke-width:2}.head{font:700 25px Arial,sans-serif;fill:#10283f;text-anchor:middle}.lab{font:18px Arial,sans-serif;fill:#1a344a;text-anchor:middle}.rock{fill:none;stroke-width:5}.lead{stroke:#334e68;stroke-width:2.5;fill:none}.land{fill:#d6e4c5;stroke:#45613a;stroke-width:3}</style></defs>
+  <rect width="1200" height="640" fill="#fff"/>
+  <text x="600" y="45" class="head" style="font-size:31px">Different internal processes create different landforms</text>
+  <rect x="30" y="80" width="355" height="500" rx="18" class="panel"/><rect x="422" y="80" width="355" height="500" rx="18" class="panel"/><rect x="814" y="80" width="355" height="500" rx="18" class="panel"/>
+  <text x="207" y="122" class="head">Folding</text>
+  <path d="M55 360 C100 360 112 255 205 255 C296 255 305 360 360 360" class="rock" stroke="#527c9d"/>
+  <path d="M55 395 C105 395 125 290 205 290 C285 290 310 395 360 395" class="rock" stroke="#9b6945"/>
+  <path d="M55 430 C110 430 135 325 205 325 C275 325 305 430 360 430" class="rock" stroke="#6c8e58"/>
+  <text x="207" y="205" class="lab">Compression bends strata</text>
+  <line x1="205" y1="220" x2="205" y2="246" class="lead"/><text x="115" y="475" class="lab">anticline</text><line x1="135" y1="458" x2="160" y2="371" class="lead"/>
+  <text x="291" y="475" class="lab">syncline</text><line x1="286" y1="455" x2="268" y2="358" class="lead"/>
+  <text x="207" y="535" class="lab">Folded mountain belts may form</text>
+  <text x="599" y="122" class="head">Faulting</text>
+  <path d="M450 365 L540 365 L587 435 L587 470 L450 470 Z" fill="#e4d0ae" stroke="#806144" stroke-width="3"/>
+  <path d="M587 435 L634 365 L748 365 L748 470 L587 470 Z" fill="#d3c0a1" stroke="#806144" stroke-width="3"/>
+  <path d="M450 395 L560 395 L610 465 L748 395" fill="none" stroke="#527c9d" stroke-width="5"/>
+  <path d="M450 430 L575 430 L620 500 L748 430" fill="none" stroke="#6c8e58" stroke-width="5"/>
+  <line x1="535" y1="330" x2="605" y2="470" stroke="#8e342b" stroke-width="4" stroke-dasharray="9 6"/>
+  <line x1="660" y1="330" x2="592" y2="470" stroke="#8e342b" stroke-width="4" stroke-dasharray="9 6"/>
+  <text x="599" y="205" class="lab">Crust fractures and blocks shift</text>
+  <text x="505" y="520" class="lab">raised block</text><text x="679" y="520" class="lab">down-dropped block</text>
+  <text x="599" y="554" class="lab">Faults may form scarps and rift valleys</text>
+  <text x="991" y="122" class="head">Volcanism</text>
+  <path d="M840 470 L873 420 L909 380 L946 280 L980 195 L1005 280 L1042 380 L1080 420 L1140 470 Z" class="land"/>
+  <path d="M971 214 Q990 234 1012 214" fill="none" stroke="#8d5438" stroke-width="7"/>
+  <path d="M988 223 L988 410 Q995 430 1002 410 L1002 223" fill="#db7e4b" stroke="#9d4b2a" stroke-width="3"/>
+  <path d="M1015 278 C1050 309 1077 330 1125 336" fill="none" stroke="#d85d3c" stroke-width="8"/>
+  <text x="991" y="180" class="lab">crater</text><line x1="991" y1="185" x2="994" y2="209" class="lead"/>
+  <text x="1085" y="280" class="lab">lava flow</text><line x1="1085" y1="289" x2="1070" y2="320" class="lead"/>
+  <text x="991" y="435" class="lab">vent</text><line x1="991" y1="420" x2="995" y2="400" class="lead"/>
+  <text x="991" y="535" class="lab">Eruptions build cones and lava fields</text>
+  <text x="600" y="617" class="lab">Schematic cross-sections; shapes and relative sizes are simplified.</text>
+</svg>

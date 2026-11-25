@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430">
+<rect width="100%" height="100%" fill="#fff"/><style>text{font-family:Arial,sans-serif;fill:#183044}.title{font-size:22px;font-weight:bold}.head{font-size:17px;font-weight:bold}.txt{font-size:14px}.box{stroke:#445b6b;stroke-width:2;rx:12}.arrow{stroke:#4c7186;stroke-width:3;fill:none;marker-end:url(#m)}</style><defs><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L0 6L9 3z" fill="#4c7186"/></marker></defs>
+<text x="480" y="32" text-anchor="middle" class="title">Trade and tourism connect places through flows</text>
+<text x="480" y="77" text-anchor="middle" class="head">Merchandise trade</text>
+<rect class="box" x="55" y="100" width="200" height="82" fill="#e7f0dc"/><text x="155" y="132" text-anchor="middle" class="head">Producer</text><text x="155" y="157" text-anchor="middle" class="txt">Farm • factory</text>
+<rect class="box" x="380" y="100" width="200" height="82" fill="#dcecf4"/><text x="480" y="132" text-anchor="middle" class="head">Transport node</text><text x="480" y="157" text-anchor="middle" class="txt">Road • port • border</text>
+<rect class="box" x="705" y="100" width="200" height="82" fill="#f6e8cd"/><text x="805" y="132" text-anchor="middle" class="head">Market</text><text x="805" y="157" text-anchor="middle" class="txt">Retailer • consumer</text>
+<path class="arrow" d="M255 141H372"/><path class="arrow" d="M580 141H697"/><text x="317" y="125" text-anchor="middle" class="txt">Goods</text><text x="642" y="125" text-anchor="middle" class="txt">Goods</text>
+<path class="arrow" d="M700 168H260"/><text x="480" y="204" text-anchor="middle" class="txt">Payments and market information flow back</text>
+<text x="480" y="250" text-anchor="middle" class="head">Tourism service flow</text>
+<rect class="box" x="100" y="277" width="270" height="82" fill="#e5e2f1"/><text x="235" y="309" text-anchor="middle" class="head">Visitor origin</text><text x="235" y="334" text-anchor="middle" class="txt">Travel • booking • spending</text>
+<rect class="box" x="590" y="277" width="270" height="82" fill="#d9eee9"/><text x="725" y="309" text-anchor="middle" class="head">Destination community</text><text x="725" y="334" text-anchor="middle" class="txt">Attraction • jobs • services</text>
+<path class="arrow" d="M370 318H582"/><text x="480" y="303" text-anchor="middle" class="txt">Visitors and spending</text>
+<path class="arrow" d="M590 344H378"/><text x="480" y="379" text-anchor="middle" class="txt">Benefits and costs depend on access, management and local participation</text>
+<text x="480" y="412" text-anchor="middle" class="txt">Conceptual illustration; no measured flow volumes are shown.</text>
+</svg>

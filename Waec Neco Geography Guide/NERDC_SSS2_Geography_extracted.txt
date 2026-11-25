@@ -1,0 +1,2864 @@
+\n--- PAGE 1 ---\ni 
+ 
+ 
+ 
+ 
+\n\n--- PAGE 2 ---\ni 
+ 
+ 
+\n\n--- PAGE 3 ---\nii 
+Federal Ministry of Education 
+ 
+NEW REVISED SENIOR SECONDARY EDUCATION CURRICULUM 
+GEOGRAPHY SSS 2 
+ 
+© September 2025 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+\n\n--- PAGE 4 ---\niii 
+ 
+Nigerian Educational Research and  Development Council (NERDC)
+Headquarters: Lokoja-Kaduna Road, Sheda, PMB 91, Abuja, Nigeria
+Phone: (09) 8822202, 8822204, Fax (09) 8821047
+\n\n--- PAGE 5 ---\niv 
+FOREWORD 
+Since Nigeria’s return to democracy over two decades ago, successive 
+administrations have laid emphasis on rejuvenating the education 
+sector for functionality, socioeconomic turnaround, and over all 
+national development. This is evident in the various national 
+development plans, policy frameworks and management strategies 
+that have been put in place to address issues pertaining to education. 
+The overriding objective of these plans, programmes and policies, 
+which are well-laid out, is to reform the education system and ensure 
+that the target beneficiaries are well-equipped with the requisite skills 
+and capabilities for positive impact on society. However, critical 
+stakeholders, particularly employers of labour, have expressed 
+concerns about the skill set possessed by many products of the 
+system. There have also been concerns raised about whether 
+individuals who have undergone our educational system are 
+adequately prepared for effective living in the rapidly evolving context 
+of the 21st century. There is also the observed learning poverty in the 
+system characterized by lack of foundational literacy and numeracy 
+skills among a high percentage of learners at the basic education 
+level. 
+Consequently, at various educational and economic development fora 
+and discourses, there have been consistent calls for a total reform of 
+the education system for optimal performance. Addressing these and 
+other issues, and meet the demands of Nigerians, therefore, informed 
+the definitive education development pathway of the Renewed Hope 
+Agenda of President Bola Ahmed Tinubu, GCFR. The agenda is clear 
+on the need to develop and implement a modern standard curriculum 
+for the Nigeria education sector. The substance of the agenda is 
+further amplified in the Ministerial Deliverables for the Federal Ministry 
+of Education, which mandates, among others, a rapid review of the 
+educational curriculum across all levels of education to align with skills 
+needed in the labour market.  
+Pursuant to these, we came up with several reform initiatives and 
+well-defined plans for the education sector including the Nigerian 
+Education Sector Renewal Initiative (NESRI). These initiatives clarify 
+our plans and strategic framework for the actualization of Mr. 
+President’s agenda for the education sector. They encapsulate, inter 
+alia, development of learning contents that will lead to the acquisition 
+of functional knowledge, skills, and competencies. Curriculum 
+renewal is a major action point for the realization and achievement of 
+the goals and objectives of these initiatives. Our vision in this regard 
+is to reform the school curriculum, beginning from the foundational 
+level, to adequately prepare our learners for the 21st century world.  
+The learner preparation, in this context, is broad-based covering 
+science, technology, engineering, mathematics, medicine, and value 
+reorientation. This will include building foundational skills in literacy 
+and numeracy, digital skills development, citizenship and global 
+awareness, entrepreneurial competence, and environmental literacy. 
+We are delighted to state that the New Revised Basic Education 
+Curriculum (BEC) has adequately covered these issues. The 
+curriculum is founded on the key pillar of preservation of our national 
+values and heritage even as we strive to produce youths with global 
+competitive advantages. The outcome and competency-based 
+approach and enhanced delivery framework adopted in the design 
+and development of this new curriculum is to expose our learners to 
+a wide range, but interconnected, skill set and knowledge consistent 
+with the demands of life in the 21st century.  
+We shall therefore pursue, aggressively, its implementation through 
+massive teacher training and orientation, provision of requisite 
+resources and deployment of competent school quality assurance 
+officers. We shall also invigorate and sustain the implementation 
+process through collaborative efforts with the states, communities, 
+civil society groups, and our development partners.  
+We are aware that the development of the curriculum followed 
+various stages, best practices, and broadened engagement of a range 
+\n\n--- PAGE 6 ---\nv 
+of stakeholders, learners, parents, education administrators, expert 
+and professional bodies, and development partners. We commend 
+the efforts of the Nigerian Educational Research and Development 
+Council (NERDC) for the excellent coordination of the processes and 
+technical inputs in the design of this new curriculum. We also 
+commend all the critical stakeholders, members of the academia, 
+teachers, community leaders, policy makers, parents and learners 
+who participated at various stages of the development process.  
+It is our hope that the States, relevant agencies, and all stakeholders 
+across the country will ensure effective implementation based on set 
+out strategic  plan to accelerate the achievement of our desired result. 
+ 
+Dr Tunji Maruf Alausa  
+ 
+ 
+ 
+ 
+ 
+         Professor Suwaiba Said Ahmad  
+Honourable Minister of Education 
+ 
+ 
+ 
+                     Honourable Minister of State for Education  
+ 
+ 
+ 
+\n\n--- PAGE 7 ---\nii 
+PREFACE  
+Education, no doubt, plays important role as the foremost effective 
+channel and instrument for providing solid bases, building blocks, and 
+appropriate mechanisms for economic, political, social, cultural, and overall 
+nation’s development. The current reforms process in the education sector, 
+anchored on the Renewed Hope Agenda of the current administration, 
+is strategic in the effort to place Nigeria on the right track for economic 
+emancipation, human capital development, and social transformation.  
+To attain all the lofty values of socioeconomic development and 
+reconstruction enshrined in the reform initiatives as well as those 
+contained in global agenda, including the education 2030 agenda 
+encapsulated in the Sustainable Development Goals (SDGs), there was the 
+need to prioritise curriculum reform across all the levels of education. 
+Thus, one of the Presidential mandates for the Federal Ministry of 
+Education as exemplified in the Ministerial Deliverables is to achieve a rapid 
+review of the educational curriculum across all levels of education to 
+ensure alignment with skills needed in the labour market. Furthermore, 
+since the introduction of the revised Basic Education Curriculum (BEC) in 
+2014, the world has witnessed tremendous transformation shaped by the 
+revolutionary and evolutionary force of Information Communication 
+Technology (ICT). There have also been emerging and prevailing issues in 
+health, energy, sports, values, and all other aspects of human existence.  
+The issues highlighted above provided basis for the review of the 9-Year 
+Basic Education Curriculum. This is further strengthened by an overriding 
+vision to produce learners with functional, transferable, technological, 
+vocational and entrepreneurial skills. These skills are needed for the 
+country’s economic development and individual fulfilment in a competitive 
+globalized environment. Thus, the philosophy of the new 9-Year BEC is 
+premised on social change, sustainable broad-based economic and 
+national development through the acquisition of necessary skills, 
+competencies and values.  
+The review, which was anchored on the outcome and competency-based 
+curriculum framework, commenced with series of stakeholders’ 
+engagements including the learners. The stakeholders’ engagements 
+culminated in hosting of the National Stakeholders’ Dialogue and High-
+Level Policy Committee (HLPC) meeting under the leadership of the 
+Honourable Ministers of Education. The HLPC considered and approved a 
+new curriculum structure with the benchmarks and standards that 
+emerged from the stakeholders’ engagements and the nationwide needs 
+assessment conducted by NERDC. The new structure which is driven by 
+the Renewed Hope Agenda of Mr. President and the Ministerial Strategic 
+Plan the Nigerian Education Sector Renewal Initiative (NESRI) also drew 
+from the globally agreed goals.  
+One outstanding feature of the new curriculum structure is that it brought 
+about the realignment of the subject listing leading to a reduction in 
+number of subjects learners are offered across the class levels. This 
+enabled the removal of redundant concepts, effective integration of related 
+concepts and skills thereby eliminating the old approach to composite 
+subjects. The new structure also created opportunity for the full 
+introduction vocational and entrepreneurship studies at the junior 
+secondary school level.  
+The broad goal of the new curriculum, as derived from the new structure, 
+is to inculcate in learners’ critical and foundational skills and competencies 
+for citizenship, social orientation, national productivity and life-long 
+learning. Specifically, the curriculum is targeted at developing in learners: 
+ generic social skills as well as specialised cognitive, vocational and 
+entrepreneurial skills; 
+ the consciousness of our national values; 
+ life-long learning; and 
+ talent and skills for self-discovery and societal development. 
+Within the framework of these specific targets, generic level-specific 
+outcomes were formulated across the class levels. At the primary 
+\n\n--- PAGE 8 ---\niii 
+education level, the curriculum has been designed to help learners exhibit 
+foundational knowledge, skills and competencies for: 
+1. reading, writing and language development; 
+2. the acquisition of subject matter knowledge and digital 
+competencies;  
+3. technological, vocational and entrepreneurial trades practices;  
+4. problem-solving and creativity capabilities for continuing and life-
+long learning; as well as 
+5. emotional intelligence, social values, interpersonal, leadership and 
+soft skills for character development and citizenship. 
+At the Junior Secondary Schools level, the curriculum is geared towards:  
+6. the acquisition of subject matter knowledge and competencies for 
+further education at the senior secondary level; 
+7. technological, vocational and entrepreneurship practices and 
+training; 
+8. the inculcation of social values, soft skills for active and effective 
+citizenship; as well as 
+9. talent discovery and development. 
+These generic outcomes provided the basis upon which the themes and 
+specific learning outcomes were developed. The curriculum contents are 
+therefore organized around the specific learning outcomes spread across 
+the thematic areas. The outcomes place clear expectations on the teaching 
+and learning process with emphasis on what the learners can do after 
+undergoing an instructional period. They also inform the teachers, parents, 
+examination bodies and policy makers what knowledge, skills and 
+competencies the learners are expected to demonstrate at every given 
+time in the instructional process. There are also competencies that the 
+learners are expected to acquire and exhibit after being exposed to a series 
+of learning experiences under a given topic. These competencies are not 
+subject specific but transversal and therefore can be acquired and applied 
+across all topics in the teaching and learning process. These competencies 
+prepare the learners for meaningful living in all circumstances and across 
+geographical divides.  
+These generic outcomes provided the basis upon which the themes and 
+specific learning outcomes were developed. The curriculum contents are 
+therefore organized around the specific learning outcomes spread across 
+each thematic area. The outcomes place clear expectations on the 
+teaching and learning process. The stated outcomes emphasize what the 
+learners can do after undergoing an instructional period. They also inform 
+the teachers, parents, examination bodies and policy makers what 
+knowledge, skills and competencies the learners are expected to 
+demonstrate at every given time in the educational process. 
+There are also competencies that the learners are expected to acquire and 
+exhibit after being exposed to a series of learning experiences pertaining 
+to various contents. These competencies are not subject specific but 
+transversal and therefore can be acquired and applied across all topics in 
+the teaching and learning process. These competencies prepare the 
+learners for meaningful living in all circumstances and across geographical 
+divides.   
+The New Revised Basic Education Curriculum (BEC) is learner-centric and 
+has integrated critical national and global issues as means of developing 
+abilities and nurturing creative skills and other valuable skills in the 
+learners. Furthermore, the teaching and learning of emerging issues like; 
+Climate change, Artificial Intelligence (AI), biosafety, security, robotic, 
+peace education, blue and green curriculum have been fully embedded 
+into the curriculum. The introduction of these emerging issues and other 
+core elements of learning was based on the BEC fundamental principles of 
+interdisciplinary learning, ethical and social responsibility, resilience and 
+inclusivity. It also embodied aspects of the 21st Century Skills including 
+critical thinking, problem solving, information literacy and digital skills, 
+communication and collaboration, global citizenship and cultural 
+awareness, creativity and innovation. Moreover, it captured issues of 
+entrepreneurship, environmental and sustainability education and financial 
+\n\n--- PAGE 9 ---\niv 
+literacy. These issues and aspects were covered in the curriculum based 
+on systematic curriculum design process and standards that prevented 
+content overload. 
+The curriculum review process followed the established process of 
+NERDC’s curriculum and material development, namely: 
+i. Pre-design processes (including needs assessment, stakeholder 
+dialogue, and setting standards ) 
+ii. Planning which involves concepts/strategy formulation, 
+iii. Writing/review/design which involves the design and drafting of the 
+curriculum, 
+iv. Critique workshop as well as 
+v. Editorial and finalization of the curriculum documents. 
+vi. Approval protocol 
+A wide spectrum of stakeholders including experts, subjects matter 
+specialists, teachers, teacher educators, policy makers, employers of 
+labour, parents, and learners participated at each of these stages. We 
+acknowledge the invaluable contributions of these stakeholders.  
+I acknowledge the efforts of the NERDC Staff who worked relentlessly to 
+ensure the successful completion of the development of the curriculum 
+within the scheduled period.  I would like to posthumously acknowledge 
+and appreciate my predecessor, the late Professor Ismail Junaidu, who 
+commenced the process for developing the new curriculum prior to his 
+demise on the 24th July 2024 while still in active service.  I extend my 
+profound gratitude to the Executive Secretary of the Universal Basic 
+Education Commission (UBEC) and the management team for financially 
+supporting the entire review process.  
+ I extend my sincere gratitude to the Honourable Minister of Education and 
+Honourable Minister of State for Education for their invaluable support and 
+visionary leadership in our endeavour to make education accessible to all 
+Nigerian children, regardless of their circumstances.   
+ 
+Professor Salisu Shehu  
+Executive Secretary, NERDC 
+ 
+ 
+\n\n--- PAGE 10 ---\nv 
+INTRODUCTION  
+The review of the Senior Secondary Education Curriculum (SSEC) was 
+undertaken in response to the overdue curriculum implementation cycle, 
+expansion of disciplinary knowledge, rapid technological advancement, 
+evolving policy directions, and emerging global best practices. These 
+contextual and developmental imperatives exert both broad and specific 
+influences on the structure, focus, and implementation of subject curricula. 
+In particular, they affect the underlying philosophy, methodological 
+approach, and the selection of objectives, learning outcomes, content, 
+delivery strategies, instructional resources, and evaluation mechanisms. 
+Following the new curriculum structure, apart from the core-compulsory 
+subjects, there are now three fields of study comprising Science, 
+Humanities and Business. Citizenship and Heritage Studies (CHS) 
+constitutes one of the Core and Compulsory Subjects. The curriculum is 
+designed to equip learners with foundational and advanced skills and 
+competencies relevant to the cultural and historical heritage, while 
+appreciating Nigeria’s diversity and cultivating in students the skills and 
+attitudes needed for ethical decision-making, leadership, and community 
+service. 
+The curriculum is designed to achieve the following general objectives: 
+1. To enable students to understand the meaning, principles, and values 
+of responsible citizenship and how these contribute to national unity, 
+peace, and development. 
+2. To develop in students a sense of national identity and pride in their 
+cultural and historical heritage, while appreciating Nigeria’s diversity 
+and shared destiny. 
+3. To equip students with knowledge of civic rights, duties, and 
+responsibilities necessary for active participation in democratic 
+governance and community development. 
+4. To foster respect for the rule of law, human rights, and social justice, 
+promoting tolerance, cooperation, and peaceful coexistence among 
+individuals and groups. 
+5. To cultivate in students the skills and attitudes needed for ethical 
+decision-making, leadership, and community service, thereby preparing 
+them for constructive roles in society. 
+The curriculum adopts a competency and outcome-based approach aimed 
+at developing practical and transferable skills for productive engagement 
+and lifelong learning. The competency framework clearly specifies 
+performance expectations, establishes core skills benchmarks and 
+promotes inclusivity in learning. It is explicitly practical and skill-oriented, 
+and results-driven. 
+Furthermore, the curriculum design follows a thematic, spiral, cyclical, and 
+concentric model, in which learning content is systematically sequenced, 
+reinforced, and progressively deepened across class levels to align with 
+students’ developmental stages and cognitive growth. The focus of 
+learning is therefore on demonstrable competencies—on what students 
+can do—making the curriculum student-centred, performative, and 
+achievement-oriented.  
+This implies that the teaching and learning process is expected to be 
+active, engaging and solely focused on the development of students’ 
+understanding of key concepts and the appropriate demonstration of 
+necessary skills and competencies. Through this, students not only acquire 
+conceptual knowledge but also and importantly, acquire the necessary 
+skills for functional living in society. Thus, the expectations on the students 
+go beyond classroom experiences to their everyday lives. 
+ 
+ 
+Overview of the content coverage  
+ 
+The table below provides an overview of the content coverage for the 
+ 
+New Revised SS 2 Geography Curriculum. 
+\n\n--- PAGE 11 ---\nvi 
+Class 
+level 
+Theme 
+Learning 
+outcome 
+Topic 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SS 2 
+ 
+ 
+Fieldwork and 
+Spatial Data 
+Analysis 
+Identify the 
+physical and human 
+features on the 
+topographical map 
+Physical and Cultural 
+Features 
+Representation of Relief 
+Forms 
+Nigeria’s 
+Resources and 
+Sustainable 
+Development 
+Discuss how 
+physical features 
+influence human 
+activities 
+Relief and Drainage of 
+Nigeria 
+Analyze how local 
+physical features 
+influence human 
+activities 
+Climate and vegetation 
+of Nigeria 
+Earth Systems 
+and 
+Environmental 
+Responsibility 
+Describe the 
+structures and 
+physical features of 
+the Earth 
+Components of the 
+Earth 
+Rocks 
+Mountains 
+Lowlands 
+Describe the 
+activities of rivers, 
+wind, and waves 
+that affect the 
+process of landform 
+development 
+Earth’s External 
+Processes and 
+Landform Development: 
+River Action. 
+Earth’s External 
+Processes and 
+Landform Development: 
+Wind Activities 
+Earth’s External 
+Processes and 
+Class 
+level 
+Theme 
+Learning 
+outcome 
+Topic 
+Landform Development: 
+Wave Action 
+Nigeria’s 
+Resources and 
+Sustainable 
+Development 
+Discuss the 
+economic 
+importance of 
+natural resources to 
+Nigeria’s 
+development 
+Crude Oil and Natural 
+Gas Resources of 
+Nigeria 
+Agricultural Resources 
+of Nigeria 
+Solid Minerals 
+Resources of Nigeria: 
+Tin, Coal, Gold, 
+Limestone, Iron Ore  
+Forest Resources of 
+Nigeria 
+Water Resources of 
+Nigeria: Rivers, Lakes 
+Fieldwork and 
+Spatial Data 
+Analysis 
+Discuss the 
+components and 
+basic functions of 
+Geographic 
+Information 
+Systems 
+Map Reduction and 
+Enlargement 
+Map Skills and 
+Geospatial 
+Technologies 
+Components of 
+Geographic Information 
+Systems (GIS) 
+Use GIS and 
+Remote Sensing to 
+address real-world 
+issues like urban 
+planning, disaster 
+response, or 
+resource mapping 
+Remote Sensing 
+ 
+\n\n--- PAGE 12 ---\nvii 
+ 
+Delivery Strategy 
+The effective implementation of this curriculum requires the following: 
+1. Adoption of student-centred instructional strategies that promote 
+active engagement, collaboration, and creativity. 
+2. Utilisation of diverse instructional resources, including digital tools and 
+practical equipment, to enhance experiential and applied learning. 
+3. Implementation of a lesson plan that integrates all essential elements 
+of the new curriculum.  
+4. Provision of curriculum copies to relevant teachers and school 
+administrators, with emphasis on consistent and effective use. 
+5. Organisation of periodic capacity-building workshops for teachers, 
+supervisors, and quality assurance officers to enhance curriculum 
+interpretation and implementation competence. 
+6. Alignment of assessment practices with the competency and outcome-
+based framework. 
+Effective implementation of this curriculum will generate far-reaching 
+benefits for Nigeria’s education system and the wider society. By equipping 
+students with relevant knowledge, practical skills and core competencies, 
+the curriculum will support the development of articulate, confident and 
+globally competitive citizens who would meaningfully contribute to 
+Nigeria’s socio-economic growth and development. 
+Overall, this curriculum provides a transformative learning framework that 
+transcends conventional classroom instruction to empower students with 
+knowledge, skills and attitudes for daily living in the 21st Century. 
+ 
+Dr. Chima Jonas Egbujuo 
+Head, Curriculum Development Centre 
+ 
+\n\n--- PAGE 13 ---\niii 
+TABLE OF CONTENTS 
+ 
+Page Number 
+Foreword  
+i 
+Preface  
+ii 
+Introduction  
+iii 
+Class level 
+Theme 
+Topic 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SS 2 
+ 
+ 
+Fieldwork and Spatial Data Analysis 
+Physical and Cultural Features 
+1 
+Representation of Relief Forms 
+2 
+Nigeria’s  Resources and Sustainable 
+Development 
+Relief and Drainage of Nigeria 
+3 
+Climate and vegetation of Nigeria 
+4 
+Earth Systems and Environmental 
+Responsibility 
+Components of the Earth 
+5 
+Rocks 
+6 
+Mountains 
+7 
+Lowlands 
+8 
+Earth’s External Processes and Landform Development: 
+River Action. 
+9 
+Earth’s External Processes and Landform Development: 
+Wind Activities 
+10 
+Earth’s External Processes and Landform Development: 
+Wave Action 
+11 
+Nigeria’s  Resources and Sustainable 
+Development 
+Crude Oil and Natural Gas Resources of Nigeria 
+12 
+Agricultural Resources of Nigeria 
+13 
+Solid Minerals Resources of Nigeria: Tin, Coal, Gold, 
+Limestone, Iron Ore  
+14 
+Forest Resources of Nigeria 
+15 
+Water Resources of Nigeria: Rivers, Lakes 
+16 
+Fieldwork and Spatial Data Analysis 
+Map Reduction and Enlargement 
+17 
+Map Skills and Geospatial Technologies 
+Components of Geographic Information Systems (GIS) 
+18 
+Remote Sensing 
+19 
+\n\n--- PAGE 14 ---\n1 
+GEOGRAPHY CURRICULUM SS 2 
+Theme: Fieldwork and Spatial Data Analysis 
+SS 2 
+Learning Outcome: Identify the physical and human features on the topographical map 
+Focal Competence: Using contour maps to identify physical and cultural features 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT 
+KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Physical and 
+Cultural 
+Features 
+Students should be able 
+to: 
+1. identify the types of 
+contour maps; 
+2. locate physical 
+features on a 
+contour map; 
+3. locate cultural 
+features on a 
+contour map. 
+ 
+ 
+Knowledge 
+1. Types of Contour 
+maps: 
+ Large-scale map 
+ Small-scale 
+2. Physical features: 
+ Ridges 
+ Spurs 
+ Valleys 
+ Hills 
+ Plateaux 
+ Mountains 
+ Rivers etc. 
+3. Cultural features: 
+ Roads 
+ Settlements 
+ Schools 
+ Communication 
+lines 
+ Market etc. 
+Skills 
+Identifying and locating 
+features on a contour 
+map 
+Research and 
+problem-solving as 
+students explain 
+phenomena based on 
+findings from 
+information gathered 
+or provided while 
+taking turns at various 
+types of contour map 
+stations and identifying 
+the type of map at 
+each station. 
+Critical thinking as 
+students weigh up 
+evidence and make 
+appropriate decisions 
+based on experience 
+and relevant learning 
+while locating cultural 
+features on the 
+contour and 
+topographical maps.  
+Students are guided to: 
+1. Set up stations in the 
+classroom with 
+various types of 
+contour maps and 
+take turns to identify 
+the type of map at 
+each station. 
+2. In pairs, use contour 
+maps to identify the 
+shapes of physical 
+features. 
+3. Use map legends to 
+locate cultural 
+features on the 
+contour and 
+topographical maps 
+in pairs. 
+ Contour maps 
+ Topographical maps 
+ Multimedia 
+ Pencils 
+ Colour marker 
+ Stickers 
+ 
+Students to: 
+1. identify types of 
+contour maps; 
+2. describe physical 
+features on the 
+contour map; 
+3. locate cultural 
+features on the 
+contour map.  
+ 
+ 
+\n\n--- PAGE 15 ---\n2 
+Theme: Fieldwork and Spatial Data Analysis                                                                                                                                            SS 2 
+Learning Outcome: Identify the physical and human features on the topographical map 
+Focal Competence: Representing physical features on topographical maps 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT 
+KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Representati
+on of Relief 
+Forms 
+Students should be able 
+to: 
+1. draw the different 
+physical relief 
+features; 
+2. describe the 
+methods of 
+representing relief. 
+ 
+Knowledge:  
+1. Physical Relief 
+Features: 
+ Valley 
+ Spur 
+ Pass 
+ Conical hills, etc. 
+2. Methods of 
+representing relief: 
+ Contour 
+ Hill shading 
+ Relief colouring 
+ Spot heights 
+ Hachure, etc. 
+Skill 
+Drawing different relief 
+features using different 
+methods of 
+representation 
+Creativity and 
+innovation as the 
+students use a wide 
+range of idea-creation 
+techniques while 
+drawing relief features 
+Collaboration as 
+students demonstrate 
+ability to work 
+effectively and 
+respectfully with 
+diverse teams while 
+brainstorming on the 
+different methods of 
+representing relief. 
+ 
+Students are guided to: 
+1. Draw different relief 
+features in groups 
+using a pencil and a 
+cardboard sheet and 
+present in class. 
+2. Brainstorm in groups 
+on the different 
+methods of 
+representing relief 
+and make a 
+presentation. 
+ Contour maps 
+ Topographical maps 
+ Multimedia 
+ Pencils 
+ Colour marker 
+ Sticker 
+ Models 
+ Card sheet 
+Students to: 
+1. draw different relief 
+features; 
+2. use any of the 
+different methods to 
+represent relief 
+features. 
+ 
+ 
+ 
+ 
+\n\n--- PAGE 16 ---\n3 
+Theme: Nigeria’s Resources and Sustainable Development                                                                                                                          SS2 
+Learning Outcome: Discuss how physical features influence human activities 
+Focal Competence: Identifying the relief and drainage of Nigeria and their effects on Human Activities 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT 
+KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Relief and 
+Drainage of 
+Nigeria 
+Students should be able 
+to: 
+1. explain the meaning 
+of Relief and 
+drainage;  
+2. identify the different 
+types of relief on the 
+physical map of 
+Nigeria; 
+3. discuss the influence 
+of relief and drainage 
+on agriculture, 
+transportation, and 
+settlement. 
+ 
+1. Meaning of Relief 
+and Drainage 
+2. Types of Relief in 
+Nigeria: rivers, 
+mountains, plateaus, 
+lakes, coastal plains, 
+and interior 
+lowlands. 
+3. Influence of Relief 
+and Drainage On: 
+ Agriculture (e.g., 
+farming in river 
+valleys) 
+ Transportation 
+(e.g., roads 
+avoiding steep 
+slopes) 
+ Settlement 
+patterns (e.g., 
+settlements on flat 
+land) 
+Skill 
+Locating and identifying 
+types of relief  
+Creativity and 
+innovation as 
+students use 
+imagination beyond 
+knowledge provided to 
+generate new ideas to 
+enrich learning while 
+labelling a blank map 
+of Nigeria.  
+Collaboration as 
+students assume 
+shared responsibility 
+for collaborative work, 
+and value the 
+individual contributions 
+made by each team 
+member while 
+brainstorming on the 
+influence of relief and 
+drainage on 
+agriculture, 
+transportation and 
+settlement. 
+Students are guided to: 
+1. Discuss in groups the 
+meaning of Relief 
+and Drainage. 
+2. In groups, discuss 
+the different types of 
+relief and make a 
+presentation. 
+3. Individually, use 
+flashcards with 
+names of relief 
+features to label a 
+blank map of Nigeria 
+and make a 
+presentation.  
+4. Brainstorm in groups 
+the influence of relief 
+and drainage on 
+agriculture, 
+transportation and 
+settlement, and 
+make a presentation.   
+ Physical maps of 
+Nigeria and Africa 
+ Multimedia and 
+Digital Tools 
+ Flashcards with 
+pictures and names 
+of relief types. 
+Students to: 
+1. name and locate the 
+different relief 
+features on a blank 
+map of Nigeria; 
+2. explain the influence 
+of relief and drainage 
+on agriculture, 
+transportation and 
+settlement. 
+ 
+ 
+ 
+ 
+\n\n--- PAGE 17 ---\n4 
+Theme: Nigeria’s Resources and Sustainable Development   
+ 
+ 
+                                                                                         SS 2 
+Learning Outcome: Analyze how local physical features influence human activities 
+Focal Competence: Identifying the Climate and Vegetation of Nigeria and their effects on Human Activities 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION        
+GUIDE 
+Climate and 
+Vegetation of 
+Nigeria 
+Students should 
+be able to: 
+1. explain the 
+meaning of 
+Climate and 
+Vegetation; 
+2. explain climatic 
+types of 
+Nigeria;  
+3. enumerate 
+types of natural 
+vegetation in 
+Nigeria; 
+4. describe the 
+influence of 
+climate and 
+vegetation on 
+human 
+activities in 
+Nigeria. 
+ 
+Knowledge: 
+1. Meaning of Climate and 
+vegetation. 
+2. Climatic types: 
+ Tropical Rainforest/Tropical 
+Monsoon (Am) 
+ Tropical Savannah (Aw), 
+etc. 
+ Sahelian Hot Climate 
+(BWh) 
+ Semi-arid Climate (BSh) 
+3. Natural vegetation (forest, 
+savanna, grassland, etc.) 
+4. Influence of climate on: 
+ Farming (e.g., wet rice 
+farming in high rainfall 
+areas) 
+ Settlements/housing types 
+ Fishing zones) etc. 
+ Fishing 
+ Logging/Lumbering 
+ Transportation 
+Skill 
+Analyzing the influence of 
+climatic factors on human 
+activities 
+Leadership as students 
+take responsibility for 
+actions in accomplishing 
+a task while using 
+climatic maps in groups 
+and appointing leaders to 
+make presentations. 
+ICT and Digital 
+Competencies 
+as students extract, 
+record, and interpret 
+information while 
+watching video clips to 
+identify climate and 
+vegetation types in 
+Nigeria.  
+Research and Problem 
+Solving as students 
+explain phenomena 
+based on findings from 
+information gathered or 
+provided while searching 
+the internet to identify 
+the influence of climate 
+and vegetation on human 
+activities. 
+Students are guided 
+to: 
+1. Brainstorm in 
+groups the 
+meaning of Climate 
+and Vegetation. 
+2. Individually, use 
+Climatic maps of 
+Nigeria to describe 
+climatic types in 
+Nigeria. 
+3. Watch video clips 
+to identify climate 
+and vegetation 
+types in Nigeria 
+and make a 
+presentation of 
+their findings. 
+4. Search the internet 
+to identify the 
+influence of climate 
+and vegetation on 
+human activities. 
+ Climatic and 
+vegetation maps of 
+Nigeria 
+ Video clips  
+ Multimedia 
+ Climate data charts 
+ Nigerian 
+Meteorological 
+Agency (NiMET) 
+Bulletins 
+ 
+Students to: 
+1. state types of 
+climates in Nigeria; 
+2. identify types of 
+natural vegetation;  
+3. outline the 
+influence of climate 
+and vegetation on 
+farming and 
+housing styles. 
+ 
+ 
+\n\n--- PAGE 18 ---\n5 
+Theme: Earth Systems and Environmental Responsibility                                                                                                                            SS 2 
+Learning Outcome:  Describe the structures and physical features of the Earth. 
+Focal Competence: Describing the interrelationship between the components of the Earth 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT 
+KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES AND 
+VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION   
+GUIDE 
+Components 
+of the Earth 
+Students should be able 
+to: 
+1. describe major 
+spheres of the Earth; 
+2. explain the 
+relationship between 
+the four spheres of 
+the Earth; 
+3. Draw the 
+components of the 
+Earth. 
+ 
+Knowledge 
+1. Spheres of the 
+Earth: 
+ Lithosphere: 
+solid part 
+(land/rocks) 
+ Hydrosphere: 
+water (rivers, 
+oceans, lakes) 
+ Atmosphere: 
+air/gases 
+ Biosphere: life 
+(plants, 
+animals, 
+humans 
+ Relationship 
+between the 
+four spheres. 
+Skill 
+Drawing the 
+components of the 
+Earth.  
+Critical thinking as 
+students think reflectively, 
+broadly, and logically about 
+challenges encountered in 
+all situations while 
+identifying and drawing 
+major spheres of the Earth. 
+Collaboration as the 
+students assume shared 
+responsibility for 
+collaborative work, and 
+value the individual 
+contribution made by each 
+group member while 
+discussing the relationship of 
+each sphere of the Earth.  
+Environmental Literacy 
+as students demonstrate 
+knowledge and 
+understanding of the 
+environment while relating 
+(lithosphere, hydrosphere, 
+atmosphere, biosphere) 
+each sphere of the Earth. 
+Students are guided 
+to: 
+1. Individually, use 
+diagrams to 
+identify and draw 
+major spheres of 
+the Earth. 
+2. Discuss in groups 
+the relationship of 
+each sphere of the 
+Earth (lithosphere, 
+hydrosphere, 
+atmosphere, 
+biosphere) using 
+maps and present 
+their findings. 
+ Diagrams 
+ Globe 
+ Atlas 
+ Maps 
+ Charts 
+ Interactive 
+Multimedia Tools 
+ 3D models 
+Students to: 
+1. identify major 
+spheres of the Earth; 
+2. explain how a 
+change in one 
+sphere can cause 
+change in the others; 
+3. use real-world 
+examples to describe 
+the interdependence 
+between the Earth's 
+spheres. 
+ 
+ 
+ 
+\n\n--- PAGE 19 ---\n6 
+Theme: Earth Systems and Environmental Responsibility                                                                                                                            SS 2 
+Learning Outcome: Describe the structures and physical features of the Earth 
+Focal Competence: Identifying types of Rock and Uses 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT 
+KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Rocks 
+Students should be able 
+to: 
+1. explain the meaning 
+of rock; 
+2. identify types of 
+rock; 
+3. State the 
+characteristics of 
+rocks; 
+4. discuss the 
+importance of rocks. 
+ 
+ 
+Knowledge: 
+1. Meaning of rocks 
+2. Types of rock: 
+ Igneous 
+ Sedimentary 
+ Metamorphic 
+3. Characteristics of 
+Rocks: 
+ Structure 
+ Colour 
+ Texture 
+ Permeability 
+4. Importance of rocks: 
+ Source of Building 
+Materials 
+ Source of Minerals 
+and Resources 
+ Soil formation 
+ Water storage and 
+purification 
+ Support of 
+infrastructure etc. 
+Environmental 
+literacy as students 
+explain phenomena 
+based on findings from 
+information gathered 
+or provided while 
+searching the internet 
+to identify the 
+characteristics of the 
+rock. 
+Collaboration as 
+students demonstrate 
+ability to work 
+effectively and 
+respectfully with 
+diverse teams while 
+identifying different 
+types of rock. 
+ 
+Students are guided to: 
+1. Discuss in groups the 
+meaning of rocks 
+with illustrative 
+examples. 
+2. In small groups, use 
+charts to identify 
+different types of 
+rock, and note their 
+colour, texture and 
+hardness.  
+3. Search the internet 
+to identify the 
+characteristics of the 
+rocks, and make 
+presentations of their 
+findings. 
+4. Brainstorm in groups 
+on the importance of 
+rocks. 
+ 
+ 
+ Rock samples 
+ Visual Aids  
+ Charts & Diagrams 
+ Multimedia 
+ Videos 
+ 
+Students to: 
+1. discuss the meaning 
+of rocks; 
+2. describe types of 
+rocks; 
+3. identify rock types by 
+structure; 
+colour, and texture;  
+4. discuss the 
+importance of rocks. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+\n\n--- PAGE 20 ---\n7 
+Theme: Earth Systems and Environmental Responsibility                                                                                                                          SS 2 
+Learning Outcome: Describe the structures and physical features of the Earth 
+Focal Competence: Identifying types of Mountains and Uses 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT 
+KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Mountains  
+Students should be able 
+to: 
+1. explain the meaning 
+of mountains; 
+2. identify types of 
+mountains; 
+3. discuss the 
+importance of 
+mountains. 
+ 
+Knowledge: 
+1. Meaning of 
+mountains 
+2. Types of mountains: 
+ Volcanic 
+ Fold 
+ Block 
+ Residual 
+3. Importance of 
+mountains: 
+ Minerals 
+ Agriculture 
+ Climatic effect  
+ Tourism etc. 
+Skill 
+Identifying and 
+analysing the 
+importance of 
+mountains. 
+Communication as 
+students communicate 
+and convey 
+information and ideas 
+confidently while 
+discussing the meaning 
+of mountains.  
+Critical thinking as 
+students reflect 
+critically on learning 
+experiences and 
+processes while using 
+diagrams, photographs 
+or posters to identify 
+the different types of 
+mountains using 
+formation and 
+structure. 
+Students are guided to: 
+1. Discuss in groups the 
+meaning of 
+mountains. 
+2. Individually use 
+diagrams, 
+photographs or 
+posters to identify 
+the different types of 
+mountains using 
+formation and 
+structure. 
+3. Discuss the 
+importance of 
+mountains in groups 
+and present findings 
+in the class. 
+ 
+ 
+ 
+ Maps  
+ Atlas 
+ Charts and Diagrams 
+ Multimedia & Videos 
+ 3D models 
+ Photographs 
+Students to: 
+1. discuss the meaning 
+of the mountain; 
+2. identify the various 
+types of mountains; 
+3. explain the 
+importance of 
+mountains. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+\n\n--- PAGE 21 ---\n8 
+ 
+Theme: Earth Systems and Environmental Responsibility                                                                                                                            SS 2 
+Learning Outcome: Describe the structures and physical features of the Earth 
+Focal Competence: Identifying types of Lowland and Uses 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT 
+KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Lowlands 
+Students should be able 
+to: 
+1. discuss the meaning 
+of the lowlands; 
+2. describe the mode of 
+formation of the 
+lowlands; 
+3. identify types of 
+lowlands: 
+4. discuss the 
+importance of 
+lowlands; 
+5. Shade and label 
+lowlands. 
+Knowledge: 
+1. Meaning of lowlands 
+2. Mode of formation of 
+the lowlands 
+3. Types of lowlands: 
+ Valleys  
+ Coastal 
+ Plains, etc. 
+4. Importance of 
+lowlands. 
+Skill 
+Shading and labelling 
+lowlands 
+Collaboration 
+as students 
+demonstrate ability to 
+work effectively and 
+respectfully with 
+diverse teams to 
+discuss the mode and 
+formation of the 
+lowlands using a blank 
+base map. 
+Creativity and 
+innovation as 
+students identify, 
+shade and label 
+lowlands and respond 
+creatively to the 
+variety of challenges of 
+indicating and 
+representing lowlands 
+on a map. 
+Students are guided to: 
+1. In groups, discuss 
+the meaning of 
+lowlands. 
+2. In small groups, 
+watch a video 
+showing the modes 
+of formation of 
+lowlands and report 
+your observations. 
+3. Work in groups with 
+a blank base map to 
+shade and label 
+different types of 
+lowlands.    
+4. Discuss in groups the 
+different modes of 
+formation of 
+lowlands. 
+5. Individually search 
+the internet for the 
+importance of 
+lowlands. 
+ Videos and Visuals 
+ Maps 
+ Charts 
+ Flashcards 
+ 3D models 
+Students to: 
+1. explain the meaning 
+of lowlands; 
+2. describe the mode of 
+formation of the 
+lowlands; 
+3. identify types of 
+lowlands; 
+4. explain the 
+importance of 
+lowlands. 
+ 
+ 
+ 
+ 
+ 
+ 
+\n\n--- PAGE 22 ---\n9 
+Theme: Earth Systems and Environmental Responsibility                                                                                                                            SS 2 
+Learning Outcome: Describe how the activities of rivers, wind and waves affect the process of landform development 
+Focal Competence: Describing how actions of rivers form features on the earth's surface     
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT KNOWLEDGE 
+AND SKILLS 
+KEY 
+COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION        
+GUIDE 
+Earth’s 
+External 
+Processes 
+and 
+Landform 
+Development 
+(River 
+Action) 
+ 
+Students should be able 
+to: 
+1. describe water as an 
+agent of erosion; 
+2. discuss the 
+processes of river 
+erosion; 
+3. identify 
+transportation 
+processes; 
+4. discuss the erosional 
+features of rivers. 
+Knowledge: 
+1. Water as an agent of 
+erosion 
+ Slope or gradient 
+ Shape of the valley 
+ Volume of the river 
+ Size of materials carried 
+2. Processes of river erosion: 
+ Corrosion 
+ Attrition 
+ Hydraulic action 
+3. Transportation processes: 
+ Suspension 
+ Saltation 
+ Solution 
+4. Erosional features of rivers: 
+ Gorges 
+ V-shaped valleys 
+ River capture 
+ Waterfall 
+ Cliff 
+ Meanders 
+ Rapids and cataracts 
+5. Depositional features: 
+ Ox-bow Lake 
+ Flood plains 
+ICT and Digital 
+Competencies as 
+students watch 
+videos on river 
+erosion and 
+deposition. 
+Leadership as 
+students brainstorm 
+in groups to identify 
+agents of erosion and 
+transportation 
+processes. 
+Students are guided 
+to: 
+1. Discuss in groups 
+water as an agent 
+of erosion. 
+2. In groups, watch a 
+video clip of river 
+erosion and 
+deposition and 
+present the 
+outcomes in the 
+class. 
+3. Brainstorm in 
+groups to identify 
+agents of erosion 
+and transportation 
+processes. 
+4. Individually search 
+the internet to 
+identify erosional 
+features of rivers 
+and make 
+presentations. 
+ Videos and 
+Animations 
+ Maps and Diagrams 
+ 3D models 
+Students to: 
+1. outline actions of 
+water as an agent 
+of erosion; 
+2. explain corrosion, 
+attrition and 
+hydraulic action as 
+processes of river 
+erosion; 
+3. describe 
+suspension, 
+saltation, and 
+solution as 
+processes of river 
+transportation; 
+4. identify erosional 
+features of river 
+action; 
+5. analyze how 
+erosion and 
+deposition shape 
+the land surface. 
+ 
+\n\n--- PAGE 23 ---\n10 
+Theme: Earth Systems and Environmental Responsibility                                                                                                                            SS 2 
+Learning Outcome: Describe the activities of rivers, wind, and wave affect the process of landform development 
+Focal Competence: Describing how actions of wind form features on the Earth's surface   
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT 
+KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Earth’s 
+External 
+Processes 
+and 
+Landform 
+Development 
+(Wind 
+Activities) 
+ 
+Students should be able 
+to: 
+1. explain the processes 
+of wind erosion; 
+2. describe the 
+formation of the 
+features of wind 
+erosion; 
+3. describe the modes 
+of formation of the 
+features of wind 
+deposition. 
+ 
+Knowledge: 
+1. Processes of wind 
+erosion: 
+ Abrasion 
+ Attrition 
+ Deflation 
+2. Features of wind 
+erosion: 
+ Inselbergs 
+ Rock pedestal  
+ Zeugen 
+ Yardang 
+ Messa and butte, 
+etc.  
+3. Features of wind 
+deposition: 
+ Barchans  
+ Loess 
+ Seif dunes, etc. 
+Skill 
+Modelling features of 
+wind action 
+Communication as 
+students discuss in 
+groups, to convey 
+information while 
+brainstorming on the 
+processes of wind 
+erosion action and 
+formation of features. 
+ICT and digital 
+competencies as 
+students use 
+information and 
+communication 
+technologies to 
+enhance learning while 
+using 
+diagrams and 3D 
+models to generate 
+images of features of 
+wind action to enhance 
+learning.  
+Students are guided to: 
+1. Brainstorm in groups 
+the processes of 
+wind erosion and 
+make a presentation. 
+2. Individually use 
+diagrams and 3D 
+models to describe 
+the formation of 
+features of wind 
+erosion and 
+deposition and 
+present the outcome. 
+ Videos and 
+Animation 
+ Maps  
+ Diagrams 
+ 3D models 
+Students to: 
+1. explain abrasion, 
+attrition, and 
+deflation as 
+processes of wind 
+erosion;  
+2. discuss the features 
+and modes of 
+formation of wind 
+deposition; 
+3. describe the features 
+of wind deposition 
+and their modes of 
+formation.  
+ 
+ 
+ 
+ 
+ 
+\n\n--- PAGE 24 ---\n11 
+Theme: Earth Systems and Environmental Responsibility                                                                                                                            SS 2 
+Learning Outcome: Describe the activities of rivers, wind and wave affect the process landform development 
+Focal Competence: Describing how actions of wave form features on the earth surface   
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT 
+KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Earth’s 
+External 
+Processes 
+and 
+Landform 
+Development 
+(Wave 
+Action) 
+Students should be able 
+to: 
+1. explain the meaning 
+of 
+Waves/tide/currents; 
+2. explain the 
+characteristics of 
+waves/tide/currents; 
+3. describe the 
+processes and 
+features of erosion; 
+4. discuss the 
+processes and 
+features of Coastal 
+deposition. 
+ 
+1. Waves/tide/currents  
+ Definition 
+ Characteristics 
+2. Erosional processes: 
+ Corrosion 
+ Attrition 
+ Solution 
+ Hydraulic action 
+3. Erosional features: 
+ Cape  
+ Bay 
+ Cliff 
+ Caves  
+ Stack, etc. 
+4. Coastal deposition: 
+ Beaches 
+ Spit 
+ Bar 
+ Marine dunes 
+Skill 
+Identifying and 
+analyzing processes of 
+erosion action. 
+ 
+ICT and Digital 
+Competencies 
+as students watch a 
+video clip on the 
+characteristics of 
+waves, tides and 
+currents. 
+Creativity and 
+innovation as 
+students use 
+imagination beyond 
+knowledge provided to 
+generate new ideas 
+while using diagrams 
+and 3D models to 
+describe erosional 
+processes, erosional 
+features and coastal 
+deposition. 
+Students are guided to: 
+1. Brainstorm in groups 
+on the meaning of 
+waves, tides and 
+currents. 
+2. Watch videos in 
+groups on the 
+characteristics of 
+waves, tides and 
+currents and make a 
+presentation. 
+3. Individually, use 
+diagrams and 3D 
+models to describe 
+erosional processes, 
+erosional features 
+and coastal 
+deposition and report 
+the outcome in the 
+class. 
+ Videos  
+ Animations 
+ Maps  
+ Diagrams 
+ Visual Aids 
+ 3D models 
+Students to: 
+1. Define waves, tides, 
+and currents; 
+2. discuss the 
+characteristics of 
+waves, tides, and 
+currents;  
+3. explain erosional 
+processes and 
+erosional features; 
+4. describe processes 
+and features of 
+coastal deposition. 
+ 
+ 
+\n\n--- PAGE 25 ---\n12 
+Theme: Nigeria’s Resources and Sustainable Development                                                                                                                          SS 2 
+Learning Outcome: Discuss the economic importance of natural resources to Nigeria’s development. 
+Focal Competence: Identifying the Significance of Mining Crude Oil and Natural Gas in the Nigerian Economy 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT KNOWLEDGE 
+AND SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Crude Oil 
+and Natural 
+Gas 
+Resources of   
+Nigeria 
+ 
+Students should 
+be able to: 
+1. identify the 
+major locations 
+of crude oil and 
+Natural Gas 
+Resources in 
+Nigeria; 
+2. explain the 
+economic 
+benefits of 
+crude oil and 
+Natural Gas 
+Resources in 
+Nigeria. 
+ 
+ 
+Knowledge: 
+1. Major locations of crude oil 
+and natural gas: Niger 
+Delta region (Rivers, 
+Bayelsa, Delta, Akwa 
+Ibom, etc.) 
+2. Economic benefits of 
+Crude Oil and Natural Gas 
+in Nigeria’s economy: 
+ It provides over 70% of 
+government revenue 
+and foreign exchange 
+earnings 
+ It is a source of 
+employment generation 
+in oil companies and 
+service firms 
+ It is a source of 
+development of 
+infrastructure (roads, 
+refineries, ports) 
+ It is also a Source of 
+power generation 
+ It provides raw 
+materials for 
+petrochemical industries 
+Skill 
+Analysing the contribution of 
+crude oil and natural gas 
+resources in Nigeria’s 
+economy 
+Collaboration as 
+students exercise 
+flexibility and 
+willingness to be 
+helpful while 
+identifying different 
+locations of crude oil 
+and natural gas 
+resources on the map 
+of Nigeria. 
+ICT and Digital 
+Competencies as 
+students use 
+information and 
+communication 
+technologies to 
+enhance learning while 
+brainstorming on the 
+role of crude oil and 
+natural gas resources 
+in Nigeria’s economy. 
+ 
+Students are guided to: 
+1. Individually, use a 
+map of Nigeria to 
+identify different 
+locations of crude oil 
+and natural gas 
+resources.  
+2. Brainstorm in groups 
+on the role of crude 
+oil and natural gas 
+resources in Nigeria’s 
+economy. 
+ 
+ 
+ Crude oil and natural 
+gas samples 
+ Diagrams 
+ Visual Aids 
+ Videos 
+ Maps 
+Students to: 
+1. name the location of 
+crude oil and natural 
+gas in Nigeria; 
+2. discuss the role of 
+crude oil and natural 
+gas resources in 
+Nigeria’s economy. 
+ 
+ 
+ 
+ 
+\n\n--- PAGE 26 ---\n13 
+Theme: Nigeria’s Resources and Sustainable Development                                                                                                                         SS 2 
+Learning Outcome:  Discuss the economic importance of natural resources to Nigeria’s development. 
+Focal Competence:  Identifying the Significance of Agricultural Resources in the Nigerian Economy 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT KNOWLEDGE 
+AND SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Agricultural 
+Resources of 
+Nigeria 
+Students should be 
+able to: 
+1. recognize the 
+types of 
+agricultural 
+resources in 
+Nigeria;  
+2. describe the 
+economic benefits 
+of agricultural 
+resources in 
+Nigeria; 
+3. locate agricultural 
+resources of 
+Nigeria from the 
+map. 
+ 
+Knowledge 
+1. Types of agricultural 
+resources:  
+ Farm produce e.g. 
+cocoa, groundnut, 
+palm oil, rubber, 
+cotton, groundnut, 
+palm oil, rubber, 
+yam, sesame seed, 
+cassava, fruits, 
+vegetables, etc. 
+ Fisheries 
+ Livestock, etc. 
+2. Economic benefits: 
+ Food security  
+ Raw materials for 
+agro-based 
+industries 
+ Income generation 
+for farmers 
+ Export revenue (e.g., 
+cocoa, sesame 
+seed), etc. 
+Skill 
+Locating agricultural 
+resources of Nigeria from 
+the map 
+Creativity and 
+innovation as the 
+student create new 
+and worthwhile ideas 
+while locating on the 
+map of Nigeria and 
+creates charts showing 
+types of agricultural 
+resources. 
+Collaboration as 
+students assume 
+shared responsibility 
+for collaborative work, 
+and value individual 
+contributions made by 
+each member while 
+brainstorming on the 
+economic benefits of   
+agricultural resources.  
+Students are guided to: 
+1. Individually, create a 
+chart showing types 
+of agricultural 
+resources in Nigeria 
+and make a 
+presentation in class. 
+2. Brainstorm in groups 
+on the economic 
+benefits derived from 
+each agricultural 
+resource and make a 
+presentation. 
+3. Individually locate 
+areas of various 
+agricultural resources 
+on a map of Nigeria. 
+ 
+ 
+ Charts 
+ Markers 
+ Cardboards 
+ Maps 
+ Videos 
+ Sample of 
+agricultural products 
+Students to: 
+1. identify various types 
+of agricultural 
+resources in Nigeria; 
+2. discuss the economic 
+benefits of the 
+various agricultural 
+resources in Nigeria. 
+ 
+ 
+ 
+\n\n--- PAGE 27 ---\n14 
+Theme: Nigeria’s Resources and Sustainable Development                                                                                                                         SS 2 
+Learning Outcome: Discuss the economic importance of natural resources to Nigeria’s development. 
+Focal Competence: Identifying the Significance of Mining of Solid Minerals in the Nigerian Economy 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT- 
+KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Solid Mineral 
+Resources of 
+Nigeria: Tin, 
+Coal, Gold, 
+Limestone, 
+Iron Ore. 
+Students should be able 
+to: 
+1. identify major 
+locations of solid 
+minerals in Nigeria; 
+2. explain the economic 
+benefits of solid 
+mineral resources in 
+Nigeria’s economy. 
+ 
+Knowledge 
+1. Solid Minerals 
+Resources of Nigeria: 
+Major locations: 
+ Tin (Jos Plateau), 
+ Gold (Zamfara, 
+Osun), 
+ Coal (Enugu), 
+ Limestone (Benue, 
+Ogun, Cross 
+River), etc. 
+2. Economic benefits: 
+ Revenue through 
+mining and export 
+ Industrial 
+development 
+(cement 
+production, steel 
+industry, etc.) 
+ Employment for 
+local communities 
+ Energy 
+generation, etc. 
+Collaboration  
+as students exercise 
+flexibility and 
+willingness to be 
+helpful while 
+identifying locations of 
+solid mineral resources 
+on the map of Nigeria. 
+Communication as 
+students communicate 
+and convey 
+information and ideas 
+confidently while 
+discussing the 
+economic benefits of 
+solid minerals to 
+Nigeria’s economy. 
+Students are guided to: 
+1. Individually use the 
+solid mineral 
+resources map of 
+Nigeria to identify 
+their different 
+locations and make a 
+presentation.  
+2. Discuss in groups the 
+economic benefits of 
+solid minerals to 
+Nigeria’s economy 
+and present the 
+outcome of their 
+findings. 
+ 
+ Charts 
+ Markers 
+ Cardboard 
+ Maps 
+ Videos 
+ Sample of mineral 
+resources. 
+ 
+Students to: 
+1. identify various types 
+of solid minerals in 
+Nigeria; 
+2. discuss the economic 
+benefits of the 
+various solid minerals 
+in Nigeria. 
+ 
+ 
+ 
+ 
+\n\n--- PAGE 28 ---\n15 
+Theme: Nigeria’s Resources and Sustainable Development                                                                                                                         SS 2 
+Learning Outcome: Discuss the economic importance of natural resources to Nigeria’s development. 
+Focal Competence:  Identifying the Significance of Forest Resources in the Nigerian Economy 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT- 
+KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Forest 
+Resources of 
+Nigeria 
+ 
+Students should be 
+able to: 
+1. explain the meaning 
+of forest resources; 
+2. identify the location 
+of forest resources in 
+Nigeria; 
+3. explain the economic 
+benefits of forest 
+resources; 
+4. discuss the need for 
+sustainable forest 
+management. 
+ 
+Knowledge 
+1. Meaning of forest 
+resources 
+2. Locations of forest 
+resources in Nigeria 
+3. Economic benefits: 
+ Timber for 
+construction and 
+export 
+ Medicinal plants 
+ Wild animals’ 
+habitats 
+ Revenue for 
+forest-rich states 
+4. Need for sustainable 
+forest management 
+Skill 
+Identifying and 
+analysing sustainable 
+ways of conserving 
+forest resources. 
+ICT and Digital 
+competencies 
+as students locate, 
+extract, record and 
+interpret information 
+while watching video 
+clips on Nigerian forest 
+resources. 
+Environmental 
+Literacy as students 
+demonstrate 
+knowledge and 
+understanding of the 
+environment and the 
+circumstances and 
+conditions affecting it 
+while discussing the 
+economic benefits of 
+forest resources and 
+the need for 
+sustainable forest 
+management. 
+Students are guided 
+to: 
+1. In groups, watch 
+video clips on 
+Nigerian forest 
+resources. 
+2. Brainstorm in groups 
+on the location of 
+forest resources in 
+Nigeria. 
+3. Discuss in groups the 
+economic benefits of 
+forest resources and 
+the need for 
+sustainable forest 
+management, and 
+make a presentation.  
+ Charts 
+ Maps 
+ Video clip 
+ YouTube 
+ Documentaries 
+ 
+Students to: 
+1. discuss the meaning 
+of forest resources; 
+2. identify the location 
+of forest resources in 
+Nigeria; 
+3. describe economic 
+benefits of forest 
+resources; 
+4. suggest ways for 
+sustainable forest 
+management. 
+ 
+ 
+\n\n--- PAGE 29 ---\n16 
+Theme: Nigeria’s Resources and Sustainable Development                                                                                                                        SS 2 
+Learning Outcome: Discuss the economic importance of natural resources to Nigeria’s development. 
+Focal Competence: Identifying the Significance of Water Resources in the Nigerian Economy 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT -
+KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Water 
+Resources in 
+Nigeria: 
+Rivers, 
+Lakes. 
+ 
+Students should be able 
+to: 
+1. locate major rivers 
+and lakes in Nigeria; 
+2. explain the benefits 
+of rivers and lakes in 
+Nigeria. 
+ 
+Knowledge 
+1. Location of major 
+rivers and lakes: 
+Rivers (Niger, Benue, 
+Ogun, Cross), Lakes 
+(Chad and Kainji). 
+2. Benefits of rivers and 
+lakes: 
+ Hydroelectric 
+power (e.g., Kainji 
+Dam) 
+ Fishing industry 
+ Irrigation for 
+agriculture 
+ Domestic and 
+industrial water 
+supply   
+ Means of 
+transportation 
+ Natural boundaries 
+ Tourism 
+Skill 
+Drawing, locating, and 
+labeling on a map, 
+water resources of 
+Nigeria 
+Critical thinking as 
+students think 
+reflectively, broadly 
+and logically about the 
+location and 
+distribution of water 
+resources in Nigeria.  
+Creativity and 
+Innovation as 
+students use a wide 
+range of idea-creation 
+techniques to improve 
+their creative efforts in 
+reviewing and 
+discussing the benefits 
+of water resources 
+using the map of 
+Nigeria.  
+Students are guided to: 
+1. In groups, discuss 
+the location and 
+distribution of water 
+resources using the 
+map of Nigeria.   
+2. Individually, locate 
+and label on a blank 
+map of Nigeria rivers 
+(Niger, Benue, Ogun, 
+Kaduna, Sokoto 
+etc.), and Lakes 
+(Chad, Kainji, Oguta, 
+etc). 
+Dams/Reservoirs 
+(Shiroro, Jebba). 
+3. Brainstorm in groups 
+to explain the 
+benefits of rivers and 
+lakes in Nigeria and 
+make presentations 
+in the class. 
+ 
+ Videos 
+ Maps 
+ Models 
+ Photographs 
+ 
+ 
+Students to: 
+1. describe the location 
+of rivers and lakes on 
+the map of Nigeria; 
+2. discuss the benefits 
+of rivers and lakes in 
+Nigeria. 
+ 
+ 
+\n\n--- PAGE 30 ---\n17 
+Theme: Fieldwork and Spatial Data Analysis                                                                                                                                             SS 2 
+Learning Outcome: Discuss the components and basic functions of Geographic Information Systems 
+Focal Competence: Reducing or enlarging the topographical map from its original size 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT- 
+KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Map 
+Reduction 
+and 
+Enlargement 
+Students should be able 
+to: 
+1. explain the meaning 
+of map reduction and 
+enlargement; 
+2. discuss the effects of 
+map reduction and 
+enlargement on the 
+original map; 
+3. reduce and enlarge 
+maps. 
+ 
+knowledge 
+1. Meaning of map 
+reduction and 
+enlargement 
+2. Effects of reduction 
+and enlargement 
+3. Using the grid and 
+square methods to 
+reduce and enlarge 
+maps. 
+Skill  
+Enlarging and reducing 
+maps. 
+Communication as 
+students discuss in 
+groups with correct 
+language structure to 
+arrive at the meaning 
+of map reduction and 
+enlargement. 
+Creativity and 
+innovation as the 
+students use a wide 
+range of idea -creation 
+techniques to reduce 
+and enlarge maps. 
+ 
+Students are guided to: 
+1. Discuss in groups the 
+meaning and effects 
+of map reduction and 
+map enlargement 
+2. Brainstorm in groups 
+the effects of map 
+reduction and 
+enlargement on the 
+map. 
+3. In small groups, 
+reproduce (reduce or 
+enlarge) a map to a 
+specified scale using 
+a particular method 
+(Grid and Square 
+method) and make 
+presentations. 
+4. Individually place 
+some features from 
+the original map in 
+their appropriate 
+places on the new 
+map and present in 
+the class. 
+ Maps 
+ Markers 
+ Plain sheets of 
+papers 
+ Rulers 
+ Pencils 
+ 
+Students to: 
+1. explain the meaning 
+of map reduction and 
+enlargement; 
+2. reduce maps to a 
+given scale or 
+proportion; 
+3. enlarge maps to a 
+given scale or 
+proportion. 
+ 
+ 
+ 
+\n\n--- PAGE 31 ---\n18 
+Theme: Map Skills and Geospatial Technologies                                                                                                                                        SS 2 
+Learning Outcome: Explain the components and basic functions of Geographic Information Systems 
+Focal Competence: Using GIS applications to solve Geographic Problems 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT- 
+KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Components 
+of 
+Geographic 
+Information 
+Systems 
+(GIS). 
+Students should be able 
+to: 
+1. describe the 
+components of GIS; 
+2. Use GIS software 
+and hardware to 
+input, store, and 
+retrieve spatial and 
+attribute data. 
+ 
+Knowledge 
+1. Hardware 
+components: 
+ Digitizers 
+ Global Positioning 
+System (GPS) 
+ Printers 
+ Scanners, etc. 
+2. Software for: 
+ Data Input 
+ Storage 
+ Retrieval 
+Skill 
+Creating and retrieving 
+databases in a GIS 
+environment. 
+ICT and Digital 
+competencies as 
+students locate, 
+extract, record, and 
+interpret information 
+from various sources 
+while operating GIS 
+hardware.  
+Critical thinking as 
+the students think 
+reflectively, broadly, 
+and logically about 
+challenges 
+encountered in all 
+situations while using 
+GIS software and 
+hardware to create, 
+save, and retrieve a 
+mini map of the school 
+or neighbourhood. 
+Students are guided to: 
+1. Discuss in groups the 
+different components 
+of GIS 
+2. In groups, watch 
+videos or demos of 
+GIS software in 
+mapping roads, 
+analyzing rainfall, 
+and locating schools.  
+3. Individually use GIS 
+software and 
+hardware to create, 
+save, and retrieve a 
+mini map of the 
+school or 
+neighbourhood 
+showing 4 to 6 
+features.  
+ Computers 
+ Videos 
+ Printers 
+ Scanners 
+ GPS 
+ GIS Software 
+ 
+Students to: 
+1. explain the 
+components of GIS; 
+2. use the software and 
+hardware 
+components for data 
+storage and retrieval. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+\n\n--- PAGE 32 ---\n19 
+Theme: Map Skills and Geospatial Technologies                                                                                                                                        SS 2 
+Learning Outcome: Use GIS and Remote Sensing to address real-world issues like urban planning, disaster response, or resource mapping 
+Focal Competence: Applying Remote Sensing technologies to solve Geographic Problems 
+TOPIC 
+PERFORMANCE 
+OBJECTIVES 
+CONTENT- 
+KNOWLEDGE AND 
+SKILLS 
+KEY COMPETENCIES 
+AND VALUES 
+LEARNING 
+ACTIVITIES 
+TEACHING AND 
+LEARNING 
+RESOURCES 
+EVALUATION         
+GUIDE 
+Remote 
+Sensing 
+Students should be able 
+to: 
+1. discuss the meaning 
+of Remote sensing 
+2. identify sources of 
+remote sensing data 
+(e.g., satellites, 
+drone footage, aerial 
+photos); 
+3. explain the 
+advantages and 
+disadvantages of 
+remote sensing;  
+4. relate remote 
+sensing data to real-
+life applications 
+(e.g., weather 
+forecasting, flooding, 
+desert 
+encroachment, 
+agriculture, security 
+etc.). 
+Knowledge  
+1. Meaning of remote 
+sensing. 
+2. Sources of remote 
+sensing:  
+ Satellite imagery,  
+ Aerial 
+photographs,  
+ Drone footages  
+3. Advantages and 
+disadvantages of 
+remote sensing 
+Skill 
+Relating remote 
+sensing data to real-life 
+applications  
+ICT and Digital 
+Competencies as 
+students use 
+Information and 
+Communication 
+Technology to enhance 
+learning while 
+searching the internet 
+for sources of remote 
+sensing (Google Earth, 
+Weather satellite, 
+drone footage, and 
+pictures).  
+Collaborations 
+as students 
+demonstrate the ability 
+to work effectively and 
+respectfully with 
+diverse teams while 
+brainstorming on the 
+advantages and 
+disadvantages of 
+remote sensing. 
+ 
+Students are guided to: 
+1. Discuss in groups the 
+meaning of remote 
+sensing. 
+2. Individually, use the 
+internet to search for 
+sources of remote 
+sensing (Google 
+Earth, weather 
+satellites, drone 
+footage, and 
+pictures).  
+3. Brainstorm in groups 
+on the advantages 
+and disadvantages of 
+remote sensing. 
+4. In groups, use 
+remote sensing data 
+to explore the 
+relationship between 
+flooding and desert 
+encroachment in 
+Nigeria. 
+ 
+ Computers 
+ Videos 
+ Satellite images 
+ Cardboard paper 
+ marker 
+Students to: 
+1. explain the meaning 
+of remote sensing; 
+2. mention sources of 
+remote sensing; 
+3. state the advantages 
+and disadvantages of 
+remote sensing; 
+4. relate remote 
+sensing data to real-
+life applications. 
+ 
+ 
+ 
+\n\n--- PAGE 33 ---\n20 
+ 
+ 

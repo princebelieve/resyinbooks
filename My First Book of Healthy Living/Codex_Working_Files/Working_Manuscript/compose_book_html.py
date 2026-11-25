@@ -25,9 +25,8 @@ for heading in ['Copyright','Dedication','Preface','A Note to Parents, Teachers 
     body=body.replace(f'<h2 id="{slug(heading)}">{heading}</h2>',f'<h1 class="front-section" id="{slug(heading)}">{heading}</h1>')
 body=body.replace('<figcaption>Chapter illustration</figcaption>','').replace('Selected_Illustrations/png_review/','Illustrations/')
 for n in range(1,11):
-    # The chapter heading is hidden in print; put its link destination on the visible opener artwork.
-    body=body.replace(f'<h1 class="chapter-title" id="chapter-{n}">', '<h1 class="chapter-title">')
-    body=body.replace(f'<figure class="storyboard"><img src="Illustrations/Chapter_{n:02d}.png"',f'<figure class="storyboard" id="chapter-{n}"><img src="Illustrations/Chapter_{n:02d}.png"')
+    # Keep the chapter number visible and make the TOC target the numbered title.
+    body=body.replace(f'<h1 class="chapter-title" id="chapter-{n}">',f'<h1 class="chapter-title" id="chapter-{n}">')
 body=re.sub(r'(<h1 class="chapter-title"[^>]*>.*?</h1>)\s*(<figure class="storyboard">.*?</figure>)\s*(<h2>.*?</h2>)',r'\1\3\2',body,flags=re.S)
 body=re.sub(r'(<h1 class="chapter-title"[^>]*>.*?</h1>\s*<h2>.*?</h2>\s*<figure class="storyboard">.*?</figure>)',r'<section class="chapter-start">\1</section>',body,flags=re.S)
 body=re.sub(r'<section class="chapter-start">(.*?)</section>',r'\1',body,flags=re.S)
@@ -48,7 +47,7 @@ css='''<style>
 *{box-sizing:border-box} body{margin:0;color:var(--ink);font:14pt/1.5 Georgia,"Times New Roman",serif} main{padding:0;background:var(--paper)}
 .titlepage{page-break-after:auto;height:auto;min-height:0;display:block;text-align:center;padding:45mm 0 20mm;color:var(--navy)}
 .cover{page-break-after:always;text-align:center;margin:0}.cover img{max-width:100%;max-height:245mm;object-fit:contain}.titlepage h1{font: bold 26pt/1.15 Arial,sans-serif;color:var(--green);margin:0 0 12mm}.subtitle{font:16pt/1.35 Georgia,serif}.byline{font:15pt Georgia,serif;margin-top:14mm}
-h1,h2,h3{font-family:Arial,Helvetica,sans-serif;line-height:1.16;break-after:avoid-page}h1.front-section{page-break-before:always;color:var(--navy);font-size:23pt;border-bottom:3px solid var(--gold);padding-bottom:6pt}h1.front-section.first-front{page-break-before:always}h1.chapter-title,h2{display:none}.storyboard{page-break-before:always;page-break-after:always;break-inside:avoid-page}h1.chapter-title{page-break-before:auto;margin:0 0 6pt;padding:10pt 14pt;color:white;background:var(--green);font-size:21pt}
+h1,h2,h3{font-family:Arial,Helvetica,sans-serif;line-height:1.16;break-after:avoid-page}h1.front-section{page-break-before:always;color:var(--navy);font-size:23pt;border-bottom:3px solid var(--gold);padding-bottom:6pt}h1.front-section.first-front{page-break-before:always}h1.chapter-title{page-break-before:always;margin:0 0 6pt;padding:10pt 14pt;color:white;background:var(--green);font-size:21pt}.storyboard{page-break-before:always;page-break-after:always;break-inside:avoid-page}
 h2{color:var(--navy);margin:13pt 0 9pt;font-size:17pt}h3{color:var(--green);margin:15pt 0 6pt;font-size:13pt}p{margin:0 0 10pt;text-align:left;orphans:2;widows:2}
 .storyboard{clear:both;width:88%;max-width:88%;margin:0 auto;padding:0;background:white;border:0;border-radius:0;break-inside:avoid}.storyboard img{display:block;width:100%;height:auto;max-height:225mm;object-fit:contain}.tips,.questions{padding-left:24pt;margin:5pt 0 12pt}li{margin-bottom:4pt}.remember{clear:both;padding:9pt 12pt;border-left:4pt solid var(--green);background:#eaf5ec}.promise{padding:9pt 12pt;color:#183e2c;background:#fff1c2;border:1pt solid #e7ca6e;font-weight:bold}.worktable{width:100%;border-collapse:collapse;margin:10pt 0 16pt;font:10.5pt/1.3 Arial,sans-serif}.worktable th{background:var(--navy);color:white}.worktable td,.worktable th{border:1px solid #bdc9cb;padding:5pt;vertical-align:top}hr.ornament{border:0;height:2px;margin:18pt auto;max-width:70%;background:var(--gold)}
 @media print { body{font-size:14pt} h1.chapter-title{print-color-adjust:exact} .remember,.promise,.worktable th{print-color-adjust:exact} }

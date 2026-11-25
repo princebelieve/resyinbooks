@@ -9,15 +9,13 @@ files=['My_First_Book_of_Healthy_Living_Print_Interior_A5',
 
 def opener_pages(pdf):
     doc=fitz.open(pdf); found=[]
-    for i,page in enumerate(doc):
-        blocks=page.get_text('dict')['blocks']
-        large=[b for b in blocks if b.get('type')==1 and
-               (b['bbox'][2]-b['bbox'][0])>page.rect.width*.52 and
-               (b['bbox'][3]-b['bbox'][1])>page.rect.height*.55]
-        if large: found.append(i+1)
-    # Digital PDF begins with the cover image; exclude it from the ten chapter openers.
-    if len(found)>10: found=found[-10:]
-    if len(found)!=10: raise ValueError(f'Expected 10 chapter artwork pages in {pdf}, found {found}')
+    labels=['CHAPTER ONE','CHAPTER TWO','CHAPTER THREE','CHAPTER FOUR','CHAPTER FIVE',
+            'CHAPTER SIX','CHAPTER SEVEN','CHAPTER EIGHT','CHAPTER NINE','CHAPTER TEN']
+    for label in labels:
+        matches=[i+1 for i,page in enumerate(doc) if label in [x.strip() for x in page.get_text().splitlines()]]
+        if len(matches)!=1: raise ValueError(f'Expected one visible {label} opener in {pdf}; found {matches}')
+        found.append(matches[0])
+    if found!=sorted(found): raise ValueError(f'Chapter opener order is incorrect in {pdf}: {found}')
     return found
 
 for stem in files:

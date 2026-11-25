@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">Selected river landforms along a river course</title>
+  <desc id="desc">Three schematic panels show an upper-course waterfall and V-shaped valley, a middle-course meander with outer-bank erosion and inner-bank deposition, and a lower-course floodplain, levees and delta.</desc>
+  <defs><style>.title{font:700 31px Arial,sans-serif;fill:#10283f;text-anchor:middle}.head{font:700 25px Arial,sans-serif;fill:#17334a;text-anchor:middle}.lab{font:18px Arial,sans-serif;fill:#203b50;text-anchor:middle}.note{font:18px Arial,sans-serif;fill:#34495e;text-anchor:middle}.panel{fill:#fafdff;stroke:#bfd0dc;stroke-width:2}.land{fill:#d5e4c3;stroke:#526c48;stroke-width:3}.water{fill:none;stroke:#3288a9;stroke-width:14;stroke-linecap:round;stroke-linejoin:round}.thin{stroke:#314e66;stroke-width:2.5;fill:none}.arrow{stroke:#314e66;stroke-width:3;marker-end:url(#arr)}</style>
+  <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#314e66"/></marker></defs>
+  <rect width="1200" height="690" fill="#fff"/><text x="600" y="48" class="title">Selected river landforms from headwaters to mouth</text>
+  <rect x="30" y="86" width="355" height="515" rx="16" class="panel"/><rect x="422" y="86" width="355" height="515" rx="16" class="panel"/><rect x="814" y="86" width="355" height="515" rx="16" class="panel"/>
+  <text x="207" y="127" class="head">Steeper upper course</text>
+  <path d="M48 242 L104 165 L154 246 L204 151 L258 244 L333 160 L367 245 L367 440 L48 440 Z" class="land"/>
+  <path d="M68 262 L112 295 L158 345 L206 278 L228 349 L265 295 L306 347 L353 280" class="water"/>
+  <path d="M213 280 L213 352" stroke="#267b9f" stroke-width="9"/>
+  <path d="M203 352 L223 352 L213 375 Z" fill="#267b9f"/>
+  <text x="142" y="388" class="lab">narrow V-shaped valley</text><line x1="142" y1="373" x2="155" y2="345" class="thin"/>
+  <text x="280" y="285" class="lab">waterfall</text><line x1="262" y1="291" x2="220" y2="329" class="thin"/>
+  <text x="207" y="495" class="note">Vertical erosion may be strong;</text><text x="207" y="522" class="note">rock type and discharge matter.</text>
+  <text x="599" y="127" class="head">Middle course</text>
+  <path d="M446 230 C500 180 550 200 578 275 C602 340 625 360 661 310 C705 246 739 222 754 260 L754 423 C719 461 683 441 654 380 C622 314 597 285 565 337 C530 397 493 429 446 389 Z" fill="#d5e4c3" stroke="#526c48" stroke-width="3"/>
+  <path d="M450 300 C498 249 543 249 578 310 C608 363 631 386 669 336 C706 288 735 279 750 310" class="water"/>
+  <path d="M500 257 C526 241 551 258 567 286" stroke="#bd7046" stroke-width="7" fill="none"/>
+  <path d="M670 360 C650 377 636 367 623 347" stroke="#c49a46" stroke-width="7" fill="none"/>
+  <text x="493" y="205" class="lab">outer-bank erosion</text><line x1="535" y1="214" x2="548" y2="252" class="thin"/>
+  <text x="706" y="395" class="lab">inner-bank deposition</text><line x1="681" y1="382" x2="654" y2="361" class="thin"/>
+  <text x="599" y="495" class="note">Meanders migrate across a</text><text x="599" y="522" class="note">widening floodplain.</text>
+  <text x="991" y="127" class="head">Lower course and mouth</text>
+  <path d="M838 346 C875 313 901 311 922 333 C945 359 959 380 982 363 C1005 347 1020 326 1044 337 C1070 350 1082 383 1145 395 L1145 477 L838 477 Z" fill="#d5e4c3" stroke="#526c48" stroke-width="3"/>
+  <path d="M839 359 C900 358 945 356 984 366 C1011 373 1031 388 1062 400" class="water"/>
+  <path d="M1062 400 C1097 380 1112 365 1142 351 M1062 400 C1105 408 1117 421 1146 437 M1062 400 C1088 433 1090 449 1101 473" class="water"/>
+  <path d="M836 480 C930 461 1030 465 1146 480" fill="#b6dcec" stroke="#528aa2" stroke-width="2"/>
+  <text x="897" y="293" class="lab">natural levees</text><line x1="897" y1="300" x2="913" y2="333" class="thin"/>
+  <text x="1090" y="325" class="lab">distributaries</text><line x1="1091" y1="331" x2="1093" y2="370" class="thin"/>
+  <text x="991" y="518" class="lab">delta deposits sediment at the coast</text>
+  <text x="600" y="568" class="note">These stages and features are schematic; not every river has each landform.</text>
+  <line x1="104" y1="640" x2="1096" y2="640" class="arrow"/><text x="600" y="670" class="note">General downstream direction</text>
+</svg>

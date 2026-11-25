@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "Chapter 1": 4,
+    "Chapter 2": 9,
+    "Chapter 3": 14,
+    "Chapter 4": 21,
+    "Chapter 5": 26,
+    "Chapter 6": 32,
+    "Chapter 7": 38,
+    "Chapter 8": 44,
+    "Chapter 9": 49,
+    "Chapter 10": 53,
+    "Chapter 11": 58,
+    "Chapter 12": 63,
+    "Chapter 13": 68,
+    "Chapter 14": 72,
+    "Chapter 15": 77,
+    "Chapter 16": 82,
+    "Chapter 17": 87,
+    "Chapter 18": 94,
+    "Appendix A": 97,
+    "Appendix B": 97,
+    "Appendix C": 98,
+    "Appendix D": 99,
+    "References": 104
+  },
+  "total": 108
+}

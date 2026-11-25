@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760" role="img" aria-labelledby="title desc">
+  <title id="title">Fictional contour map for classroom practice</title>
+  <desc id="desc">A fictional map extract with a hill shown by closed contours, a stream crossing contour V shapes, a road, clustered settlement, grid, north arrow and an A to B profile line. The contour interval is 20 metres.</desc>
+  <defs><style>
+    .title{font:700 28px Arial,sans-serif;fill:#10283f}.grid{stroke:#c9d5df;stroke-width:1.5}.contour{fill:none;stroke:#8a5e38;stroke-width:3}.water{fill:none;stroke:#267ba0;stroke-width:4}.road{fill:none;stroke:#555;stroke-width:7}.settle{fill:#354d39;stroke:#fff;stroke-width:2}.label{font:18px Arial,sans-serif;fill:#1a3247}.small{font:16px Arial,sans-serif;fill:#1a3247}.height{font:17px Arial,sans-serif;fill:#774720;font-weight:700}.profile{stroke:#b63b2e;stroke-width:3;stroke-dasharray:11 7}.box{fill:#fff;stroke:#38556f;stroke-width:2}
+  </style></defs>
+  <rect width="1100" height="760" fill="#fff"/><text x="550" y="42" class="title" text-anchor="middle">Classroom contour-map extract — fictional, not a real survey</text>
+  <rect x="95" y="85" width="730" height="550" fill="#fbfdff" stroke="#18324b" stroke-width="3"/>
+  <g class="grid">
+    <line x1="277.5" y1="85" x2="277.5" y2="635"/><line x1="460" y1="85" x2="460" y2="635"/><line x1="642.5" y1="85" x2="642.5" y2="635"/>
+    <line x1="95" y1="268.3" x2="825" y2="268.3"/><line x1="95" y1="451.7" x2="825" y2="451.7"/>
+  </g>
+  <g class="small"><text x="160" y="660">E 20</text><text x="340" y="660">E 21</text><text x="523" y="660">E 22</text><text x="705" y="660">E 23</text><text x="42" y="630">N 14</text><text x="42" y="460">N 15</text><text x="42" y="278">N 16</text><text x="42" y="100">N 17</text></g>
+  <!-- Closed contours mark a hill; interval 20 m, increasing inward. -->
+  <path d="M145 315 C160 190 265 135 369 158 C451 176 486 257 467 348 C448 443 360 487 260 462 C177 441 130 388 145 315 Z" class="contour"/>
+  <path d="M184 315 C194 225 269 181 348 197 C412 210 439 272 423 345 C408 414 344 447 271 427 C213 411 174 371 184 315 Z" class="contour"/>
+  <path d="M224 315 C232 253 281 223 331 235 C371 245 394 280 383 339 C373 391 333 411 285 395 C246 383 219 354 224 315 Z" class="contour"/>
+  <path d="M260 315 C265 274 291 254 321 262 C350 269 362 294 354 332 C347 365 321 380 291 369 C269 360 257 341 260 315 Z" class="contour"/>
+  <path d="M286 315 C287 293 301 280 317 284 C333 288 339 303 335 322 C331 339 317 348 302 342 C291 338 285 329 286 315 Z" class="contour"/>
+  <text x="157" y="305" class="height">120 m</text><text x="196" y="300" class="height">140</text><text x="233" y="300" class="height">160</text><text x="271" y="300" class="height">180</text><text x="292" y="315" class="height">200 m</text>
+  <!-- Valley contours form upstream-pointing V shapes across the stream. -->
+  <path d="M565 135 C615 210 674 230 738 210 C698 264 651 266 601 235 C630 298 689 316 756 300 C704 345 652 345 595 320 C627 381 688 400 760 389 C705 433 649 424 589 402 C623 465 684 486 759 473 C704 521 644 510 583 484 C616 548 681 568 757 555" class="contour"/>
+  <path d="M675 120 C626 220 636 285 690 336 C635 365 615 412 674 454 C621 478 612 526 669 579" class="water"/>
+  <text x="694" y="587" class="label" fill="#267ba0">stream</text>
+  <path d="M115 543 C250 535 342 530 462 539 C580 548 688 541 811 535" class="road"/>
+  <text x="370" y="575" class="label">road</text>
+  <g class="settle"><rect x="500" y="550" width="18" height="18"/><rect x="526" y="548" width="18" height="18"/><rect x="514" y="574" width="18" height="18"/><rect x="542" y="576" width="18" height="18"/></g>
+  <text x="485" y="612" class="label">clustered settlement</text>
+  <line x1="135" y1="260" x2="790" y2="260" class="profile"/><text x="118" y="250" class="label" fill="#b63b2e">A</text><text x="798" y="267" class="label" fill="#b63b2e">B</text>
+  <g transform="translate(900 110)"><path d="M35 0 L65 74 L35 57 L5 74 Z" fill="#18324b"/><text x="35" y="100" text-anchor="middle" class="label">N</text></g>
+  <rect x="855" y="260" width="210" height="310" rx="10" class="box"/>
+  <text x="875" y="292" class="label" font-weight="700">Map key</text>
+  <line x1="875" y1="326" x2="925" y2="326" class="contour"/><text x="938" y="332" class="small">contour</text>
+  <line x1="875" y1="365" x2="925" y2="365" class="water"/><text x="938" y="371" class="small">stream</text>
+  <line x1="875" y1="404" x2="925" y2="404" class="road"/><text x="938" y="410" class="small">road</text>
+  <line x1="875" y1="443" x2="925" y2="443" class="profile"/><text x="938" y="449" class="small">A–B line</text>
+  <text x="875" y="490" class="small">Contour interval:</text><text x="875" y="515" class="small">20 metres</text>
+  <text x="875" y="548" class="small">Grid spacing:</text><text x="875" y="570" class="small">1 km per square</text>
+  <text x="550" y="716" class="small" text-anchor="middle">All place features and elevations on this teaching diagram are fictional exercise data.</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="650" viewBox="0 0 820 650">
+<rect width="100%" height="100%" fill="#fff"/><style>text{font-family:Arial,sans-serif;fill:#193044}.title{font-size:22px;font-weight:bold}.lab{font-size:14px}.sea{font-size:14px;font-style:italic;fill:#4b7485}.outline{fill:#f4eed8;stroke:#344f60;stroke-width:4}.river{stroke:#3689ad;stroke-width:4;fill:none}.mount{stroke:#765c3d;stroke-width:5;fill:none;stroke-dasharray:7 5}.region{fill:#d5c58b;opacity:.55;stroke:#a39156;stroke-width:1}</style>
+<text x="410" y="32" text-anchor="middle" class="title">Selected African regions and rivers (schematic)</text>
+<path class="outline" d="M245 75 L338 63 L421 81 L487 72 L539 101 L587 135 L590 177 L622 204 L605 245 L619 283 L603 321 L613 363 L590 408 L568 452 L534 500 L500 547 L467 584 L437 573 L410 545 L381 502 L354 457 L325 415 L300 371 L280 324 L260 281 L244 234 L233 187 L222 140 Z"/>
+<ellipse class="region" cx="379" cy="170" rx="118" ry="48"/><text x="379" y="176" text-anchor="middle" class="lab">Sahara</text>
+<ellipse class="region" cx="391" cy="355" rx="88" ry="75"/><text x="391" y="359" text-anchor="middle" class="lab">Congo Basin</text>
+<ellipse class="region" cx="454" cy="480" rx="66" ry="50"/><text x="454" y="484" text-anchor="middle" class="lab">Kalahari</text>
+<path class="mount" d="M255 94L280 105L306 98L331 110"/><text x="286" y="83" text-anchor="middle" class="lab">Atlas Mountains</text>
+<path class="mount" d="M489 162L480 202L500 239L489 280L510 324L500 369L517 414L516 457"/><text x="552" y="300" class="lab">East African</text><text x="552" y="319" class="lab">Rift System</text>
+<ellipse class="region" cx="500" cy="183" rx="42" ry="31"/><text x="500" y="188" text-anchor="middle" class="lab">Ethiopian</text><text x="500" y="205" text-anchor="middle" class="lab">Highlands</text>
+<path class="river" d="M493 222C479 197 465 177 442 159C427 145 416 127 409 103"/><text x="456" y="151" class="lab">Nile</text>
+<path class="river" d="M488 372C458 362 431 361 401 365C371 369 345 367 312 359"/><text x="369" y="385" class="lab">Congo</text>
+<path class="river" d="M267 298C290 285 311 278 322 293C334 310 342 330 344 348C346 365 342 383 331 397"/><text x="281" y="282" class="lab">Niger</text>
+<path class="river" d="M443 424C466 435 489 445 516 450C541 455 561 452 584 443"/><text x="519" y="438" class="lab">Zambezi</text>
+<text x="96" y="265" class="sea">Atlantic Ocean</text><text x="622" y="330" class="sea">Indian Ocean</text><text x="365" y="48" class="sea">Mediterranean Sea</text>
+<text x="410" y="627" text-anchor="middle" class="lab">Generalised locator only; rivers and boundaries are not plotted to scale.</text>
+</svg>

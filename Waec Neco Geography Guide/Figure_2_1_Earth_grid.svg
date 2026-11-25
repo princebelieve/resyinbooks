@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Earth's geographic grid and tilted axis</title>
+  <desc id="desc">A globe with the Equator, two parallels, a Prime Meridian and another meridian, with north and south poles and a tilted axis labelled.</desc>
+  <defs><clipPath id="globe"><circle cx="390" cy="310" r="205"/></clipPath><style>
+    .outline{fill:#eaf5ff;stroke:#18324b;stroke-width:5}.grid{fill:none;stroke:#34799f;stroke-width:3}.equator{fill:none;stroke:#bc4a27;stroke-width:5}.axis{stroke:#4d5e32;stroke-width:5;stroke-dasharray:10 7}.lead{stroke:#243b53;stroke-width:2.5}.label{font:22px Arial,sans-serif;fill:#162f46}.small{font:18px Arial,sans-serif;fill:#162f46}.head{font:700 30px Arial,sans-serif;fill:#10283f}
+  </style></defs>
+  <rect width="900" height="620" fill="#fff"/>
+  <text x="450" y="48" class="head" text-anchor="middle">Latitude and longitude form a geographic grid</text>
+  <circle cx="390" cy="310" r="205" class="outline"/>
+  <g clip-path="url(#globe)">
+    <ellipse cx="390" cy="310" rx="203" ry="92" class="equator"/>
+    <ellipse cx="390" cy="220" rx="184" ry="61" class="grid"/>
+    <ellipse cx="390" cy="400" rx="184" ry="61" class="grid"/>
+    <ellipse cx="390" cy="310" rx="93" ry="204" class="grid"/>
+    <ellipse cx="390" cy="310" rx="155" ry="204" class="grid" transform="rotate(26 390 310)"/>
+    <line x1="300" y1="510" x2="480" y2="110" class="axis"/>
+  </g>
+  <circle cx="480" cy="110" r="6" fill="#4d5e32"/><circle cx="300" cy="510" r="6" fill="#4d5e32"/>
+  <text x="503" y="114" class="small">North Pole</text><text x="198" y="534" class="small">South Pole</text>
+  <line x1="564" y1="310" x2="715" y2="310" class="lead"/><text x="727" y="317" class="label" fill="#9c3419">Equator (0°)</text>
+  <line x1="534" y1="220" x2="704" y2="186" class="lead"/><text x="710" y="192" class="label">Parallel of latitude</text>
+  <line x1="485" y1="165" x2="668" y2="112" class="lead"/><text x="677" y="116" class="label">Meridian of longitude</text>
+  <line x1="300" y1="510" x2="180" y2="558" class="lead"/><text x="43" y="584" class="small">Axis tilted about 23.5° from the perpendicular to Earth's orbital plane</text>
+  <text x="55" y="296" class="small">0° longitude</text><text x="55" y="321" class="small">Prime Meridian</text>
+  <line x1="178" y1="315" x2="190" y2="315" class="lead"/>
+</svg>

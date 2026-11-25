@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="650" viewBox="0 0 760 650">
+<rect width="100%" height="100%" fill="#fff"/><style>text{font-family:Arial,sans-serif;fill:#182f40}.title{font-size:22px;font-weight:bold}.lab{font-size:14px}.city{font-size:13px;font-weight:bold}.country{font-size:14px;font-style:italic}.border{fill:#f5efd9;stroke:#304c5a;stroke-width:4}.river{fill:none;stroke:#3489b2;stroke-width:5}.high{fill:#bd9a64;stroke:#7e633a;stroke-width:1}</style>
+<text x="380" y="30" text-anchor="middle" class="title">Nigeria: generalised location and selected features</text>
+<path class="border" d="M164 104 L242 77 L357 79 L455 92 L520 93 L566 121 L565 163 L601 190 L588 224 L611 259 L579 294 L590 331 L561 357 L566 388 L541 411 L542 444 L510 462 L502 493 L471 501 L448 530 L413 535 L389 561 L356 562 L324 547 L286 550 L263 532 L229 528 L207 500 L180 481 L169 449 L147 425 L155 390 L135 357 L151 323 L137 290 L154 255 L139 224 L155 190 L141 159 L164 134 Z"/>
+<text x="68" y="250" class="country">Benin</text><text x="354" y="62" class="country">Niger</text><text x="620" y="197" class="country">Chad</text><text x="625" y="392" class="country">Cameroon</text><text x="370" y="615" text-anchor="middle" class="country">Gulf of Guinea</text>
+<path class="river" d="M197 149 C216 186 210 220 231 251 C249 280 267 300 283 326 C294 347 286 368 270 388 C255 407 261 432 282 454 C302 477 315 498 322 529"/>
+<path class="river" d="M487 269 C449 279 423 294 395 313 C367 328 334 331 292 326"/>
+<text x="180" y="174" class="lab" fill="#226b8c">Niger</text><text x="410" y="284" class="lab" fill="#226b8c">Benue</text><text x="287" y="338" class="lab" fill="#226b8c">Lokoja</text>
+<ellipse class="high" cx="361" cy="250" rx="28" ry="18"/><text x="361" y="254" text-anchor="middle" class="lab">Jos</text><text x="365" y="224" text-anchor="middle" class="lab">Jos Plateau</text>
+<circle cx="186" cy="424" r="5" fill="#a74232"/><text x="114" y="446" class="city">Lagos</text>
+<circle cx="329" cy="303" r="5" fill="#a74232"/><text x="329" y="293" text-anchor="middle" class="city">Abuja</text>
+<circle cx="275" cy="165" r="5" fill="#a74232"/><text x="267" y="152" class="city">Kano</text>
+<circle cx="370" cy="497" r="5" fill="#a74232"/><text x="377" y="513" class="city">Port Harcourt</text>
+<path d="M684 100V53 M684 53L675 69 M684 53L693 69" stroke="#1e3544" stroke-width="3" fill="none"/><text x="684" y="43" text-anchor="middle" class="lab">N</text>
+<text x="380" y="643" text-anchor="middle" class="lab">Generalised schematic, not to scale; use an official map for exact boundaries and locations.</text>
+</svg>

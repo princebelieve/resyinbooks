@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Three processes that form rainfall</title>
+  <desc id="desc">Three panels show convectional uplift from heated ground, orographic uplift over a mountain with windward rain and a leeward rain shadow, and frontal uplift where warmer air rises over colder air.</desc>
+  <defs><marker id="up" markerWidth="10" markerHeight="10" refX="5" refY="2" orient="auto"><path d="M0 10 L5 0 L10 10 Z" fill="#267ba0"/></marker><style>
+    .panel{fill:#fbfdff;stroke:#c4d2dd;stroke-width:2}.head{font:700 25px Arial,sans-serif;fill:#10283f;text-anchor:middle}.lab{font:18px Arial,sans-serif;fill:#203b50;text-anchor:middle}.cloud{fill:#e8f0f4;stroke:#8299a8;stroke-width:2}.rain{stroke:#2586aa;stroke-width:4}.air{fill:none;stroke:#267ba0;stroke-width:4;marker-end:url(#up)}.ground{fill:#cfe0bc;stroke:#526b45;stroke-width:3}.sun{fill:#f6ca58;stroke:#b67d16;stroke-width:2}.warm{fill:#e5a365;stroke:#aa7040;stroke-width:2}.cold{fill:#a9cee0;stroke:#4b8098;stroke-width:2}
+  </style></defs>
+  <rect width="1200" height="700" fill="#fff"/><text x="600" y="48" class="head" style="font-size:31px">Air rises, cools and may produce rain</text>
+  <rect x="28" y="88" width="360" height="535" rx="16" class="panel"/><rect x="420" y="88" width="360" height="535" rx="16" class="panel"/><rect x="812" y="88" width="360" height="535" rx="16" class="panel"/>
+  <text x="208" y="132" class="head">Convectional</text>
+  <path d="M48 456 Q215 430 368 456 L368 605 L48 605 Z" class="ground"/>
+  <circle cx="110" cy="212" r="34" class="sun"/><path d="M110 158 L110 142 M57 212 L41 212 M163 212 L179 212 M73 175 L61 163 M147 175 L159 163" stroke="#b67d16" stroke-width="4"/>
+  <path d="M182 433 C178 380 191 332 207 285" class="air"/><path d="M252 437 C263 380 253 335 238 286" class="air"/>
+  <path d="M155 256 C150 228 178 211 202 222 C218 196 260 201 269 230 C299 220 322 245 310 270 L177 271 Z" class="cloud"/>
+  <g class="rain"><line x1="195" y1="277" x2="185" y2="312"/><line x1="225" y1="278" x2="215" y2="313"/><line x1="255" y1="277" x2="245" y2="312"/></g>
+  <text x="208" y="515" class="lab">surface heating</text><text x="208" y="547" class="lab">rising moist air</text><text x="208" y="579" class="lab">showers may form</text>
+  <text x="600" y="132" class="head">Orographic</text>
+  <path d="M438 465 L535 436 L608 278 L674 428 L760 463 L760 605 L438 605 Z" class="ground"/>
+  <path d="M453 360 C487 350 518 342 553 324" fill="none" stroke="#267ba0" stroke-width="4" marker-end="url(#up)"/>
+  <path d="M526 250 C518 222 550 204 574 215 C588 188 628 195 636 221 C666 211 686 237 674 262 L545 265 Z" class="cloud"/>
+  <g class="rain"><line x1="557" y1="267" x2="548" y2="302"/><line x1="585" y1="267" x2="576" y2="302"/><line x1="613" y1="267" x2="604" y2="302"/></g>
+  <path d="M691 370 C714 369 733 370 752 377" fill="none" stroke="#be8b42" stroke-width="4" marker-end="url(#up)"/>
+  <text x="507" y="495" class="lab">windward: air rises</text><text x="704" y="495" class="lab">leeward: often drier</text><text x="600" y="547" class="lab">rain shadow tendency</text><text x="600" y="579" class="lab">depends on wind and moisture</text>
+  <text x="992" y="132" class="head">Frontal</text>
+  <path d="M830 465 L935 465 L1050 335 L1160 335 L1160 605 L830 605 Z" class="ground"/>
+  <path d="M835 438 L957 438 L1029 362 L1029 438 Z" class="cold"/>
+  <path d="M875 285 C934 283 987 318 1043 350 C1082 374 1125 381 1150 379 L1150 329 C1088 327 1048 309 1000 277 C950 245 907 236 865 246 Z" class="warm"/>
+  <path d="M1000 329 C1013 290 1017 264 1010 230" class="air"/>
+  <path d="M965 221 C959 195 987 180 1008 190 C1021 165 1057 171 1064 194 C1091 186 1111 208 1100 231 L977 233 Z" class="cloud"/>
+  <g class="rain"><line x1="987" y1="237" x2="977" y2="270"/><line x1="1017" y1="237" x2="1007" y2="270"/><line x1="1047" y1="237" x2="1037" y2="270"/></g>
+  <text x="904" y="505" class="lab">colder, denser air</text><text x="1066" y="505" class="lab">warmer air rises</text><text x="992" y="547" class="lab">cloud and precipitation</text><text x="992" y="579" class="lab">near an air-mass boundary</text>
+  <text x="600" y="670" class="lab">Schematic processes; rainfall is not guaranteed in every situation.</text>
+</svg>

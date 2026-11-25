@@ -1,7 +1,7 @@
-# Files for Prof
+﻿# Files for Prof
 
-This folder contains one copy of each current deliverable: the reflowable EPUB, digital reading PDF, A5 print interior PDF, two-up PDF, editable indexed Word manuscript and standalone front-cover JPEG.
+This folder contains the current EPUB, digital reading PDF, A5 print interior PDF, two-up print PDF and standalone front-cover JPEG. The A5 and two-up files are print-only; the digital PDF and EPUB provide digital navigation.
 
-The A5 print interior uses 11 pt body text and an 11 pt, two-page, one-column Contents with all 25 chapter titles and opening page numbers. The A5 and two-up files are print-only; the A4 PDF and EPUB provide digital navigation.
+**Use this updated editable Word manuscript:** `Serenity_and_Tranquillity_Interior_Edit_Indexed_TOC_Updated.docx`. Its Contents lists all 25 chapter titles with current page numbers and working links. Word's subject index was refreshed at the same time. All 25 displayed page references were compared with their chapter bookmark destinations in Word; none differed. The earlier DOCX remains alongside it because it was open in Word during the repair.
 
-There is no current full-wrap print cover in this package. The print provider's template and paper/binding specifications are needed to prepare one for the 346-page interior.
+The A5 print Contents spans two pages and lists complete chapter titles and opening page numbers. There is no current full-wrap print cover in this package; the print provider's template and paper/binding specifications are needed to prepare one.

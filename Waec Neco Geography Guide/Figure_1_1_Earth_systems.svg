@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720" role="img" aria-labelledby="title desc">
+  <title id="title">Interactions among Earth's spheres and people</title>
+  <desc id="desc">Atmosphere, hydrosphere, lithosphere and biosphere surround people and the built environment. Two-way arrows show exchanges of rainfall and runoff, weathering and soil formation, vegetation cover, and land use and resource use.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34495e"/></marker>
+    <marker id="arrow2" markerWidth="10" markerHeight="10" refX="2" refY="5" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#34495e"/></marker>
+    <style>
+      .node { stroke:#18324b; stroke-width:3; rx:22; }
+      .head { font:700 28px Arial,sans-serif; fill:#10283f; text-anchor:middle; }
+      .sub { font:19px Arial,sans-serif; fill:#17324a; text-anchor:middle; }
+      .link { stroke:#34495e; stroke-width:3; marker-start:url(#arrow2); marker-end:url(#arrow); fill:none; }
+      .label { font:18px Arial,sans-serif; font-weight:600; fill:#10283f; text-anchor:middle; }
+    </style>
+  </defs>
+  <rect width="1100" height="720" fill="#ffffff"/>
+  <text x="550" y="48" class="head">Earth systems are connected</text>
+  <rect x="390" y="90" width="320" height="120" fill="#d9efff" class="node"/>
+  <text x="550" y="137" class="head">Atmosphere</text><text x="550" y="173" class="sub">air and weather</text>
+  <rect x="65" y="290" width="320" height="120" fill="#d7f3ff" class="node"/>
+  <text x="225" y="337" class="head">Hydrosphere</text><text x="225" y="373" class="sub">surface water and groundwater</text>
+  <rect x="715" y="290" width="320" height="120" fill="#eadfce" class="node"/>
+  <text x="875" y="337" class="head">Lithosphere</text><text x="875" y="373" class="sub">rock, landforms and soil</text>
+  <rect x="390" y="505" width="320" height="120" fill="#dff1d8" class="node"/>
+  <text x="550" y="552" class="head">Biosphere</text><text x="550" y="588" class="sub">living organisms</text>
+  <path d="M405 207 C330 230 290 250 275 282" class="link"/>
+  <text x="315" y="233" class="label">rainfall / evaporation</text>
+  <path d="M695 207 C770 230 810 250 825 282" class="link"/>
+  <text x="785" y="233" class="label">weathering / dust</text>
+  <path d="M385 365 C450 420 480 460 490 500" class="link"/>
+  <text x="420" y="445" class="label">water / habitats</text>
+  <path d="M715 365 C650 420 620 460 610 500" class="link"/>
+  <text x="680" y="445" class="label">soil / nutrients</text>
+  <rect x="445" y="275" width="210" height="150" rx="70" fill="#fff0bd" stroke="#8c5d16" stroke-width="3"/>
+  <text x="550" y="328" class="head" style="font-size:24px">People and</text>
+  <text x="550" y="360" class="head" style="font-size:24px">built environment</text>
+  <text x="550" y="395" class="sub">depend on and change each sphere</text>
+  <path d="M450 310 C420 300 405 300 390 315" class="link"/>
+  <path d="M650 310 C680 300 695 300 710 315" class="link"/>
+  <path d="M500 425 C490 460 490 475 505 505" class="link"/>
+  <path d="M600 425 C610 460 610 475 595 505" class="link"/>
+  <text x="550" y="680" class="sub">Examples: land use • water use • pollution control • conservation</text>
+</svg>

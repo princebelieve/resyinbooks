@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700" role="img" aria-labelledby="title desc">
+  <title id="title">The rock cycle</title>
+  <desc id="desc">Magma cools to form igneous rock. Exposed rocks weather and erode to sediment. Burial, compaction and cementation form sedimentary rock. Heat and pressure form metamorphic rock. Melting can form magma again. Arrows show one possible route, not a fixed sequence.</desc>
+  <defs>
+    <marker id="arr" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0 0 L11 5.5 L0 11 Z" fill="#34495e"/></marker>
+    <style>
+      .node{stroke:#18324b;stroke-width:3;rx:24}.head{font:700 26px Arial,sans-serif;fill:#10283f;text-anchor:middle}.sub{font:18px Arial,sans-serif;fill:#243b53;text-anchor:middle}.arrow{fill:none;stroke:#34495e;stroke-width:4;marker-end:url(#arr)}.label{font:17px Arial,sans-serif;font-weight:600;fill:#1b344a;text-anchor:middle}.note{font:19px Arial,sans-serif;fill:#34495e;text-anchor:middle}
+    </style>
+  </defs>
+  <rect width="1100" height="700" fill="#fff"/>
+  <text x="550" y="45" class="head">Rock cycle: a set of connected pathways</text>
+  <rect x="415" y="85" width="270" height="105" fill="#f6d98b" class="node"/>
+  <text x="550" y="130" class="head">Magma</text><text x="550" y="160" class="sub">molten rock below the surface</text>
+  <rect x="760" y="250" width="275" height="115" fill="#efb38a" class="node"/>
+  <text x="897" y="298" class="head">Igneous rock</text><text x="897" y="329" class="sub">cooling and crystallisation</text>
+  <rect x="650" y="500" width="300" height="115" fill="#e5d1b6" class="node"/>
+  <text x="800" y="548" class="head">Sediment</text><text x="800" y="579" class="sub">weathered and transported material</text>
+  <rect x="150" y="500" width="330" height="115" fill="#d7d8dd" class="node"/>
+  <text x="315" y="548" class="head">Sedimentary rock</text><text x="315" y="579" class="sub">burial, compaction and cementation</text>
+  <rect x="65" y="250" width="320" height="115" fill="#b6d1df" class="node"/>
+  <text x="225" y="298" class="head">Metamorphic rock</text><text x="225" y="329" class="sub">heat, pressure and fluids</text>
+  <path d="M685 145 C765 160 835 200 870 240" class="arrow"/>
+  <text x="806" y="173" class="label">cooling</text>
+  <path d="M900 368 C923 425 900 466 861 495" class="arrow"/>
+  <text x="963" y="439" class="label">weathering, erosion</text>
+  <path d="M650 558 C585 602 535 603 487 558" class="arrow"/>
+  <text x="565" y="644" class="label">burial and lithification</text>
+  <path d="M217 495 C178 444 180 408 205 371" class="arrow"/>
+  <text x="106" y="440" class="label">heat and pressure</text>
+  <path d="M252 245 C324 151 372 136 408 137" class="arrow"/>
+  <text x="326" y="113" class="label">melting</text>
+  <text x="550" y="680" class="note">Other pathways are possible; the cycle does not follow one compulsory order.</text>
+</svg>

@@ -11,7 +11,7 @@ EDGE=Path('C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe')
 def build_html(a5: bool):
     chapters=book.collect_chapters(); back=book.collect_backmatter(); sizes='''@page{size:A5 portrait;margin:18mm 16mm 17mm 20mm;@bottom-center{content:counter(page);font:9pt Georgia;color:#173f35}}''' if a5 else '''@page{size:A4 portrait;margin:20mm 21mm 18mm 22mm;@bottom-center{content:counter(page);font:9pt Georgia;color:#173f35}}'''
     body_size='10.2pt' if a5 else '11.2pt'
-    css=sizes+f'''*{{box-sizing:border-box}}body{{font-family:Georgia,serif;font-size:{body_size};line-height:1.42;color:#222;margin:0}}h1,h2{{font-family:Georgia,serif;break-after:avoid-page}}h1{{font-size:18pt;color:#173f35;text-align:center;margin:1.2em 0 .8em}}h2{{font-size:11.5pt;color:#173f35;margin:1.25em 0 .35em}}p{{text-align:justify;margin:.45em 0 .65em;orphans:2;widows:2}}.title{{page-break-after:always;text-align:center;padding-top:24%}}.title h1{{font-size:27pt;line-height:1.1}}.subtitle{{font-size:13pt}}.author{{font-size:15pt;margin-top:2.5em}}.copyright{{page-break-after:always;padding-top:55%}}.cover{{page-break-after:always;height:250mm;display:flex;align-items:center;justify-content:center}}.cover img{{max-width:100%;max-height:100%;object-fit:contain}}.contents{{page-break-after:always}}.contents li{{margin:.45em 0}}.chapter{{page-break-before:always}}.chapterlabel{{text-align:center;color:#a46a14;font-weight:bold;margin:13% 0 1em}}.chapter h1{{font-size:21pt;margin:0 0 1.5em}}.backmatter{{page-break-before:always}}.backheading{{page-break-before:always}}a{{color:#173f35;text-decoration:none}}table{{border-collapse:collapse;width:100%;font-size:8.6pt;page-break-inside:auto}}tr{{break-inside:avoid}}td,th{{border:.5pt solid #aaa;padding:4pt;vertical-align:top}}th{{background:#eaf0ed}}'''
+    css=sizes+f'''*{{box-sizing:border-box}}body{{font-family:Georgia,serif;font-size:{body_size};line-height:1.42;color:#222;margin:0}}h1,h2{{font-family:Georgia,serif;break-after:avoid-page}}h1{{font-size:18pt;color:#173f35;text-align:center;margin:1.2em 0 .8em}}h2{{font-size:11.5pt;color:#173f35;margin:1.25em 0 .35em}}p{{text-align:justify;margin:.45em 0 .65em;orphans:2;widows:2}}.title{{page-break-after:always;text-align:center;padding-top:24%}}.title h1{{font-size:27pt;line-height:1.1}}.subtitle{{font-size:13pt}}.author{{font-size:15pt;margin-top:2.5em}}.copyright{{page-break-after:always;padding-top:55%}}.cover{{page-break-after:always;height:250mm;display:flex;align-items:center;justify-content:center}}.cover img{{max-width:100%;max-height:100%;object-fit:contain}}.contents{{page-break-after:always}}.toc-row{{margin:.45em 0}}.toc-subrow{{margin:.3em 0 .3em 1.5em;font-size:.92em}}.chapter{{page-break-before:always}}.chapterlabel{{text-align:center;color:#a46a14;font-weight:bold;margin:13% 0 1em}}.chapter h1{{font-size:21pt;margin:0 0 1.5em}}.backmatter{{page-break-before:always}}.backheading{{page-break-before:always}}a{{color:#173f35;text-decoration:none}}table{{border-collapse:collapse;width:100%;font-size:8.6pt;page-break-inside:auto}}tr{{break-inside:avoid}}td,th{{border:.5pt solid #aaa;padding:4pt;vertical-align:top}}th{{background:#eaf0ed}}'''
     def esc(x): return escape(x,quote=True)
     out=['<!doctype html><html lang="en"><head><meta charset="utf-8"><title>'+esc(book.TITLE)+'</title><style>'+css+'</style></head><body>']
     if not a5:
@@ -20,13 +20,14 @@ def build_html(a5: bool):
     out.append(f'<section class="title"><h1>{esc(book.TITLE)}</h1><p class="subtitle">{esc(book.SUBTITLE)}</p><p class="author">{esc(book.AUTHOR)}</p><p>{esc(book.PUBLISHER)}</p></section>')
     isbn_line=f'<p>ISBN {esc(book.PRINT_ISBN)}</p>' if a5 else ''
     out.append(f'<section class="copyright"><h1>Copyright Page</h1><p>© 2026 {esc(book.AUTHOR)}</p><p>All rights reserved.</p><p>No part of this publication may be reproduced, stored in a retrieval system, transmitted or distributed in any form or by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior written permission of the author, except for brief quotations used for purposes of review, scholarship or criticism.</p><p>First Edition, 2026</p>{isbn_line}<p>Published by:<br>{esc(book.PUBLISHER)}<br>Nigeria</p></section>')
-    out.append('<section class="contents"><h1>Contents</h1><ol>')
-    for n,_,title,_ in chapters: out.append(f'<li><a href="#chapter-{n}">Chapter {n}: {esc(title)}</a></li>')
+    out.append('<section class="contents"><h1>Contents</h1><div class="toc-list">')
+    for n,_,title,_ in chapters: out.append(f'<div class="toc-row"><a href="#chapter-{n}">Chapter {n}: {esc(title)}</a></div>')
     back_heads=[t for t in back if book.TOP_BACK_RE.match(t)]
-    out.append('<li><a href="#back-matter">Back Matter</a><ol>')
-    for j,t in enumerate(back_heads): out.append(f'<li><a href="#back-{j}">{esc(t.title())}</a></li>')
-    out.append('</ol></li>')
-    out.append('</ol></section>')
+    out.append('<div class="toc-row"><a href="#back-matter">Back Matter</a></div>')
+    for j,t in enumerate(back_heads):
+        label=re.sub(r'^\d+\.\s*','',t).title()
+        out.append(f'<div class="toc-subrow"><a href="#back-{j}">{esc(label)}</a></div>')
+    out.append('</div></section>')
     for n,label,title,paras in chapters:
         out.append(f'<section class="chapter" id="chapter-{n}"><div class="chapterlabel">{esc(label)}</div><h1>{esc(title)}</h1>')
         for p in paras:

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="560" viewBox="0 0 700 560" role="img" aria-labelledby="title desc">
+  <title id="title">Compass rose showing bearings</title>
+  <desc id="desc">Eight directions radiate from a centre. Bearings are measured clockwise from north: 000, 045, 090, 135, 180, 225, 270 and 315 degrees.</desc>
+  <defs><style>.ring{fill:#f7fbff;stroke:#18324b;stroke-width:4}.ray{stroke:#38556f;stroke-width:3}.major{stroke:#aa482b;stroke-width:5}.label{font:700 24px Arial,sans-serif;fill:#142f46;text-anchor:middle}.small{font:19px Arial,sans-serif;fill:#314b61;text-anchor:middle}.title{font:700 30px Arial,sans-serif;fill:#10283f;text-anchor:middle}</style></defs>
+  <rect width="700" height="560" fill="#fff"/><text x="350" y="42" class="title">Compass points and bearings</text>
+  <circle cx="350" cy="300" r="205" class="ring"/>
+  <line x1="350" y1="95" x2="350" y2="505" class="major"/><line x1="145" y1="300" x2="555" y2="300" class="major"/>
+  <line x1="205" y1="155" x2="495" y2="445" class="ray"/><line x1="495" y1="155" x2="205" y2="445" class="ray"/>
+  <circle cx="350" cy="300" r="8" fill="#142f46"/>
+  <text x="350" y="83" class="label">N 000°</text><text x="350" y="538" class="label">S 180°</text>
+  <text x="585" y="308" class="label">E 090°</text><text x="112" y="308" class="label">W 270°</text>
+  <text x="500" y="143" class="small">NE 045°</text><text x="500" y="473" class="small">SE 135°</text>
+  <text x="200" y="473" class="small">SW 225°</text><text x="200" y="143" class="small">NW 315°</text>
+  <path d="M350 300 L350 123 A177 177 0 0 1 475 175" fill="none" stroke="#557d35" stroke-width="5"/>
+  <path d="M465 166 L480 177 L461 184" fill="#557d35"/>
+  <text x="416" y="235" class="small">clockwise</text>
+</svg>

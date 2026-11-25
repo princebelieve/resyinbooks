@@ -1,0 +1,717 @@
+REVISION HANDBOOK FOR WAEC/NECO GEOGRAPHY
+A Comprehensive Guide to Physical, Human and Practical Geography
+Prof. Johnson Agharese Egonmwan
+COMPLETE 18-CHAPTER EDUCATIONAL MANUSCRIPT • REVISED EDITION
+Contents
+Chapter 1. Introduction to Geography
+Chapter 2. The Earth and the Solar System
+Chapter 3. Map Reading and Interpretation
+Chapter 4. Rocks, Minerals and Weathering
+Chapter 5. Landforms and Their Development
+Chapter 6. Weather and Climate
+Chapter 7. Vegetation, Soils and Conservation
+Chapter 8. Population Geography
+Chapter 9. Settlement Geography
+Chapter 10. Economic Activities and Resources
+Chapter 11. Transportation and Communication
+Chapter 12. Trade and Tourism
+Chapter 13. Manufacturing Industries
+Chapter 14. Natural Resources, Energy and Conservation
+Chapter 15. Regional Geography of Nigeria
+Chapter 16. Africa and the World
+Chapter 17. Practical Geography and Fieldwork
+Chapter 18. Examination Practice and Model Answers
+Preface
+Geography enables us to understand the Earth, its physical features, the distribution of natural resources, human activities and the relationships between people and their environment. For candidates preparing for WAEC and NECO examinations, success requires more than memorising definitions: students must interpret maps, perform calculations, draw diagrams and explain geographical processes. This handbook combines textbook explanations with Nigerian and African examples, worked solutions and examination-style practice.
+How to use this handbook
+Read the learning objectives before beginning each chapter.
+Study the explanations and work through each calculation independently.
+Use the diagram specifications as a guide to producing accurate labelled artwork.
+Attempt objective and theory questions before consulting the answers.
+Check the applicable current examination syllabus and instructions.
+CHAPTER 1
+Introduction to Geography
+Learning objectives
+Define Geography; describe its branches and scope; distinguish physical and human environments; explain the importance of Geography and its major practical skills.
+Meaning and scope of Geography
+Geography is the systematic study of the Earth's surface, the natural and human phenomena found there, their spatial distribution, and the relationships between people and their environment. The word originates from Greek terms meaning Earth and description or writing. Modern Geography goes beyond describing places: it explains geographical patterns, how they change, and their consequences.
+A geographer may investigate why a settlement developed beside a river, why rainfall varies across Nigeria, or how road construction influences the growth of a town. Geography combines observation, description, explanation, measurement, mapping and analysis.
+The scope of Geography includes landforms, weather and climate, rivers and oceans, soil and vegetation, population and settlements, agriculture, industry, trade, transportation, natural resources, environmental management and practical map work.
+Major branches of Geography
+Physical Geography studies natural features and processes. Geomorphology investigates landforms; climatology examines long-term atmospheric patterns; meteorology studies weather processes; hydrology concerns water; biogeography concerns the distribution of living things; and soil geography examines soil properties and distribution.
+Human Geography studies people and activities in space. Its fields include population geography, settlement geography, economic geography, transport geography, urban geography and political geography. Examples include the movement of people to Lagos and the development of commercial centres.
+Regional Geography combines physical and human characteristics to examine a specific region, such as Nigeria or West Africa. Practical Geography uses maps, fieldwork, statistics, photographs, surveying and spatial information to measure and interpret geographical conditions. Environmental Geography focuses on interactions between society and nature, such as deforestation, erosion and pollution.
+The geographical environment
+The geographical environment comprises natural and human-made conditions within which life occurs. Natural features include land, air, water, soil, vegetation and wildlife. Human-made features include roads, farms, houses, factories and markets.
+Four broad components of the Earth system are the atmosphere (gases surrounding Earth), hydrosphere (water), lithosphere (rigid outer Earth) and biosphere (areas supporting living organisms). These components interact continuously. Rainfall supplies rivers and soil water; vegetation influences runoff and soil stability; and land use affects the quality of air and water.
+Human–environment relationships
+The environment influences people: reliable rainfall and fertile soils can support crop farming, while mineral deposits may attract mining and industries. People also transform the environment through construction, farming, transport networks, dam building and resource extraction. Some changes are beneficial, but others can increase flooding, erosion or pollution.
+Responsible management includes sustainable agriculture, afforestation, soil conservation, careful urban planning and pollution control. Geographical knowledge helps identify where development is appropriate and what environmental safeguards are needed.
+Importance of Geography
+Geography contributes to agricultural planning, transport and settlement planning, disaster preparedness, resource management, tourism, national development and environmental protection. It assists governments in deciding where to provide schools, hospitals and roads. It also helps citizens interpret maps, understand weather and assess the consequences of land-use decisions.
+Basic geographical skills
+Students should learn to locate places with coordinates, read map legends, calculate scales and distances, interpret contours and photographs, construct graphs, analyse statistics and draw supported conclusions. A good geographical explanation distinguishes direct observations from possible causes.
+Chapter summary
+Geography studies places, people, natural processes and spatial relationships. Physical, human, regional, practical and environmental Geography provide complementary ways of understanding Earth and human activity.
+Objective practice
+1. The branch concerned with landforms is: A. Demography; B. Geomorphology; C. Economics; D. Linguistics.
+2. Which is a natural environmental feature? A. Highway; B. Factory; C. River; D. Shopping centre.
+3. Population distribution is studied mainly in: A. Human Geography; B. Mineralogy; C. Astronomy; D. Chemistry.
+4. Which instrument is used to determine direction? A. Thermometer; B. Rain gauge; C. Compass; D. Barometer.
+Answers: 1-B; 2-C; 3-A; 4-C.
+Theory practice and model points
+1. Define Geography and explain its scope. Model points: study of Earth, people, places, spatial distributions and environmental relationships; physical and human processes; mapping and analysis.
+2. Explain five contributions of Geography to national development. Model points: agriculture, planning, transport, resource management, disaster management and environmental protection, each with an explanation.
+3. Describe four human effects on the natural environment. Model points: deforestation, pollution, farming, dams, roads, conservation and restoration.
+CHAPTER 2
+The Earth and the Solar System
+Learning objectives
+Describe the Solar System; explain Earth's shape and layers; distinguish rotation and revolution; identify latitude and longitude; calculate local solar time; explain the International Date Line.
+The Solar System
+The Solar System consists of the Sun and celestial bodies held by its gravity: planets, dwarf planets, moons, asteroids, comets and meteoroids. The eight recognised planets, in order of increasing distance from the Sun, are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Pluto is classified as a dwarf planet.
+The Sun is a star and Earth's main energy source. Solar energy drives evaporation and the water cycle, supports photosynthesis, influences weather and climate, and can be harnessed to produce electricity.
+Shape and size of Earth
+Earth is approximately spherical but slightly flattened at the poles and bulging at the Equator: an oblate spheroid. Its mean diameter is approximately 12,742 km, mean radius 6,371 km and equatorial circumference about 40,075 km. Evidence for its curvature includes satellite imagery, Earth's circular shadow during lunar eclipses, circumnavigation, and the gradual disappearance of a departing ship below the horizon.
+Earth's internal structure
+The crust is the relatively thin outer solid layer, with continental and oceanic varieties. The mantle extends beneath it to about 2,900 km depth and consists mostly of solid rock capable of very slow deformation. The liquid outer core and solid inner core consist largely of iron and nickel. Flow of electrically conducting material in the outer core contributes to Earth's magnetic field.
+Rotation and its effects
+Rotation is Earth's spinning from west to east about its axis. The mean solar day is about 24 hours, while a rotation relative to distant stars takes about 23 hours 56 minutes. Rotation produces day and night, contributes to longitude-based local solar time differences, causes the apparent daily movement of the Sun and stars, contributes to the Coriolis effect and helps produce the equatorial bulge.
+The circle of illumination separates the sunlit and dark sides of Earth. Places facing the Sun experience daytime; places turned away experience night.
+Revolution and seasons
+Revolution is Earth's motion around the Sun, taking approximately 365¼ days. Earth's axis is tilted about 23.5 degrees from the perpendicular to its orbital plane. Revolution combined with this tilt changes the angle and duration of sunlight received by each hemisphere and produces the seasons. The Northern Hemisphere generally has summer when tilted towards the Sun and winter when tilted away. The opposite season occurs in the Southern Hemisphere.
+Around the March and September equinoxes, day and night are approximately equal worldwide. Around the June and December solstices, the overhead Sun is at its greatest apparent northward and southward extent, near the Tropics of Cancer and Capricorn respectively. Seasons are not caused simply by varying distance from the Sun.
+Latitude and longitude
+Latitude is angular distance north or south of the Equator. Important parallels are the Equator (0°), Tropic of Cancer (about 23.5° N), Tropic of Capricorn (23.5° S), Arctic Circle (66.5° N) and Antarctic Circle (66.5° S). The poles are at 90° N and 90° S.
+Longitude is angular distance east or west of the Prime Meridian (0°), which passes through Greenwich, England. Meridians join the poles and range to 180° east or west. Latitude and longitude together locate places on Earth's surface.
+Local solar time calculations
+Earth rotates 360° in about 24 hours: 15° corresponds to one hour, and 1° to four minutes of local solar time. Determine the difference in longitude, multiply by four minutes, and add when moving east or subtract when moving west.
+Worked example A: At Greenwich (0°) the local solar time is 12 noon. At 30° E the difference is 30 × 4 = 120 minutes = two hours. The eastern location is later: 2:00 p.m.
+Worked example B: At 15° W it is 10:00 a.m. Find the local solar time at 60° E. Longitude difference is 15 + 60 = 75°. Time difference is 75 × 4 = 300 minutes or five hours. The destination is east, so the answer is 3:00 p.m.
+These calculations concern local solar time, not necessarily official clock time. Nigeria's standard time is West Africa Time (UTC+1).
+International Date Line
+The International Date Line lies approximately along longitude 180° in the Pacific, with deviations around countries and island groups. Travelling westward across it generally advances the calendar date by one day; travelling eastward generally moves the date back one day.
+Chapter summary
+Earth is the third planet from the Sun and has a crust, mantle and core. Rotation accounts for day and night; axial tilt and revolution account for seasons. Latitude and longitude locate places, while longitude differences permit local solar time calculations.
+Objective practice
+1. Earth is an: A. Exact sphere; B. Oblate spheroid; C. Flat disc; D. Cylinder.
+2. Earth rotates: A. East to west; B. West to east; C. North to south; D. South to north.
+3. The Prime Meridian is: A. 0° latitude; B. 0° longitude; C. 90° north; D. 180° latitude.
+4. A 15° difference in longitude represents: A. 15 minutes; B. One hour; C. Two hours; D. Four hours.
+5. The main cause of seasons is: A. Moon phases; B. Axial tilt and revolution; C. Tides; D. Rotation alone.
+Answers: 1-B; 2-B; 3-B; 4-B; 5-B.
+Theory practice and model calculations
+1. Distinguish rotation and revolution and explain effects of each.
+2. Describe four pieces of evidence that Earth is approximately spherical.
+3. At 20° E it is 2:00 p.m. What is local solar time at 5° W? Difference = 25° = 100 minutes. The western location is earlier: 12:20 p.m.
+4. At 45° E it is 3:00 p.m. What is the local solar time at 15° W? Difference = 60° = four hours. Answer: 11:00 a.m.
+CHAPTER 3
+Map Reading and Interpretation
+Learning objectives
+Identify map types and elements; calculate scale, distance and area; use directions, bearings and grid references; interpret contours and gradients; draw cross-sections; interpret settlement, drainage and statistical diagrams.
+Meaning, types and elements of maps
+A map is a scaled representation of all or part of Earth's surface on a flat medium. Physical maps emphasise natural features; political maps show administrative divisions; topographical maps combine detailed physical and human features; thematic maps show a particular subject; and sketch maps simplify spatial relationships.
+Essential elements include title, scale, legend or key, symbols, direction or north arrow, grid and coordinates, map boundary and, when relevant, contour interval, source and date. Always consult the provided map legend because symbols can vary.
+Map scale
+Scale expresses the ratio between map distance and corresponding horizontal ground distance. Three common forms are statement scale (1 cm represents 2 km), representative fraction or RF (1:200,000) and linear or graphic scale (a graduated distance bar).
+At RF 1:50,000, 1 cm represents 50,000 cm = 500 m = 0.5 km. Keep units consistent.
+Worked example A: A road measures 6 cm at 1:50,000. Ground distance = 6 × 50,000 = 300,000 cm = 3 km.
+Worked example B: Two towns are 12 km apart and scale is 1:200,000. Map distance = 1,200,000 cm ÷ 200,000 = 6 cm.
+Worked example C: 4 cm represents 8 km. 8 km = 800,000 cm, and 4:800,000 simplifies to 1:200,000.
+Direction and bearing
+Figure 3.1. Cardinal and intercardinal bearings.
+The cardinal directions are north, east, south and west. Intermediate directions include northeast, southeast, southwest and northwest. A bearing is measured clockwise from north and written with three digits: north 000° (or 360°), east 090°, south 180°, west 270°, northeast 045°, southeast 135°, southwest 225° and northwest 315°.
+To obtain a bearing, mark the starting point, draw a north line and a line to the destination, then measure clockwise from north. Do not reverse the starting point and destination.
+Grid references
+Conventional map grids use eastings (vertical lines increasing eastward) and northings (horizontal lines increasing northward). Read eastings first, then northings. A four-figure reference names a grid square; a six-figure reference estimates the position within that square to tenths in each direction. For instance, 2347 is a four-figure reference; 235476 is a six-figure reference. Always confirm the grid system used by the map.
+Contour lines and relief
+A contour joins points of equal elevation above a stated datum, usually mean sea level. The contour interval is the vertical elevation difference between successive contour lines. Closely spaced lines suggest a steep slope and widely spaced lines a gentle slope. Closed contours increasing inward usually indicate a hill. V-shaped contours crossing a stream typically point upstream towards higher ground. Spur, ridge and valley patterns should be interpreted with elevation values as well as line shapes.
+Gradient
+Gradient = vertical interval ÷ horizontal distance, after converting both to the same units. Example: elevations are 300 m and 100 m and horizontal ground distance is 2 km. Vertical difference = 200 m and horizontal distance = 2,000 m. Gradient = 200:2,000 = 1:10.
+A second example: 4 cm on a 1:50,000 map corresponds to 2,000 m. If vertical difference is 200 m, gradient is 1:10.
+Measuring distance and area
+Use a ruler for a straight route. For a winding river or road, follow the curve using thread, a paper strip or an opisometer and then convert map length to actual distance.
+For a rectangle, area = length × width. Convert both dimensions to ground units before multiplying. At scale 1:50,000, 1 cm represents 0.5 km; therefore 1 cm² represents (0.5 km)² = 0.25 km². The area scale factor must be squared.
+Worked example: A rectangle measures 3 cm by 2 cm on a 1:50,000 map. Ground dimensions are 1.5 km by 1 km. Area = 1.5 km².
+Cross-sections
+A cross-section is a side view of terrain along a marked line such as A–B. Place paper along the line, mark each contour crossing and elevation, transfer distances to graph axes, plot heights and join them into a profile. Label axes, scales and endpoints. Note any vertical exaggeration.
+Map interpretation
+Physical features include rivers, hills, valleys, vegetation and wetlands. Human features include settlements, farms, roads, railways, bridges, industrial areas and schools. Settlements may be nucleated (clustered), linear (along a route) or dispersed (scattered). Drainage patterns include dendritic (tree-like), radial (outward from high ground), trellis (lattice-like) and centripetal (towards a basin).
+Use direct map evidence for conclusions. A road junction may suggest potential commercial accessibility, but the map alone may not prove what activities actually occur there.
+Statistical diagrams
+A bar chart compares categories; a line graph shows change over time; a pie chart shows shares of a total; a population pyramid shows age-sex structure; and a climograph shows monthly rainfall and temperature. For pie charts: sector angle = category ÷ total × 360°.
+Worked example: 50 of 200 people are farmers; sector angle = 50/200 × 360° = 90°. Every diagram needs an appropriate title, axes and units where relevant, scale and key.
+Chapter summary
+Map reading depends on scale, symbols, direction, grid references and contours. Students should practise distance, area and gradient calculations as well as cross-sections and supported interpretation.
+Objective practice
+1. At 1:100,000, 1 cm represents: A. 100 m; B. 1 km; C. 10 km; D. 100 km.
+2. Bearing 090° is: A. North; B. South; C. East; D. West.
+3. Closely spaced contours indicate: A. Steep slope; B. Gentle slope; C. River mouth; D. Sea.
+4. Eastings are read: A. After northings; B. Before northings; C. Only on physical maps; D. As height values.
+5. The angle for 25% of a pie chart is: A. 45°; B. 60°; C. 90°; D. 180°.
+Answers: 1-B; 2-C; 3-A; 4-B; 5-C.
+Theory practice and solutions
+1. A road measures 7 cm at scale 1:100,000. Ground distance = 7 km.
+2. Two places are 12 km apart at 1:300,000. Map distance = 1,200,000 ÷ 300,000 = 4 cm.
+3. A district has 900 farmers out of 2,400 workers. Pie-chart angle = 900/2,400 × 360° = 135°.
+4. Explain four ways contour patterns indicate relief and describe the steps for drawing a cross-section.
+CHAPTER 4
+Rocks, Minerals and Weathering
+Learning objectives
+Distinguish rocks from minerals; explain igneous, sedimentary and metamorphic rocks; describe the rock cycle; compare weathering, erosion and mass movement; discuss Nigeria's mineral resources.
+Rocks and minerals
+A rock is a naturally occurring solid material made of one or more minerals or mineral-like substances. A mineral is generally a naturally occurring inorganic substance with characteristic composition and ordered internal structure. Granite is a rock containing minerals including quartz, feldspar and mica; quartz itself is a mineral.
+Igneous rocks
+Igneous rocks form when molten material cools and solidifies. Intrusive rocks such as granite cool slowly underground and commonly develop larger crystals; extrusive rocks such as basalt solidify at or near the surface and often have smaller crystals. Igneous rocks commonly have interlocking crystals and do not normally contain fossils. Granite and basalt are used in construction and road building.
+Sedimentary rocks
+Sedimentary rocks commonly form as sediments are weathered, transported, deposited, compacted and cemented. Other sedimentary rocks form by chemical precipitation or biological accumulation. Sandstone, shale, limestone and conglomerate are examples. Sedimentary rocks may contain layers and fossils. Petroleum, natural gas, coal and limestone occur in or are associated with sedimentary formations. Nigerian examples include the Niger Delta Basin, Chad Basin and Benue Trough.
+Metamorphic rocks
+Metamorphism changes existing rocks through heat, pressure or chemically active fluids without complete melting. Limestone can form marble; shale can form slate; and granite may become gneiss under appropriate conditions. Some metamorphic rocks display mineral bands. Marble and slate have construction uses.
+Rock cycle
+The rock cycle links melting, cooling, weathering, erosion, deposition, compaction, cementation and metamorphism. Igneous rocks can weather into sediments, become sedimentary, then metamorphic, or take other pathways. The cycle does not follow only one fixed sequence.
+Weathering
+Weathering is the breakdown or alteration of rock in place. Physical weathering reduces rocks to smaller fragments without significant chemical change; processes include salt crystallisation, pressure release, thermal stress and freeze–thaw action in cold conditions.
+Chemical weathering changes minerals through reactions such as solution, carbonation, oxidation and hydrolysis. Warm and wet environments commonly encourage many chemical processes. Biological weathering results from living organisms: roots widen cracks; burrowing animals loosen material; lichens and microbes contribute chemical effects.
+Weathering, erosion and mass movement
+Weathering acts in place. Erosion detaches and transports material by running water, wind, ice or waves. Mass movement is the downslope movement of earth materials under gravity, as in landslides and soil creep.
+Factors influencing weathering include climate, rock composition, joints, slope, organisms and time.
+Mineral resources in Nigeria
+Limestone supports cement production, tin has historically been mined around the Jos Plateau, granite provides building material, and gold, clay, coal, petroleum and natural gas have economic importance. Mining creates employment and income but may cause erosion, pollution, abandoned pits and loss of vegetation. Responsible extraction requires environmental controls and rehabilitation.
+Chapter summary
+Rocks are classified by origin into igneous, sedimentary and metamorphic groups. Weathering breaks down rocks in place, and the rock cycle continually transforms Earth materials.
+Objective practice
+1. Granite is generally: A. Intrusive igneous; B. Sedimentary; C. Organic sediment; D. Metamorphic.
+2. Limestone changes into marble through: A. Evaporation; B. Metamorphism; C. Erosion; D. Condensation.
+3. Removal and transport of sediment is: A. Weathering; B. Erosion; C. Rotation; D. Hydrolysis only.
+4. Which commonly favours chemical weathering? A. Warm moist conditions; B. Absence of water; C. Permanent freezing; D. No exposure.
+Answers: 1-A; 2-B; 3-B; 4-A.
+Theory practice and model points
+1. Describe the formation and characteristics of the three major rock groups.
+2. Explain the rock cycle using a labelled process diagram.
+3. Distinguish physical, chemical and biological weathering, with examples.
+4. Discuss five economic uses and environmental risks of mining in Nigeria.
+CHAPTER 5
+Landforms and Their Development
+Learning objectives
+Define landforms; explain mountains, plateaux, plains, valleys and volcanoes; identify internal and external land-shaping processes; relate relief to human activities.
+Meaning and origin
+Landforms are natural features of Earth's surface, including mountains, hills, plateaux, plains, valleys and coastal features. They develop through internal processes such as tectonic movement and volcanism, and external processes such as weathering, erosion, transportation and deposition.
+Mountains
+A mountain is a conspicuously elevated area that rises above surrounding terrain. Fold mountains develop where compressional forces deform strata; examples include the Himalayas and Alps. Fault-block mountains arise through displacement along faults. Volcanic mountains develop from erupted lava and ash, as at Mount Cameroon. Residual mountains remain after prolonged erosion wears away surrounding rock.
+Mountains can provide river headwaters, tourism attractions and minerals; steep relief can limit transport and farming and increase landslide or erosion risk.
+Plateaux
+A plateau is an extensive, relatively level or gently rolling elevated surface, sometimes bounded by steep escarpments. Plateaux can develop through uplift, lava accumulation or erosion. Nigeria's Jos Plateau is associated with upland landscapes and a history of tin mining. Plateaux may support agriculture, tourism and water sources, although steep margins and thin soils can create limitations.
+Plains
+A plain is a broad area of low relief. Alluvial plains are formed from river deposition; coastal plains occur near coastlines; structural plains reflect underlying rock structure; and erosional plains result from prolonged wearing down. Gentle terrain can support transport and farming, while low-lying plains may be flood-prone.
+Valleys
+A valley is an elongated depression between higher ground. Rivers may create V-shaped valleys through vertical erosion and broad floodplains through lateral erosion and deposition. Glaciers can produce U-shaped valleys. Rift valleys can form where crustal movement creates fault-bounded depressions, as in the East African Rift System.
+Volcanic landforms
+A volcanic cone forms from erupted materials; a crater is a depression around a vent; a caldera is a larger collapse depression; and a lava plateau develops when fluid lava spreads across a broad area and solidifies. Active volcanoes can create major hazards, although volcanic areas may contain fertile soils and tourism resources.
+Relief and human activities
+Gentle plains often favour roads, settlements and mechanised farming. Mountains and escarpments may raise construction costs. Valleys offer water and fertile alluvium but may flood. Plateau conditions can encourage specialised farming, mining and tourism. Landform alone does not determine suitability: climate, drainage, soils and investment also matter.
+Chapter summary
+Landforms are shaped through tectonics, volcanism, weathering, erosion and deposition. Their form influences water supply, agriculture, settlement and transport.
+Objective practice
+1. Fold mountains result mainly from: A. Compression; B. River deposition; C. Wind deposition; D. Coastal tides.
+2. A plateau is: A. Elevated relatively level land; B. An ocean trench; C. A deep channel; D. A tidal flat only.
+3. An alluvial plain forms mainly by: A. River deposition; B. Volcanic eruption; C. Glacial plucking; D. Faulting.
+4. A rift valley is associated with: A. Faulting; B. Coral growth; C. Condensation; D. Soil leaching.
+Answers: 1-A; 2-A; 3-A; 4-A.
+Theory practice and model points
+1. Explain four types of mountains with examples.
+2. Describe how river valleys and floodplains develop.
+3. Discuss the economic advantages and limitations of mountains, plateaux and plains.
+4. Explain how relief affects settlement and transport planning in Nigeria.
+CHAPTER 6
+Weather and Climate
+Learning objectives
+Distinguish weather and climate; identify weather elements and instruments; explain rainfall types and climatic controls; describe Nigeria's climate; interpret climate graphs and calculate temperature statistics.
+Weather and climate
+Weather is the state of the atmosphere at a particular time and place. Climate is the long-term statistical pattern and variability of weather, commonly described using records spanning about 30 years. A single heavy shower is a weather event; the average seasonal rainfall cycle is a climatic characteristic.
+Elements and instruments
+Temperature indicates how hot or cold the air is and is measured with a thermometer. Rainfall is measured with a rain gauge, usually in millimetres. Atmospheric pressure is measured with a barometer; wind speed with an anemometer; wind direction with a wind vane; humidity with a hygrometer or psychrometer; and sunshine duration with a sunshine recorder or electronic sensor. Instruments should be properly exposed and maintained.
+Controls of climate
+Latitude affects angle and duration of sunlight; altitude commonly reduces temperature; distance from the sea influences temperature range; ocean currents modify coastal climates; mountains can produce relief rainfall and rain shadows; and prevailing winds transport heat and moisture. Soil, vegetation and urban surfaces also influence local climate.
+Rainfall types
+Convectional rainfall occurs when heated surface air rises, cools and condenses, potentially forming showers and thunderstorms. Orographic rainfall occurs when moist air is forced over highland; the windward side can receive greater rainfall and the leeward side may be drier. Frontal rainfall develops when air masses of different temperatures meet and warmer air is lifted above colder air.
+Climate of Nigeria
+Nigeria has a tropical climate with broad differences between wetter southern regions and drier northern regions. Moist tropical maritime air is associated with humidity and rainfall, while dry tropical continental air contributes to harmattan conditions during its seasonal influence. Southern areas generally have more rainfall and forest vegetation; northern areas commonly have shorter rainy seasons and longer dry seasons. Elevated areas such as parts of the Jos Plateau are relatively cooler than adjacent lowlands.
+Climate change
+Climate change refers to long-term shifts in climate. Recent rapid warming is primarily driven by human greenhouse-gas emissions. Potential Nigerian concerns include heat stress, changed rainfall patterns, flooding, coastal impacts and agricultural risks. Responses include flood warning, improved drainage, water conservation, suitable crop selection, ecosystem restoration and emissions reduction.
+Climate graph interpretation
+A climograph typically shows monthly rainfall with bars and monthly mean temperature with a line. It should have a title, monthly labels, labelled axes, units and a legend. Look for wettest and driest months, warmest and coolest months, annual rainfall total and annual temperature range.
+Mean annual temperature = sum of the twelve monthly mean temperatures ÷ 12. Annual temperature range = highest monthly mean − lowest monthly mean.
+Worked example: Monthly temperatures are 26, 27, 28, 29, 28, 27, 26, 26, 27, 28, 27 and 25°C. Total = 324°C; mean annual temperature = 324 ÷ 12 = 27°C. Range = 29 − 25 = 4°C.
+Chapter summary
+Weather describes short-term conditions, while climate describes long-term patterns. Atmospheric elements are observed using standard instruments; climate varies with latitude, altitude, winds, seas and relief. Graph skills are essential.
+Objective practice
+1. Pressure is measured with: A. Rain gauge; B. Barometer; C. Thermometer; D. Wind vane.
+2. Orographic rain develops when: A. Moist air rises over relief; B. Water cannot evaporate; C. Rivers flood; D. Air always sinks.
+3. Climate concerns: A. One afternoon only; B. Long-term atmospheric patterns; C. One storm only; D. Ocean depth.
+4. If warmest month is 31°C and coolest 24°C, range is: A. 5°C; B. 7°C; C. 24°C; D. 55°C.
+Answers: 1-B; 2-A; 3-B; 4-B.
+Theory practice and model points
+1. Differentiate weather and climate with examples.
+2. Describe six weather instruments and their functions.
+3. Explain convectional, orographic and frontal rainfall with labelled diagrams.
+4. Discuss five climate controls and characteristics of Nigeria's climate.
+5. Use the monthly-temperature example above to calculate annual mean and range.
+CHAPTER 7
+Vegetation, Soils and Conservation
+Learning objectives
+Describe vegetation zones of Nigeria; identify controls of plant distribution; explain soil formation and soil horizons; compare soil textures; explain erosion and soil conservation.
+Vegetation and its controls
+Vegetation means the plant cover of an area, including trees, shrubs and grasses. Its character depends on rainfall, temperature, soils, drainage, relief, fire, grazing and human activities. Vegetation protects soil, provides habitats, stores carbon and supplies food, timber and other products.
+Vegetation zones of Nigeria
+Mangrove swamp occurs in suitable tidal coastal environments, especially in the Niger Delta. Salt-tolerant trees and specialised root systems withstand waterlogging and changing salinity. Mangroves provide fish nurseries and coastal protection, but are threatened by pollution and clearing.
+Tropical rainforest occurs in wetter southern areas and features dense and often layered tree cover, high biodiversity and many climbing plants. Forests provide timber and other resources, but clearing and development have reduced their extent.
+Guinea savanna covers extensive central areas, with grasses and scattered trees, a marked wet season and seasonal plant growth. Sudan savanna occurs farther north, generally with shorter grasses, scattered drought-resistant trees and a longer dry season. Sahel savanna occurs in the far north and northeast, where vegetation is sparser and the growing season shorter. These zones are broad transitions, not fixed boundaries; land use has modified them significantly.
+Soil and soil formation
+Soil is a mixture of mineral particles, organic matter, air, water and living organisms near Earth's land surface. It develops as parent material weathers, organic remains decompose, organisms mix material and water transports substances through the profile.
+The classic soil-forming factors are climate, organisms, relief, parent material and time. Human land management strongly affects soil condition.
+Soil horizons
+O horizon: surface organic litter where present. A horizon: topsoil with minerals and organic matter. B horizon: subsoil where clay, iron compounds or other materials may accumulate. C horizon: weathered parent material. R horizon: underlying bedrock. Not every soil has all horizons clearly developed.
+Soil textures
+Sandy soils generally drain quickly but often retain relatively little water and nutrients. Clayey soils hold water and nutrients more readily but can drain slowly and be difficult to cultivate when excessively wet or dry. Loamy soils contain a balanced mixture of sand, silt and clay and often provide favourable rooting and drainage conditions; fertility still depends on nutrients, pH and management.
+Soil erosion
+Erosion is the removal and transport of soil. Splash erosion is caused by raindrop impact; sheet erosion removes a broad thin layer; rill erosion forms small channels; and gully erosion creates large channels. Wind can remove dry exposed soil in arid and semi-arid settings.
+Causes include clearing vegetation, heavy runoff, poor farming practices, overgrazing, unsuitable drainage, mining and construction. Gully erosion is an important concern in parts of southeastern Nigeria; wind erosion and land degradation affect some northern areas.
+Conservation measures
+Afforestation and reforestation improve protective cover. Contour ploughing slows downslope flow. Terracing shortens effective slope length. Mulching and cover crops protect soil from raindrop impact. Crop rotation improves farming-system resilience. Controlled grazing helps retain vegetation. Proper drainage and engineering controls can reduce gully development. Measures should match local soils, slope and rainfall.
+Chapter summary
+Nigeria's vegetation changes broadly from coastal mangrove and southern rainforest towards northern savanna. Soil horizons develop through several interacting processes. Erosion removes valuable soil; conservation supports sustainable agriculture.
+Objective practice
+1. Tidal coastal vegetation includes: A. Mangroves; B. Sahel grass only; C. Alpine tundra; D. Temperate conifers only.
+2. Topsoil is commonly the: A. R horizon; B. A horizon; C. Bedrock; D. Deep mantle.
+3. Stepped slopes used to reduce runoff are: A. Terraces; B. Gullies; C. Deltas; D. Faults.
+4. Sandy soils generally: A. Drain quickly; B. Hold all water permanently; C. Lack minerals entirely; D. Cannot grow crops.
+Answers: 1-A; 2-B; 3-A; 4-A.
+Theory practice and model points
+1. Describe the distribution and characteristics of Nigeria's main vegetation zones.
+2. Explain the O, A, B, C and R horizons with a labelled soil-profile diagram.
+3. Distinguish sandy, clayey and loamy soils.
+4. Discuss five causes of erosion and six appropriate conservation methods.
+CHAPTER 8
+Population Geography
+Learning objectives
+Define population and census; explain population distribution and density; calculate demographic rates; describe migration and demographic structure; interpret population pyramids.
+Meaning and census
+Population is the number of people living in a specified area at a specified time. Population geography studies population size, spatial distribution, composition, growth and movement. A population census systematically collects demographic and related information about the population at a given time. Census information supports school and hospital planning, transport, housing, resource allocation and markets.
+Challenges include limited funding, difficult terrain, omission or double counting, mistrust, shortage of trained workers and political interference.
+Population distribution
+Population distribution is the spatial pattern of people: concentrated or clustered in some places and sparse in others. Physical influences include relief, climate, soils, water and natural resources. Human influences include jobs, transport, public services, security, history and government policy. Nigeria's urban and commercial centres often attract people through employment and services; rural distribution varies considerably.
+Population density
+Arithmetic density = total population ÷ total land area, usually persons/km². For example, 600,000 people on 3,000 km² gives 200 persons/km². If density is 150 persons/km² and land area 2,400 km², population is 360,000. Physiological density divides population by arable land, while agricultural density divides number of farmers by arable land.
+Population change and vital rates
+Population change = births − deaths + immigration − emigration. Natural increase excludes migration. Crude birth rate (CBR) = live births in a year ÷ mid-year population × 1,000. Crude death rate (CDR) = deaths in a year ÷ mid-year population × 1,000. Natural increase rate = CBR − CDR, expressed per 1,000; divide that difference by 10 to obtain percent.
+Worked example: In a population of 2,000,000 there are 60,000 births and 20,000 deaths. CBR = 30 per 1,000; CDR = 10 per 1,000; natural increase = 20 per 1,000 or 2%.
+Migration
+Migration is movement to change usual residence temporarily or permanently. Internal migration occurs within a country and international migration crosses borders. Rural–urban, urban–rural and seasonal movements are common patterns. Push factors include unemployment, insecurity and poor services; pull factors include jobs, safety, education and healthcare.
+Rural–urban migration may increase labour supply and remittances but also housing demand, congestion and pressure on urban infrastructure. Rural sending communities may lose workers, although remittances and return migration can bring benefits.
+Population pressure and resources
+Overpopulation describes excessive pressure relative to available resources and society's capacity to support well-being; underpopulation describes a small population relative to resources and economic opportunities. Such judgments depend on technology, distribution, infrastructure and consumption, not simply numbers.
+Population pyramids and dependency ratio
+Figure 8.1. Schematic expansive population pyramid; illustrative values only.
+A population pyramid uses horizontal bars to show age groups by sex. A broad-based expansive pyramid commonly indicates a large young population. A stationary shape suggests more even age-group sizes across much of the distribution, while a constrictive profile has a relatively narrow base.
+Age-based dependency ratio = (population aged 0–14 + population aged 65+) ÷ population aged 15–64 × 100. If there are 12 million children, 3 million older people and 25 million working-age people, ratio = (12+3)/25 × 100 = 60 dependants per 100 working-age people. The ratio does not measure actual employment.
+Chapter summary
+Population geography examines people's distribution and change. Density, vital rates, migration, population pyramids and dependency ratios support demographic interpretation and planning.
+Objective practice
+1. Population density divides population by: A. Birth rate; B. Land area; C. Death rate; D. Migration.
+2. A rural-to-city move is: A. Rural–urban migration; B. International movement only; C. Urban–rural migration; D. Daily commuting only.
+3. A pull factor is: A. Conflict; B. Unemployment; C. Jobs; D. Land degradation.
+4. A broad-based population pyramid commonly suggests: A. A large young population; B. No births; C. No migration; D. No adults.
+Answers: 1-B; 2-A; 3-C; 4-A.
+Theory practice and model calculations
+1. Explain five causes of uneven population distribution.
+2. A district has 450,000 people and area 1,500 km². Density = 300 persons/km².
+3. Discuss positive and negative impacts of rural–urban migration.
+4. Differentiate population density and population distribution.
+CHAPTER 9
+Settlement Geography
+Learning objectives
+Define settlement; distinguish rural and urban settlements; identify patterns, site and situation, functions, urbanisation, urban land use and sustainable planning.
+Meaning and types
+A settlement is a place where people establish homes and undertake social and economic activities. Settlement geography studies its location, size, form, function and development. Rural settlements often have lower built-up density and may emphasise agriculture and other land-based work. Urban settlements usually concentrate people, buildings, commerce and services. Statistical definitions of urban areas differ by country.
+Site and situation
+Site is the actual land occupied by the settlement, including relief, soil, stability and drainage. Situation describes the location relative to other places, roads, rivers, markets and resources. A town built above a floodplain may have a safe site; a position at a major road junction is a favourable situation.
+Settlement location factors
+Physical factors include water, relief, soils, climate, resources and flood risk. Human factors include jobs, roads, markets, government administration, schools, hospitals, security, culture and historical trade routes.
+Settlement patterns
+Figure 9.1. Nucleated, linear and dispersed settlement patterns (schematic).
+A nucleated settlement has houses clustered around a central point such as a market, water source or road junction. A linear settlement extends along a road, river, railway or coast. A dispersed settlement has houses scattered across the countryside, often near farmland. Land tenure, defence, farming systems, roads and historical traditions influence patterns.
+Functions of settlements
+Functions include administrative, commercial, industrial, transport, educational, religious, mining, tourism and residential activities. A city can perform many simultaneously. Settlement hierarchy broadly reflects differences in population, services and influence, from hamlets and villages to towns, cities and metropolitan regions.
+Urbanisation
+Urbanisation is an increase in the proportion of people living in urban areas. It can arise from rural–urban migration, natural increase within towns, physical expansion and the reclassification of settlements. Benefits may include specialised jobs, larger markets, public services and innovation. Rapid growth without matching investment can cause housing shortages, traffic, pressure on water and sanitation, pollution and flood exposure.
+Urban land use
+The central business district (CBD) usually concentrates offices, trade and services. Other areas contain housing, industry, administration, recreation and mixed uses. Suburban zones may combine residential development and commercial facilities. Actual cities rarely fit a single idealised model.
+Urban and rural problems and planning
+Urban challenges include congestion, inadequate housing, waste accumulation, flooding and unemployment. Solutions include mass transit, affordable housing, effective drainage, waste collection, land-use planning and employment programmes.
+Rural challenges may include poor roads, weak electricity and internet access, limited healthcare and market access. Rural investment can improve roads, education, storage, agricultural processing, enterprise and public services.
+Sustainable settlements should provide safe housing, water, sanitation, mobility, green space, resilient infrastructure and meaningful community participation.
+Chapter summary
+The pattern and growth of settlements reflect physical conditions, human decisions and economic opportunities. Planned urbanisation and rural development can reduce environmental and social pressures.
+Objective practice
+1. The ground occupied by a settlement is its: A. Situation; B. Site; C. Function; D. Hinterland.
+2. Houses along a road form a: A. Linear; B. Nucleated; C. Dispersed; D. Random-only pattern.
+3. Increasing urban population proportion is: A. Urbanisation; B. Weathering; C. Immigration only; D. Industrial mining.
+4. A major CBD function is: A. Commerce; B. Farming only; C. Fishing only; D. Forest conservation only.
+Answers: 1-B; 2-A; 3-A; 4-A.
+Theory practice and model points
+1. Differentiate site and situation with an example each.
+2. Compare nucleated, linear and dispersed patterns.
+3. Discuss five problems of rapid urbanisation and possible remedies.
+4. Describe factors affecting settlement location and the functions of towns.
+CHAPTER 10
+Economic Activities and Resources
+Learning objectives
+Classify economic activities; explain agriculture, fishing, forestry, mining, manufacturing, transport, trade, tourism and resource management; examine economic and environmental effects in Nigeria.
+Economic activities and sectors
+Economic activities involve producing, processing, distributing or providing goods and services. Primary activities obtain resources from nature (farming, fishing, forestry and mining). Secondary activities transform raw materials into goods or construct infrastructure (manufacturing and construction). Tertiary activities provide services (trade, transport, banking, healthcare and education). Quaternary activities involve specialised knowledge, information and research (data analysis, scientific research and advanced IT). Classifications may vary by syllabus.
+Agriculture
+Agriculture includes crop production and livestock rearing. It provides food, jobs, income, export products and raw materials. Subsistence farming is mainly for household use, while commercial farming targets sale. Intensive farming uses higher input per unit area; extensive farming uses large land areas with comparatively lower inputs. Plantation farming grows commercial crops on large estates, and mixed farming combines crops and livestock.
+Climate, soil, relief, labour, capital, land tenure, transport, markets, technology and public policy influence agriculture. Broad Nigerian patterns include cocoa in suitable humid southwestern areas, oil palm in the south, millet and sorghum in many northern areas, and cassava, rice, maize and yams in numerous locations according to ecological conditions.
+Common problems include limited finance, post-harvest losses, weak rural roads, climate hazards, pest damage, insecurity and poor access to quality inputs. Solutions include storage, extension services, suitable irrigation, improved roads, processing, credit and soil conservation.
+Fishing and forestry
+Fishing occurs in rivers, lakes, reservoirs and the sea; aquaculture raises aquatic organisms in managed conditions. Challenges include overfishing, pollution, poor refrigeration and habitat loss. Sustainable fisheries need stock management, protected breeding areas and clean water.
+Forestry provides timber, fuelwood and other products while protecting habitats, watersheds and soils. Deforestation can result from excessive logging, farming expansion and fires; reforestation, protected areas and responsible harvesting can reduce damage.
+Mining and resources
+Mining extracts geological materials including iron ore, limestone, coal, gold, tin, lead, zinc, petroleum and natural gas. Benefits may include industrial inputs, government revenue, jobs and transport development. Risks include pollution, abandoned pits, dust, deforestation, water contamination and community displacement. Rehabilitation and environmental safeguards are essential.
+Resources may be renewable when replenishable under appropriate management (for example forests and fish), non-renewable when they form too slowly to replace on human timescales (petroleum and mineral deposits), or flow resources such as sunlight and wind.
+Manufacturing
+Manufacturing transforms materials into finished or semi-finished goods. Its location depends on raw materials, power, labour, markets, transport, water, capital, land, policy and advantages of clustering with related firms. Nigerian industrial constraints can include electricity costs, logistics, finance, technology, skills gaps and imported-input dependency. Infrastructure and policy improvements can strengthen productivity.
+Transport and trade
+Transport moves goods and people. Road transport offers flexibility but can be congested; rail suits many bulk flows; water transport often carries bulky freight economically; air transport is fast but expensive; pipelines move liquids and gases continuously but carry leakage and security risks.
+Trade involves exchanging goods and services. Internal trade occurs within a country; international trade occurs across borders. Imports enter from abroad and exports are sold abroad. Trade encourages specialisation and market access, but dependence on a narrow export base creates risks.
+Tourism
+Tourism brings visitors for leisure, culture, business and other purposes. It can support jobs, hospitality, transport, heritage and conservation. Unmanaged tourism may damage habitats, increase waste or concentrate benefits among a few businesses. Sustainable tourism protects destinations and shares benefits with local communities.
+Environmental consequences
+Farming can increase erosion and nutrient loss; mining can degrade land; manufacturing can pollute air and water; transport produces emissions; fishing can reduce stocks; forestry can threaten habitats; and tourism may overload sensitive sites. Responsible production uses regulation, cleaner technologies, soil and water conservation, restoration and community participation.
+Chapter summary
+Economic activities are classified by their role in resource extraction, processing, services and knowledge. Nigeria's development depends on sustainable use of agriculture, minerals, industry, transport, trade and tourism, while managing social and environmental costs.
+Objective practice
+1. Farming is mainly: A. Primary; B. Secondary; C. Tertiary; D. Quaternary.
+2. Cocoa processing is: A. Mining; B. Manufacturing; C. Fishing; D. Forestry.
+3. A major industrial-location factor is: A. Raw materials; B. Moon phase; C. Earth's rotation direction; D. Tropic latitude alone.
+4. Managed fish cultivation is: A. Aquaculture; B. Afforestation; C. Weathering; D. Urbanisation.
+5. Petroleum and gas are commonly moved in bulk using: A. Pipeline; B. Bicycle; C. Passenger aircraft; D. Pedestrian carriage.
+Answers: 1-A; 2-B; 3-A; 4-A; 5-A.
+Theory practice and model points
+1. Explain five factors influencing agricultural production.
+2. Discuss five factors influencing industrial location with Nigerian examples.
+3. Describe benefits of transport and compare road, rail, water and air transport.
+4. Explain five environmental problems of mining and suitable safeguards.
+5. Differentiate primary, secondary, tertiary and quaternary activities.
+CHAPTER 11
+Transportation And Communication
+Figure 11.1. Compass bearings (also used in practical map work).
+Learning objectives
+At the end of this chapter, students should be able to classify modes of transport, explain factors affecting network development, compare transport advantages and disadvantages, describe communication systems, and suggest improvements to Nigeria's transport and communication infrastructure.
+11.1 Meaning and functions of transportation
+Transportation is the movement of people and goods from one location to another. It links farms, factories, markets, homes and public services. Transport increases the usefulness of goods by making them available where they are needed. A transport network consists of routes, terminals and connecting facilities. Its effectiveness depends on reliability, safety, capacity, cost and accessibility.
+11.2 Road transport
+Road transport uses motor vehicles, bicycles and other means travelling on roads. It offers flexible routing and door-to-door access, making it valuable for passengers and short- or medium-distance freight. Its limitations include congestion, accidents, deterioration of road surfaces and fuel use. Road improvements require good drainage, maintenance, road safety education and efficient public transport.
+11.3 Rail transport
+Rail systems use fixed tracks and can move large passenger volumes or bulky cargo efficiently. They require substantial investment in track, signalling, stations and rolling stock. Rail is generally less flexible than road for final delivery, so rail terminals need connections to roads and ports. Rail can reduce pressure on highways where it offers reliable service.
+11.4 Water, air and pipeline transport
+Water transport includes inland waterways and ocean shipping. It can move heavy cargo economically but is often slower and depends on navigable channels, suitable ports and safe operations. Air transport is fast and useful for long-distance passengers, urgent cargo and remote locations, but it is generally more expensive. Pipelines transport petroleum, gas and certain liquids; they provide continuous flows after construction but require inspection, security and rapid response to leaks.
+11.5 Factors influencing transport routes
+Relief, rivers, swamps and geology affect construction costs. Population and industrial concentration create demand. Government investment, technology, security and trade patterns also influence routes. A major road may attract markets and services, while access to a port may encourage manufacturing and distribution centres.
+11.6 Communication
+Communication means sending information between people and places. Traditional examples include letters and radio. Modern systems include mobile telephony, television, fibre-optic networks, satellites and internet services. Communication supports education, emergency response, trade, banking, governance and agricultural information. Challenges include high costs, unreliable electricity, weak coverage in some areas, fraud and unequal digital access.
+11.7 Nigeria: applied case study
+Lagos functions as a major transport and commercial node because it combines dense markets, roads, ports and air connections. Inland agricultural areas depend heavily on roads to move crops to markets. Where routes deteriorate, delays and transport costs can reduce farm earnings. A coordinated improvement programme would link road maintenance, safer vehicles, reliable rail where viable, stronger logistics and digital market information.
+Chapter summary
+Transport moves people and goods; communication moves information. Both connect economic activities and services. Each mode has distinctive costs, capacities, benefits and limits. Planning should focus on connections among modes rather than treating routes separately.
+Objective practice
+1. Which mode is especially suitable for continuous movement of natural gas? A Rail B Pipeline C Bicycle D Aircraft
+2. Which is a major advantage of road transport? A No maintenance B Door-to-door access C No congestion D Unlimited capacity
+3. A limitation of rail transport is: A Fixed routes B No bulk capacity C No stations D No capital requirement
+4. Which is an example of digital communication? A Fibre-optic network B Farm terrace C Quarry D Contour line
+5. A major factor influencing route location is: A Relief B Planet order C Longitude alone D Lunar phase
+Answer key: 1 B; 2 B; 3 A; 4 A; 5 A.
+Theory and model answers
+1. Compare road and rail transport under flexibility, capacity, cost and access. Model points: roads allow flexible door-to-door service; rail is fixed but can move many passengers or heavy goods; roads and rail both require ongoing maintenance; rail commonly needs road links for final delivery.
+2. Explain four ways communication supports development. Model points: market-price information, banking and payments, distance education, medical and disaster communication, and administrative coordination.
+3. Discuss four transport problems in Nigeria and remedies. Model points: deteriorated roads—planned maintenance; congestion—public transport and traffic management; crashes—safety enforcement; disconnected services—integrated terminals and logistics.
+CHAPTER 12
+Trade And Tourism
+Learning objectives
+Students should explain internal and international trade, calculate balance of visible trade, identify factors that influence trade, describe the role of regional cooperation and assess tourism's benefits and costs.
+12.1 Meaning and types of trade
+Trade is the exchange of goods and services for money or other agreed value. Internal or domestic trade takes place within national borders; international trade crosses borders. Wholesale trade involves selling in bulk, often to retailers. Retail trade involves selling goods directly to final consumers. Imports are goods and services purchased from abroad; exports are those sold abroad.
+12.2 Factors affecting trade
+Differences in resources, climate, technology, skills and production costs encourage exchange. Trade is also shaped by market size, consumer income, transportation, infrastructure, exchange rates, tariffs, regulations and political stability. Better roads and ports can reduce time and cost, while delays and uncertainty can discourage investment.
+12.3 Balance of trade and balance of payments
+The balance of visible trade is the value of merchandise exports minus the value of merchandise imports over a given period. A positive result is a merchandise trade surplus; a negative result is a merchandise trade deficit. The broader balance of payments records transactions between residents and the rest of the world, including trade in services, income and financial flows. Do not confuse these measures.
+Worked example
+Country X exports goods worth ₦850 billion and imports goods worth ₦1,020 billion. Balance of visible trade = ₦850 billion − ₦1,020 billion = −₦170 billion. The country has a merchandise trade deficit of ₦170 billion for that period. This does not by itself establish whether the overall balance of payments is in deficit.
+12.4 International and regional trade
+International trade expands the variety of goods available and allows places to specialise. It can create employment and revenue but may expose producers to exchange-rate changes and global price fluctuations. Regional groupings such as the Economic Community of West African States (ECOWAS) seek to promote cooperation and economic integration among members, although actual arrangements and implementation should be checked for the relevant examination year.
+12.5 Tourism
+Tourism involves travel outside a person's usual environment for specified purposes and durations. Types include domestic, international, cultural, ecological, heritage and business tourism. A successful destination needs attractions, accessibility, accommodation, safety, facilities and careful management. Tourism creates demand for transport, lodging, food, crafts and guiding services. Potential costs include waste, habitat disturbance, congestion and unequal sharing of income.
+12.6 Nigerian tourism examples
+Tourism resources in Nigeria include natural landscapes, cultural festivals, museums, historical sites and protected areas. Examples often used in geographical teaching include Yankari Game Reserve, Obudu Mountain Resort and sites of cultural heritage in different states. Students should distinguish an attraction's physical and cultural characteristics from current commercial operations, which may change.
+12.7 Sustainable trade and tourism
+Efficient border procedures, reliable product standards, improved transport links and support for local businesses can improve trade. Tourism should safeguard local culture, reduce environmental damage and ensure communities benefit. Protected areas require visitor management and funding for conservation.
+Chapter summary
+Trade links producers and consumers within and between countries. Merchandise trade balance equals goods exports minus goods imports. Tourism is a service activity with social, economic and environmental effects.
+Objective practice
+1. Buying goods from another country is: A Exporting B Importing C Reforestation D Urbanisation
+2. Exports minus imports of goods gives the: A Birth rate B Visible trade balance C Population density D Gradient
+3. Which helps tourism develop? A Poor access B Safe transport C Destroyed heritage D Uncollected waste
+4. ECOWAS is a: A Rock type B Regional organisation C Rainfall type D Map symbol
+5. A merchandise trade deficit occurs when: A Goods imports exceed exports B Exports exceed imports C Exports equal imports D Trade stops
+Answer key: 1 B; 2 B; 3 B; 4 B; 5 A.
+Theory and model answers
+1. State five factors affecting international trade. Model points: resource endowments, transport costs, prices, tariffs, currency movements, infrastructure, market demand and political conditions.
+2. Explain three benefits and three problems of tourism. Model points: income, jobs and conservation funding; possible waste, crowding and ecosystem damage.
+3. Goods exports are ₦600 million and imports are ₦475 million. Calculate the visible trade balance. Answer: ₦125 million surplus.
+CHAPTER 13
+Manufacturing Industries
+Learning objectives
+Students should classify industries, explain production linkages, identify industrial location factors, discuss Nigeria's industrial challenges and describe environmental safeguards.
+13.1 Industry and manufacturing
+An industry is an economic activity or group of related productive activities. Manufacturing transforms raw or semi-processed materials into goods through labour, machinery, energy and technology. Extractive industries obtain resources, while service industries supply intangible services. Small-scale and large-scale industries differ in capacity and capital requirements, not simply in the importance of their products.
+13.2 Classification of manufacturing
+Agro-based industries process farm products such as cocoa, cassava, palm produce or grain. Mineral-based industries use limestone, metals or other geological materials. Consumer-goods industries make products for final users, while capital-goods industries make machines, tools and other productive equipment. Some industries make intermediate goods used in further manufacture.
+13.3 Factors affecting industrial location
+Industrial location depends on raw materials, market access, labour skills, power, water, transport, land cost, capital, technology, government policy and access to suppliers. Perishable or bulky inputs may favour proximity to farms or mines. Market-oriented industries may favour major cities. Industries clustered together can share specialised services and skilled workers; these benefits are called agglomeration economies.
+13.4 Industrial regions and Nigerian examples
+Manufacturing activities are found in several Nigerian urban and regional centres, including Lagos–Ogun, Kano, Kaduna and parts of the southeast and south-south. Specific factory locations and operating status can change. Students should explain why industrial concentrations occur rather than merely memorising a list of towns. Lagos–Ogun illustrates how market size, ports, suppliers, labour and road access can reinforce industrial concentration.
+13.5 Industrialisation and development
+Manufacturing can increase value added, provide employment, develop technical skills and create demand for transport and services. Industrial growth can also diversify an economy beyond exports of unprocessed materials. Benefits depend on productivity, investment, infrastructure, environmental management and access to markets.
+13.6 Challenges and remedies
+Challenges include unreliable electricity, costly finance, equipment maintenance, logistics delays, skill shortages, imported-input dependence and inconsistent regulation. Possible responses include dependable power, vocational training, industrial clusters, maintenance culture, research support and transparent business procedures. Protection alone cannot replace productivity improvements.
+13.7 Industrial pollution
+Factories may release smoke, wastewater, solid waste and noise. Poorly managed industrial activity can damage health, water, soil and ecosystems. Environmental assessment, pollution treatment, cleaner processes, energy efficiency, monitoring and safe waste disposal are essential.
+Chapter summary
+Industries transform inputs into products and services. Manufacturing location reflects interacting physical and economic factors. Industrialisation offers economic opportunities but requires infrastructure, workforce development and environmental protection.
+Objective practice
+1. Cocoa processing is mainly: A Agro-based manufacturing B Fishing C Mining D Forestry
+2. Industrial clustering benefits are called: A Agglomeration economies B Leaching C Insolation D Abrasion
+3. Which is a factor of industrial location? A Skilled labour B Lunar eclipse C Latitude only D Earth's core
+4. Cement manufacture uses which important input? A Limestone B Fresh fish C Cotton lint only D Timber alone
+5. A measure against factory wastewater pollution is: A Untreated discharge B Effluent treatment C Blocking monitoring D Open dumping
+Answer key: 1 A; 2 A; 3 A; 4 A; 5 B.
+Theory and model answers
+1. Explain five factors affecting factory location with examples. Discuss raw material bulk, customers, energy, workforce, transport and site cost.
+2. State five contributions of manufacturing to development. Jobs, value addition, skill development, trade, tax revenue and linkages to other sectors.
+3. Describe four problems of Nigerian manufacturing and realistic remedies. Relate each specific problem to a feasible measure.
+CHAPTER 14
+Natural Resources, Energy And Conservation
+Learning objectives
+Students should classify resources, compare energy sources, describe Nigeria's resources, explain depletion and pollution, and recommend sustainable management practices.
+14.1 Meaning and classification of resources
+A natural resource is a naturally occurring feature or material that people can use. Renewable resources replenish through natural processes if use stays within recovery limits; examples include managed forests and fish populations. Non-renewable resources such as coal, petroleum and metallic ores form on timescales far longer than typical human use. Solar radiation and wind are ongoing energy flows, though collection systems require materials and land.
+14.2 Major resource groups
+Resources include land and soils, freshwater, forests and biodiversity, metallic ores, industrial minerals, fossil fuels and renewable energy potential. Their economic value depends on quality, location, available technology, investment, demand and environmental costs.
+14.3 Energy sources
+Fossil fuels include coal, crude oil and natural gas. They provide energy but release greenhouse gases and other pollutants when used. Hydroelectric generation converts the energy of flowing or falling water into electricity, but dams can alter ecosystems and displace communities. Solar photovoltaic systems convert sunlight into electricity; wind turbines use moving air. Biomass includes organic materials used for heat or energy and must be managed to avoid deforestation or harmful smoke.
+14.4 Nigeria's energy resources
+Nigeria possesses oil and natural gas resources and potential for solar, hydro, wind and biomass energy. Conditions vary by location. Energy planning must consider investment, grid reliability, distribution, maintenance, affordability and environmental safeguards, not simply the presence of a resource.
+14.5 Conservation and resource management
+Conservation involves planned protection and wise use of resources. It includes forest management, sustainable fisheries, soil conservation, pollution prevention, efficient energy use, recycling and restoration of degraded land. Extractive sites should have rehabilitation plans, while water resources require catchment protection and safe use.
+14.6 Sustainable development
+Sustainable development seeks to meet present needs without undermining future generations' ability to meet theirs. It recognises the links among economic well-being, social needs and environmental protection. A resource project should therefore be assessed for jobs, public benefits, effects on local communities, long-term costs and ecosystem damage.
+14.7 Practical case study: land degradation
+A hypothetical quarry removes vegetation and topsoil, leaving steep exposed surfaces and ponds. A rehabilitation plan would manage runoff, stabilise slopes, prevent accidental access to unsafe pits, replace suitable soil material, restore vegetation and monitor water quality. The exact methods depend on site conditions and professional assessments.
+Chapter summary
+Resources differ in how quickly they can replenish. Energy supports development, but extraction and use have environmental consequences. Resource conservation and sustainable planning help maintain benefits over time.
+Objective practice
+1. Petroleum is generally: A Renewable B Non-renewable C A forest D A crop
+2. Which converts sunlight directly into electricity? A Solar photovoltaic panel B Rain gauge C Wind vane D Compass
+3. Quarry rehabilitation may involve: A Slope stabilisation B More uncontrolled dumping C Removing all drainage D Abandoning hazards
+4. A renewable biological resource can be depleted by: A Overharvesting B Careful management C Monitoring D Habitat protection
+5. Hydropower mainly uses: A Moving water B Underground coal C Sea salt D Soil particles
+Answer key: 1 B; 2 A; 3 A; 4 A; 5 A.
+Theory and model answers
+1. Distinguish renewable and non-renewable resources with four examples of each.
+2. Discuss three benefits and three environmental concerns of hydroelectric development.
+3. Explain five measures for conserving land, forest or water resources.
+CHAPTER 15
+Regional Geography Of Nigeria
+Learning objectives
+Students should describe Nigeria's location, relief, drainage, climatic and vegetation patterns, population distribution, economic activities and environmental challenges.
+15.1 Location and extent
+Nigeria is located in West Africa, bordered by Benin to the west, Niger to the north, Chad to the northeast, Cameroon to the east and the Atlantic Ocean to the south. It lies approximately between latitudes 4°N and 14°N and longitudes 3°E and 15°E. The country has a coastal zone, extensive lowlands and inland highlands. The stated coordinates are rounded and should not replace an atlas for detailed boundary work.
+15.2 Relief
+Major physical regions include coastal lowlands and deltaic environments, interior plains, the Niger–Benue trough and highland areas such as the Jos Plateau and eastern border highlands. Relief affects agriculture, transport, rainfall, settlement and erosion risk. On a map, distinguish actual highlands from low plains using contour values and shading.
+15.3 Drainage
+The Niger and Benue rivers form the country's best-known major river system and meet at Lokoja. Other important drainage systems include the Cross River and many shorter rivers flowing to the coast. Rivers supply water and support agriculture, fishing and transport, but flooding may threaten floodplain settlements.
+15.4 Climate and vegetation
+Southern Nigeria is generally wetter, while northern areas tend to have lower rainfall and a longer dry season. Seasonal movements of moist maritime and drier continental air influence rainfall. Vegetation grades broadly from coastal mangroves and rainforest to Guinea, Sudan and Sahel savanna, with significant local and human-induced variation.
+15.5 Population and settlement
+Nigeria's population is unevenly distributed. Large cities such as Lagos, Kano, Ibadan, Abuja and Port Harcourt perform commercial, administrative, industrial and service roles. Population concentration is affected by historical development, roads, employment, education and resources. The latest population figures must be sourced and dated before publication.
+15.6 Economic activities
+Agriculture is widespread and varies with ecological conditions. Petroleum and gas activities are particularly associated with the Niger Delta. Manufacturing and services concentrate in urban and transport-connected locations. Mining, fishing, forestry, tourism and trade contribute to livelihoods in different areas.
+15.7 Environmental challenges
+Key problems include coastal erosion, flooding, urban waste, deforestation, soil erosion, land degradation, water contamination and climate-related risks. The severity and causes differ locally. Management requires careful land-use planning, enforcement, infrastructure and community participation.
+15.8 Map-study activity
+Using a current atlas map of Nigeria, mark Lagos, Abuja, Kano, Port Harcourt and Lokoja; trace the Niger and Benue rivers; shade the Jos Plateau; and identify major vegetation belts. Include a title, north arrow, key and source. Do not place features from memory when a reference map is available.
+Chapter summary
+Nigeria's geography combines varied relief, drainage, climate, vegetation, people and economic activities. Regional differences influence development needs and environmental management.
+Objective practice
+1. The Niger and Benue rivers meet at: A Kano B Lokoja C Calabar D Jos
+2. Nigeria's southern boundary includes the: A Atlantic Ocean B Red Sea C Mediterranean Sea D Indian Ocean
+3. The Jos Plateau is an example of: A Highland B Coral reef C Delta D Ocean trench
+4. Coastal mangrove vegetation is associated with: A Tidal wetlands B Dry desert plateaux C Polar ice D Alpine tundra only
+5. A major cause of urban flooding can be: A Poor drainage B Adequate drainage C Wetland protection D Well-maintained waterways
+Answer key: 1 B; 2 A; 3 A; 4 A; 5 A.
+Theory and model answers
+1. Describe Nigeria's relief and explain three influences on human activities.
+2. Explain the Niger–Benue drainage system and its economic importance.
+3. Compare the broad climatic characteristics of northern and southern Nigeria.
+4. Discuss five environmental challenges and suitable responses.
+CHAPTER 16
+Africa And The World
+Learning objectives
+Students should locate major African physical features, compare climatic zones, outline regional economic activities and explain world trade and international cooperation.
+16.1 Position and scale of Africa
+Africa extends across the Equator and the Tropics and is bordered by the Mediterranean Sea to the north, Atlantic Ocean to the west, Indian Ocean to the east and the Southern Ocean region to the south. Its great latitudinal extent contributes to climatic diversity. Maps must be used to locate features accurately.
+16.2 Major relief and drainage features
+Important regions include the Sahara, the Atlas Mountains, the Ethiopian Highlands, East African Rift System, Congo Basin, Kalahari region and southern African highlands. Major rivers include the Nile, Congo, Niger, Zambezi and Orange. Drainage is affected by relief, rainfall, geology and basin shape. River use may include fishing, irrigation, transport and energy where conditions permit.
+16.3 African climatic regions
+Equatorial regions are generally warm and humid, often with extensive forest vegetation. Tropical wet-and-dry regions have distinct seasonal rainfall and savanna landscapes. Desert climates have low rainfall, while Mediterranean-type climates occur in parts of the far north and southwest. Highlands can be cooler than nearby lowlands.
+16.4 Population and settlement
+Population distribution is shaped by river valleys, highlands, coastal cities, historical trade routes, agriculture, natural resources, infrastructure and political conditions. Major urban centres contain large markets and service industries but may face congestion, housing pressure and pollution.
+16.5 Economic activities and regional differences
+Agriculture, mining, oil and gas, industry, tourism, trade and information services are important in different African regions. Development outcomes vary with institutions, transport, skills, technology and investment. It is inaccurate to treat the continent as economically uniform.
+16.6 International cooperation
+Countries cooperate through trade agreements, development institutions, regional organisations and global bodies. The African Union promotes continental cooperation; the United Nations addresses international peace, development and other shared concerns. Students should distinguish the purpose of an organisation from claims about its current membership or leadership, which can change.
+16.7 Global trade patterns
+World trade reflects differences in resources, production efficiency, transport costs, market size and technology. Manufactured goods, energy, agricultural produce and services move through linked supply chains. Trade can stimulate growth while exposing countries to global price shocks, environmental costs and unequal market power.
+16.8 Comparative study
+Compare an equatorial forest region with a desert region under climate, vegetation, population and economic activities. Explain relationships rather than listing isolated facts: abundant rainfall may support dense vegetation, while limited rainfall can constrain crop farming without irrigation.
+Chapter summary
+Africa contains diverse landforms, climates, populations and economies. International linkages connect African regions with wider global trade and development systems.
+Objective practice
+1. The Sahara is a major: A Desert B Rainforest C Glacier D Delta
+2. The East African Rift System is associated with: A Crustal extension and faulting B Coral growth only C Ocean tides alone D River deposition only
+3. The Congo Basin is widely associated with: A Humid tropical forests B Polar tundra C Permanent ice cap D Mediterranean scrub only
+4. The African Union is mainly a: A Continental organisation B Rock type C Weather instrument D Soil horizon
+5. Which explains trade between places? A Differences in resources and production B Identical resources everywhere C No transport D No demand
+Answer key: 1 A; 2 A; 3 A; 4 A; 5 A.
+Theory and model answers
+1. Compare equatorial, savanna and desert climates in Africa.
+2. Explain four factors affecting population distribution in Africa.
+3. Discuss benefits and risks of international trade for African economies.
+CHAPTER 17
+Practical Geography And Fieldwork
+Figure 17.1. Climograph using invented classroom practice data.
+Learning objectives
+Students should measure map distances, use bearings and contours, construct profiles, interpret graphs and carry out simple fieldwork ethically and safely.
+17.1 Principles of practical geography
+Practical geography involves observing, collecting, processing and interpreting spatial data. Common tools include maps, compass, measuring tape, clinometer, field notebook, GPS receiver and simple weather instruments. Every investigation should specify a question, method, observations, analysis and conclusion.
+17.2 Scale and distance
+At scale 1:50,000, 1 cm represents 50,000 cm or 0.5 km. A road measuring 7 cm represents 3.5 km. Curved routes should be measured with thread or an opisometer, not as a straight line. Always write units and show conversions.
+17.3 Bearing and gradient
+Bearings are measured clockwise from north, expressed with three digits. Gradient is vertical change divided by horizontal distance in matching units. For a rise of 120 m over a horizontal distance of 2,400 m, the gradient is 120:2,400 = 1:20.
+17.4 Contours and profiles
+Contour lines join points of equal elevation. Closely spaced contours imply a steep slope; widely spaced lines imply a gentle slope. To draw a profile, mark contour crossings along the requested line, transfer distances and elevations to graph paper, plot and join smoothly. Mark scales and note any vertical exaggeration.
+17.5 Statistical diagrams
+Figure 17.2. Illustrative expansive age–sex pyramid (not national data).
+Bar charts compare categories, line graphs illustrate trends, pie charts show shares of a total, and population pyramids show age-sex composition. For a pie chart, sector angle = category value ÷ total × 360°. If 45 of 180 households use borehole water, the angle is 45 ÷ 180 × 360° = 90°.
+17.6 Climate-data exercise
+The following figures are invented classroom practice data, not observed records for a Nigerian station. Months Jan–Dec: rainfall (mm) 12, 25, 65, 110, 145, 170, 210, 190, 165, 95, 35, 18; mean temperature (°C) 27, 28, 29, 29, 28, 27, 26, 26, 27, 28, 28, 27. Plot rainfall as bars and temperature as a line on separately labelled axes. Annual rainfall = 1,240 mm. Annual mean temperature = 27.5°C. Temperature range = 29 − 26 = 3°C. The wettest month is July.
+17.7 Fieldwork: a local land-use survey
+Research question: How is land used along a selected street or route? Define the study boundary and categories such as residential, commercial, institutional and open space. Walk the route in a supervised group and record observations at predetermined intervals. Do not enter private property or record identifiable personal information without permission. Make a tally, calculate percentages and present findings in a bar chart or sketch map. Explain sampling limitations and suggest planning implications.
+17.8 Fieldwork report format
+A report should include title, aims, study area, equipment, method, data table, diagram or map, analysis, conclusion, limitations and recommendations. Maps require title, north arrow, legend, scale if known and source. Tables must have headings and units.
+17.9 Common errors
+Avoid reversed eastings and northings, unlabelled axes, missing map scale, incorrect units, invented map evidence, unsupported generalisations and confusing contour interval with horizontal spacing.
+Chapter summary
+Practical geography turns geographical ideas into measurable observations. Accuracy, neat presentation, clear units and evidence-based interpretation are essential.
+Objective practice
+1. A 6 cm line at 1:100,000 represents: A 0.6 km B 6 km C 60 km D 600 km
+2. A bearing is measured: A Clockwise from north B Anticlockwise from east C From south only D Using latitude alone
+3. A pie-chart sector for one quarter of a total is: A 45° B 90° C 120° D 180°
+4. Closely spaced contours show: A Steep slope B Gentle slope C No relief D Ocean depth only
+5. A fieldwork report should include: A Method and data B Claims without evidence C Only pictures D No units
+Answer key: 1 B; 2 A; 3 B; 4 A; 5 A.
+Theory and model answers
+1. Calculate the gradient for a 75 m rise over 1,500 m. Answer: 75:1,500 = 1:20.
+2. State the stages in a fieldwork investigation. Aim, study area, method, observations, analysis, conclusion and limitations.
+3. Explain how to construct a climate graph using monthly temperature and rainfall values.
+CHAPTER 18
+Examination Practice And Model Answers
+Learning objectives
+Students should practise objective, essay and practical Geography questions, show workings and evaluate responses against clear criteria.
+18.1 Examination approach
+Read every instruction carefully. Allocate time according to the paper and marks awarded. For explanation questions, use distinct, developed points rather than repeating the same idea. For calculations, write the formula, substitute values, show conversion steps and state units. Maps and diagrams should be neat and labelled.
+18.2 Objective mini-test
+1. The instrument used to measure rainfall is: A Anemometer B Rain gauge C Barometer D Wind vane
+2. At 1:200,000, 5 cm represents: A 1 km B 5 km C 10 km D 100 km
+3. A broad-base population pyramid commonly indicates: A Many young people B No births C No migration D Only elderly people
+4. Sedimentary rocks commonly occur in: A Strata B Magma chambers only C Only volcanic vents D The core
+5. A main push factor in migration is: A Better jobs elsewhere B Local insecurity C Attractive services elsewhere D Better schools elsewhere
+6. The Niger and Benue meet at: A Abuja B Lokoja C Lagos D Kano
+7. Contour lines join points of equal: A Pressure B Elevation C Rainfall D Population
+8. The primary sector includes: A Fishing B Banking C Software consulting D Retailing
+9. The angle for 30% of a pie chart is: A 30° B 90° C 108° D 180°
+10. A major urban land-use category is: A CBD B Mantle C Tropopause D Geoid
+Answer key: 1 B; 2 C; 3 A; 4 A; 5 B; 6 B; 7 B; 8 A; 9 C; 10 A.
+18.3 Short essay practice
+Question A: Describe three types of rainfall and explain the processes by which they form. Model answer: convectional rainfall follows strong surface heating and rising moist air; orographic rainfall follows uplift over relief; frontal rainfall follows uplift of warm air at an air-mass boundary. Each answer should explain cooling, condensation and precipitation, not merely name the type.
+Question B: Explain five causes of uneven population distribution. Model answer: differences in climate, landform, water supply, soils, transport, employment and security shape attractiveness. Apply at least one example and explain the link between the factor and settlement.
+Question C: Describe four factors influencing industrial location. Model answer: raw material proximity may lower input costs; markets reduce distribution costs; energy powers machinery; transport links inputs and outputs; labour supplies skills. State four distinct factors and explain each.
+18.4 Practical exercises
+Question D: A river measures 8.4 cm on a map of 1:50,000. Calculate ground distance. Answer: 8.4 × 50,000 = 420,000 cm = 4.2 km.
+Question E: A town has 720,000 people over 1,800 km². Calculate density. Answer: 720,000 ÷ 1,800 = 400 persons per km².
+Question F: At 30°E it is 2:00 p.m. Find local solar time at 15°W. Difference 45°, equivalent to 3 hours. Destination is west, so answer = 11:00 a.m.
+Question G: A population group accounts for 65 out of 260 people. Find its pie-chart sector angle. 65 ÷ 260 × 360° = 90°.
+18.5 Self-marking guidance
+For essay questions, check that every point is relevant, explained and distinct. For map work, check title, units, north direction, scale and neat labels. For calculations, check formula, arithmetic, conversion, final units and sensible magnitude. Actual WAEC and NECO mark allocations and formats depend on the relevant examination year and paper.
+18.6 Final revision plan
+Revise physical Geography concepts, then human and economic Geography, then regional Geography. Practise calculations frequently and draw maps and diagrams from memory before checking their accuracy. Use official syllabus documents and legitimately obtained past papers for further practice.
+Chapter summary
+Examination success depends on accurate knowledge, application, clear written explanations and repeatable practical skills. These questions are original practice material, not represented as authenticated WAEC or NECO past papers.
+APPENDIX A: Key Geographical Formulae
+Population density = total population ÷ land area (persons per km²).
+Arithmetic population change = births − deaths + immigrants − emigrants.
+Crude birth rate = annual live births ÷ mid-year population × 1,000.
+Crude death rate = annual deaths ÷ mid-year population × 1,000.
+Natural increase rate (per 1,000) = crude birth rate − crude death rate.
+Dependency ratio = (ages 0–14 + ages 65+) ÷ ages 15–64 × 100, using this stated age convention.
+Ground distance = map distance × representative-fraction denominator, with consistent units.
+Map distance = ground distance ÷ representative-fraction denominator, with consistent units.
+Gradient = vertical interval ÷ horizontal horizontal distance (same units); express as 1:n if required.
+Pie-chart sector angle = category value ÷ total value × 360°.
+Mean of 12 monthly mean temperatures = sum of monthly mean temperatures ÷ 12 (simple unweighted annual mean for school exercises).
+Annual temperature range = highest monthly mean temperature − lowest monthly mean temperature.
+Visible trade balance = value of merchandise exports − value of merchandise imports.
+Local solar time difference = longitude difference × 4 minutes per degree; add eastward and subtract westward.
+APPENDIX B: Concise Geography Glossary
+Afforestation: establishing trees on land where forest was absent for an extended period.
+Aquaculture: farming aquatic organisms under managed conditions.
+Bearing: angle measured clockwise from north.
+Climate: long-term statistics and patterns of weather.
+Contour: line joining points of equal elevation.
+Crust: outermost solid geological layer of Earth.
+Demography: statistical study of human populations.
+Drainage basin: land area from which water drains to a common outlet.
+Erosion: detachment and transport of soil or rock by agents such as water or wind.
+Estuary: coastal water body where river water mixes with seawater.
+Gradient: rate of vertical change relative to horizontal distance.
+Latitude: angular distance north or south of the Equator.
+Longitude: angular distance east or west of the Prime Meridian.
+Migration: movement involving a change in usual place of residence.
+Natural increase: births minus deaths, excluding migration.
+Population density: average population per unit area.
+Relief: variations in the height and shape of land.
+Settlement: place where people live and carry out activities.
+Soil profile: vertical section showing soil horizons.
+Urbanisation: increasing share of population living in urban areas.
+Weather: atmospheric conditions at a place and time.
+Weathering: breakdown or alteration of rock in place.
+APPENDIX C: Illustration Captions And Drawing Directions
+Figure 2.1 Solar System: Sun and eight planets in correct order. State that planet sizes and separations are schematic, not to scale.
+Figure 2.2 Earth's movements: rotation arrow west to east; orbit and axis tilt of approximately 23.5°.
+Figure 3.1 Compass bearings: N 000°, E 090°, S 180°, W 270° and intercardinal directions.
+Figure 3.2 Contours and profile: closed increasing contours for hill; identical labelled points on contour plan and cross-profile.
+Figure 4.1 Rock cycle: show cooling, weathering, deposition, compaction/cementation, metamorphism and melting as arrows.
+Figure 6.1 Climate graph: rainfall bars and temperature line, both with units and 12 months.
+Figure 7.1 Soil horizons: O, A, B, C, R with a note that some profiles lack clearly developed horizons.
+Figure 8.1 Population pyramid: bars to left and right for sex categories, 5-year age groups on vertical axis.
+Figure 9.1 Settlement patterns: nucleated, linear and dispersed using small schematic house symbols.
+Figure 15.1 Nigeria outline map: neighbouring countries, coastline, Niger and Benue rivers, Jos Plateau, key cities; verify locations against an atlas before printing.

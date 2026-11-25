@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="650" viewBox="0 0 1050 650" role="img" aria-labelledby="title desc">
+  <title id="title">Rain-day count ranges reported for broad parts of Nigeria in 2025</title>
+  <desc id="desc">A range plot shows 30 to 55 rain days in Oyo, Kwara and the extreme north; 55 to 105 days across a group of central states; and 130 to 180 days in southern parts. Data are reported by NiMet for 2025 and are not climate normals.</desc>
+  <defs><style>.title{font:700 29px Arial,sans-serif;fill:#10283f;text-anchor:middle}.axis{stroke:#203b50;stroke-width:3}.grid{stroke:#d4dee6;stroke-width:1.5}.tick{font:17px Arial,sans-serif;fill:#314b61;text-anchor:end}.lab{font:20px Arial,sans-serif;fill:#203b50;text-anchor:middle}.value{font:700 19px Arial,sans-serif;fill:#18324b;text-anchor:middle}.range{stroke:#2784a3;stroke-width:28;stroke-linecap:round}.cap{stroke:#145d79;stroke-width:5}.note{font:17px Arial,sans-serif;fill:#34495e;text-anchor:middle}</style></defs>
+  <rect width="1050" height="650" fill="#fff"/><text x="525" y="45" class="title">Reported rain-day ranges across broad parts of Nigeria, 2025</text>
+  <text x="42" y="328" class="title" transform="rotate(-90 42 328)" style="font-size:20px">Rain days (count)</text>
+  <g class="grid"><line x1="140" y1="530" x2="975" y2="530"/><line x1="140" y1="430" x2="975" y2="430"/><line x1="140" y1="330" x2="975" y2="330"/><line x1="140" y1="230" x2="975" y2="230"/><line x1="140" y1="130" x2="975" y2="130"/></g>
+  <line x1="140" y1="130" x2="140" y2="530" class="axis"/><line x1="140" y1="530" x2="975" y2="530" class="axis"/>
+  <g class="tick"><text x="126" y="536">0</text><text x="126" y="436">50</text><text x="126" y="336">100</text><text x="126" y="236">150</text><text x="126" y="136">200</text></g>
+  <!-- Position uses y = 530 - 2 * rain-day count. -->
+  <g><line x1="300" y1="470" x2="300" y2="420" class="range"/><line x1="281" y1="470" x2="319" y2="470" class="cap"/><line x1="281" y1="420" x2="319" y2="420" class="cap"/><text x="300" y="397" class="value">30–55</text>
+    <line x1="555" y1="420" x2="555" y2="320" class="range"/><line x1="536" y1="420" x2="574" y2="420" class="cap"/><line x1="536" y1="320" x2="574" y2="320" class="cap"/><text x="555" y="297" class="value">55–105</text>
+    <line x1="810" y1="270" x2="810" y2="170" class="range"/><line x1="791" y1="270" x2="829" y2="270" class="cap"/><line x1="791" y1="170" x2="829" y2="170" class="cap"/><text x="810" y="147" class="value">130–180</text></g>
+  <text x="300" y="570" class="lab">Oyo, Kwara and</text><text x="300" y="596" class="lab">extreme north</text>
+  <text x="555" y="570" class="lab">Group of central</text><text x="555" y="596" class="lab">states</text>
+  <text x="810" y="570" class="lab">Southern</text><text x="810" y="596" class="lab">parts</text>
+  <text x="525" y="632" class="note">Source: NiMet, State of the Climate in Nigeria 2025, section 1.3.3. Bands are reported ranges, not individual station values.</text>
+</svg>

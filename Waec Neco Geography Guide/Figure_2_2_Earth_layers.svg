@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="title desc">
+  <title id="title">Cross-section of Earth's internal layers</title>
+  <desc id="desc">Concentric cross-section labels the thin crust, solid mantle, liquid outer core and solid inner core. The diagram is schematic and not to scale.</desc>
+  <defs><style>
+    .title{font:700 32px Arial,sans-serif;fill:#10283f}.label{font:22px Arial,sans-serif;fill:#162f46}.sub{font:18px Arial,sans-serif;fill:#34495e}.leader{stroke:#243b53;stroke-width:3;fill:none}.dot{fill:#243b53}
+  </style></defs>
+  <rect width="1000" height="680" fill="#fff"/>
+  <text x="500" y="52" class="title" text-anchor="middle">Earth's internal structure (schematic)</text>
+  <circle cx="345" cy="355" r="225" fill="#7b392d" stroke="#40251f" stroke-width="7"/>
+  <circle cx="345" cy="355" r="220" fill="#df8c4c"/>
+  <circle cx="345" cy="355" r="130" fill="#f3c45b"/>
+  <circle cx="345" cy="355" r="74" fill="#d66446"/>
+  <circle cx="345" cy="355" r="32" fill="#f4e5a2" stroke="#704b2d" stroke-width="3"/>
+  <path d="M340 130 L575 140 L575 115" class="leader"/><circle cx="340" cy="130" r="5" class="dot"/>
+  <text x="595" y="121" class="label">Crust</text><text x="595" y="148" class="sub">thin, rigid outer layer</text>
+  <path d="M440 224 L575 215 L575 205" class="leader"/><circle cx="440" cy="224" r="5" class="dot"/>
+  <text x="595" y="207" class="label">Mantle</text><text x="595" y="234" class="sub">mostly solid; deforms slowly</text>
+  <path d="M414 321 L575 310 L575 295" class="leader"/><circle cx="414" cy="321" r="5" class="dot"/>
+  <text x="595" y="297" class="label">Outer core</text><text x="595" y="324" class="sub">liquid, mainly iron-rich metal</text>
+  <path d="M370 355 L575 395 L575 390" class="leader"/><circle cx="370" cy="355" r="5" class="dot"/>
+  <text x="595" y="392" class="label">Inner core</text><text x="595" y="419" class="sub">solid under immense pressure</text>
+  <text x="500" y="615" class="sub" text-anchor="middle">Layer widths are exaggerated; this cross-section is not drawn to scale.</text>
+</svg>

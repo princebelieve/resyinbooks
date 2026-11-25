@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470">
+<rect width="100%" height="100%" fill="#fff"/><style>text{font-family:Arial,sans-serif;fill:#193246}.title{font-size:22px;font-weight:bold}.head{font-size:17px;font-weight:bold}.label{font-size:14px}.node{fill:#eaf0d9;stroke:#364e60;stroke-width:2}.route{stroke:#3a7293;stroke-width:5;fill:none}.rail{stroke:#9a6132;stroke-width:4;stroke-dasharray:10 6;fill:none}.water{stroke:#268fa9;stroke-width:6;fill:none}.link{stroke:#697984;stroke-width:2;stroke-dasharray:4 5;fill:none}</style>
+<text x="480" y="32" text-anchor="middle" class="title">Illustrative multimodal transport network</text>
+<rect class="node" x="35" y="175" width="180" height="100" rx="18"/><text x="125" y="214" text-anchor="middle" class="head">Farm area</text><text x="125" y="240" text-anchor="middle" class="label">Produce collection</text>
+<rect class="node" x="305" y="175" width="180" height="100" rx="18"/><text x="395" y="214" text-anchor="middle" class="head">Town node</text><text x="395" y="240" text-anchor="middle" class="label">Market • road • station</text>
+<rect class="node" x="585" y="175" width="160" height="100" rx="18"/><text x="665" y="214" text-anchor="middle" class="head">City</text><text x="665" y="240" text-anchor="middle" class="label">Distribution centre</text>
+<rect class="node" x="795" y="175" width="130" height="100" rx="18"/><text x="860" y="214" text-anchor="middle" class="head">Port</text><text x="860" y="240" text-anchor="middle" class="label">Ship terminal</text>
+<path class="route" d="M215 195H305 M485 195H585 M745 195H795"/><text x="260" y="180" text-anchor="middle" class="label">Road</text><text x="535" y="180" text-anchor="middle" class="label">Road / rail</text><text x="770" y="180" text-anchor="middle" class="label">Road / rail</text>
+<path class="rail" d="M215 255H305 M485 255H585 M745 255H795"/><text x="536" y="294" text-anchor="middle" class="label">Rail corridors link selected nodes; access and transfer are still needed.</text>
+<path class="water" d="M850 320 C750 370 600 370 500 340"/><text x="678" y="388" text-anchor="middle" class="label">Maritime shipping from port (schematic)</text>
+<path class="link" d="M125 115H860"/><text x="490" y="105" text-anchor="middle" class="label">Information links coordinate orders, schedules and handling across the chain</text>
+<text x="480" y="440" text-anchor="middle" class="label">Conceptual only: no geographic route, scale, timetable or Nigerian service is represented.</text>
+</svg>
