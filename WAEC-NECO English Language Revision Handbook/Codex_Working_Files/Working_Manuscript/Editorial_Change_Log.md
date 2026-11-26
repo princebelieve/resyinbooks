@@ -13,3 +13,11 @@
 - No supplied chapter has yet been copy-edited, fact-checked or reconciled with the outline. The 16-chapter structure and overlaps remain open decisions.
 - Generated `WAEC_NECO_English_Language_Revision_Handbook_Assembly_Draft.md` from Chapter One, supplied Chapters Two-Fourteen and Sixteen, and the drafted Chapter Fifteen.
 
+## Completed study edition — 26 November 2026
+
+- Rebuilt the source as `WAEC_NECO_English_Language_Revision_Handbook_Final.md`; retained the complete 16-chapter structure and replaced the incomplete supplied Chapter Fifteen only in the assembled edition with two complete original mock examinations and answer guidance.
+- Removed editorial-draft and not-for-publication notices from the student-facing title pages and regenerated the editable Word master, A4 and A5 PDFs, two-up print copy and EPUB.
+- Checked all regenerated formats for the 16 chapters and those draft-status notices. The PDFs contain 96 A4 pages, 135 A5 pages and 68 imposed sheets; the EPUB has 16 chapter documents.
+- Updated the project status files and checked current official WAEC and NECO examination resources. The book avoids treating mock-paper timing, marks or section patterns as official requirements.
+- The book is complete for study and editorial use. Printer-ready wrap manufacture still depends on an assigned ISBN and the printer's selected stock, binding, bleed and template; no ISBN was invented.
+

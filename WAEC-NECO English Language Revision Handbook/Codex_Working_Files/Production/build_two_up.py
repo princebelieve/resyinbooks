@@ -11,8 +11,8 @@ REPOSITORY = PROJECT.parent
 sys.path.insert(0, str(REPOSITORY / "Serenity and Tranquillity" / "Codex_Working_Files" / ".python_libs"))
 import fitz  # noqa: E402
 
-SOURCE = PROJECT / "For_Professor" / "WAEC_NECO_English_Language_Revision_Handbook_Review_Draft_A5.pdf"
-OUTPUT = PROJECT / "For_Professor" / "WAEC_NECO_English_Language_Revision_Handbook_Two_Up_Review.pdf"
+SOURCE = PROJECT / "For_Professor" / "WAEC_NECO_English_Language_Revision_Handbook_Final_A5.pdf"
+OUTPUT = PROJECT / "For_Professor" / "WAEC_NECO_English_Language_Revision_Handbook_Final_Two_Up.pdf"
 
 source = fitz.open(SOURCE)
 imposed = fitz.open()

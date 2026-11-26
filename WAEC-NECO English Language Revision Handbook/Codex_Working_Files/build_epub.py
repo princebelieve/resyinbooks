@@ -10,14 +10,14 @@ import zipfile
 
 BASE = Path(__file__).resolve().parent
 PROJECT = BASE.parent
-MASTER = BASE / "Working_Manuscript" / "WAEC_NECO_English_Language_Revision_Handbook_Assembly_Draft.md"
+MASTER = BASE / "Working_Manuscript" / "WAEC_NECO_English_Language_Revision_Handbook_Final.md"
 DELIVERY = PROJECT / "For_Professor"
 TITLE = "The Complete WAEC/NECO English Language Revision Handbook"
 AUTHOR = "Prof. Johnson Agharese Egonmwan"
 IDENTIFIER = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, TITLE + "|" + AUTHOR))
 CHAPTER_NAMES = "One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen".split()
 CHAPTER_RE = re.compile(r"^(?:# )?Chapter (" + "|".join(CHAPTER_NAMES) + r")\s*$")
-OUTPUT = DELIVERY / "The_Complete_WAEC_NECO_English_Language_Revision_Handbook.epub"
+OUTPUT = DELIVERY / "The_Complete_WAEC_NECO_English_Language_Revision_Handbook_Final.epub"
 
 
 def slug(value: str) -> str:

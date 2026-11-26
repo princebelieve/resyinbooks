@@ -1,0 +1,8 @@
+Paperback full-wrap specification
+Trim: 6 x 9 in
+Page count: 108
+Interior: black ink, white paper
+Spine: 0.24322 in (pages x 0.002252 in)
+Bleed: 0.125 in each outside edge
+Full cover: 12.49322 x 9.250 in
+Reference artwork: supplied 1536 x 1024 PNG; composition, author panel, publisher imprint and supplied ISBN retained. Author credential wording is Doctor (Stress Management). Portrait replaced with publisher-supplied photo; biography updated using online author and library records.

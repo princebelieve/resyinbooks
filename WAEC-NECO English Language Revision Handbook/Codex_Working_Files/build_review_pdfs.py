@@ -10,7 +10,7 @@ import tempfile
 
 BASE = Path(__file__).resolve().parent
 PROJECT = BASE.parent
-MANUSCRIPT = BASE / "Working_Manuscript" / "WAEC_NECO_English_Language_Revision_Handbook_Assembly_Draft.md"
+MANUSCRIPT = BASE / "Working_Manuscript" / "WAEC_NECO_English_Language_Revision_Handbook_Final.md"
 PRODUCTION = BASE / "Production"
 DELIVERY = PROJECT / "For_Professor"
 CHROME = Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe")
@@ -54,8 +54,7 @@ def make_html(page_numbers: dict[str, dict[str, int]] | None = None) -> tuple[st
     out.append('<section class="title-page"><div class="kicker">THE COMPLETE WAEC / NECO</div>'
                '<h1>English Language<br>Revision Handbook</h1>'
                '<p class="author">Prof. Johnson Agharese Egonmwan</p>'
-               '<p class="draft">Editorial review draft<br>Not for publication</p>'
-               '<p class="notice">Working manuscript. Final title, imprint, ISBN, exam claims and contents require approval.</p></section>')
+               '<p class="notice">A complete study and practice handbook for senior secondary candidates</p></section>')
     out.append('<section class="contents"><h1>Contents</h1><div class="contents-list">')
     for chapter, title, slug in chapters:
         out.append(f'<div class="contents-row" data-slug="{slug}"><a href="#{slug}"><span class="toc-label">{escape(chapter)}: {escape(title)}</span><span class="toc-leader"></span><span class="toc-page"></span></a></div>')
@@ -138,7 +137,7 @@ def make_html(page_numbers: dict[str, dict[str, int]] | None = None) -> tuple[st
     body = "\n".join(out)
 
     def document(trim: str, font_size: str, margins: str) -> str:
-        title = "The Complete WAEC/NECO English Language Revision Handbook - Editorial Review Draft"
+        title = "The Complete WAEC/NECO English Language Revision Handbook"
         css = f'''<style>
 @page {{ size:{trim}; margin:{margins}; @bottom-center {{ content:counter(page); font:9pt Georgia,serif; color:#173f35; }} }}
 * {{ box-sizing:border-box; }}
@@ -240,8 +239,8 @@ with tempfile.TemporaryDirectory(prefix="waec-toc-pages-") as temp_dir:
     for pass_number in range(3):
         stable = True
         for trim, html in zip(("A5", "A4"), make_html(page_numbers)):
-            html_file = PRODUCTION / f"WAEC_NECO_English_Language_Review_Draft_{trim}.html"
-            pdf_file = DELIVERY / f"WAEC_NECO_English_Language_Revision_Handbook_Review_Draft_{trim}.pdf"
+            html_file = PRODUCTION / f"WAEC_NECO_English_Language_Final_{trim}.html"
+            pdf_file = DELIVERY / f"WAEC_NECO_English_Language_Revision_Handbook_Final_{trim}.pdf"
             html_file.write_text(html, encoding="utf-8")
             render(html_file, pdf_file)
             actual = locate_chapters(pdf_file)

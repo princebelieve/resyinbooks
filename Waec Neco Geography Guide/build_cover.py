@@ -95,6 +95,9 @@ def main():
 <text x="896" y="821" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">GEOGRAPHY</text>
 <text x="896" y="841" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">REVISION</text>
 <text x="896" y="861" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">&amp; PRACTICE</text>
+<!-- Apply the publisher's requested author credential wording. -->
+<rect x="1040" y="900" width="345" height="31" fill="#005025"/>
+<text x="1212" y="922" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#F2C51A">Doctor (Stress Management)</text>
 <rect x="1205" y="936" width="158" height="60" fill="#005025"/>
 <text x="1284" y="960" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#FFFFFF">Original Practice</text>
 <text x="1284" y="977" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#FFFFFF">&amp; Model Answers</text>
@@ -104,7 +107,7 @@ def main():
     Path("Revision_Handbook_Full_Wrap_Cover.svg").write_text(svg, encoding="utf-8")
     cover_html = f'''<!DOCTYPE html><html><head><meta charset="utf-8"><style>@page{{size:{width:.5f}in {height:.3f}in;margin:0}}html,body{{margin:0;padding:0;width:{width:.5f}in;height:{height:.3f}in;overflow:hidden}}img{{display:block;width:{width:.5f}in;height:{height:.3f}in}}</style></head><body><img src="Revision_Handbook_Full_Wrap_Cover.svg" alt="Full wrap paperback cover"/></body></html>'''
     Path("Revision_Handbook_Cover_Print.html").write_text(cover_html, encoding="utf-8")
-    info = (f"Paperback full-wrap specification\nTrim: 6 x 9 in\nPage count: {pages}\nInterior: black ink, white paper\nSpine: {spine:.5f} in (pages x {SPINE_PER_PAGE} in)\nBleed: {BLEED:.3f} in each outside edge\nFull cover: {width:.5f} x {height:.3f} in\nReference artwork: supplied 1536 x 1024 PNG; composition, author panel, supplied credentials, publisher imprint and ISBN retained. Portrait replaced with publisher-supplied photo; biography updated using online author and library records.\n")
+    info = (f"Paperback full-wrap specification\nTrim: 6 x 9 in\nPage count: {pages}\nInterior: black ink, white paper\nSpine: {spine:.5f} in (pages x {SPINE_PER_PAGE} in)\nBleed: {BLEED:.3f} in each outside edge\nFull cover: {width:.5f} x {height:.3f} in\nReference artwork: supplied 1536 x 1024 PNG; composition, author panel, publisher imprint and supplied ISBN retained. Author credential wording is Doctor (Stress Management). Portrait replaced with publisher-supplied photo; biography updated using online author and library records.\n")
     Path("COVER_SPECIFICATION.txt").write_text(info, encoding="utf-8")
     print(info, end="")
 

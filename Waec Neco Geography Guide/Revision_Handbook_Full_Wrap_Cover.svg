@@ -51,6 +51,9 @@
 <text x="896" y="821" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">GEOGRAPHY</text>
 <text x="896" y="841" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">REVISION</text>
 <text x="896" y="861" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">&amp; PRACTICE</text>
+<!-- Apply the publisher's requested author credential wording. -->
+<rect x="1040" y="900" width="345" height="31" fill="#005025"/>
+<text x="1212" y="922" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#F2C51A">Doctor (Stress Management)</text>
 <rect x="1205" y="936" width="158" height="60" fill="#005025"/>
 <text x="1284" y="960" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#FFFFFF">Original Practice</text>
 <text x="1284" y="977" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#FFFFFF">&amp; Model Answers</text>

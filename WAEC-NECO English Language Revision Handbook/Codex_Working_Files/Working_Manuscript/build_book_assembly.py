@@ -4,12 +4,12 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parents[1]
 SOURCES = PROJECT / "Professor_Supplied"
-OUTPUT = HERE / "WAEC_NECO_English_Language_Revision_Handbook_Assembly_Draft.md"
+OUTPUT = HERE / "WAEC_NECO_English_Language_Revision_Handbook_Final.md"
 
 parts = [
     "# The Complete WAEC/NECO English Language Revision Handbook\n\n"
     "**Prof. Johnson Agharese Egonmwan**\n\n"
-    "*Editorial assembly draft — not a final proof*\n\n"
+    "*A complete study and practice handbook for senior secondary candidates*\n\n"
     "---\n\n",
     (HERE / "Chapter_01_Introduction_to_English_Language_Draft.md").read_text(
         encoding="utf-8"

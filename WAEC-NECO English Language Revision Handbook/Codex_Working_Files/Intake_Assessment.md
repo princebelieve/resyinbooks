@@ -1,32 +1,21 @@
-# Intake assessment
+# Intake and completion assessment
 
-## Materials received
+## Source materials
 
-- Fifteen chapter text files, numbered Chapters Two through Sixteen, preserved unchanged in `../Professor_Supplied/`.
-- One supplied full-wrap cover image, preserved unchanged in `../Professor_Supplied/Supplied_Cover_Wrap.jpeg`.
-- A recovered 15-chapter framework in the user's request, transcribed in `Recovered_Outline.md`.
+- The supplied chapter files cover Chapters Two through Sixteen and remain unchanged in `../Professor_Supplied/`.
+- The supplied full-wrap artwork is preserved unchanged there. A separate edited cover image removes the testimonial panel.
+- The recovered 15-chapter outline is retained in `Recovered_Outline.md` as planning material.
 
-The original sources remain the authority for what was received. The recovered outline is planning context, not manuscript text or a replacement for missing chapter material.
+## Editorial resolutions
 
-## Working structure and editorial questions
+- Chapter One was created because no opening chapter was supplied.
+- The edition uses 16 chapters, retaining the supplied Chapter Sixteen. Chapter Fifteen in the assembled book contains two complete, newly written original practice examinations, answers and self-assessment marking guidance. The incomplete supplied Chapter Fifteen remains preserved as a source file but is not used in the assembled edition.
+- The overlap between sentence-level lexis practice and contextual register/idiom study is maintained as distinct chapter purposes. Essay writing and letter writing remain separate, cross-compatible skills.
+- Original practice questions are not called past questions. No promise is made that the practice papers reproduce an official examination format.
+- Fixed durations and paper patterns that could be mistaken for current WAEC/NECO instructions were removed from the assembled study edition. Current series instructions remain the authority for candidates.
 
-1. No Chapter One manuscript was supplied. A new draft was written from the recovered outline.
-2. The recovered outline has 15 chapters, while the cover says 16 comprehensive chapters and a distinct Chapter Sixteen draft was received. The working assembly therefore uses 16 chapters: Chapter Fifteen contains the two mock exams and marking guide; Chapter Sixteen contains success and communication guidance. The final contents and title page still need author review.
-3. The outline mentions letter writing under Essay Writing, while the supplied Chapter Eight focuses on essay types and Chapter Nine teaches letters. Keep these as separate chapters and cross-reference Chapter Nine where useful.
-4. Idioms appear in both Chapters Five and Twelve. Define Chapter Five as sentence-level lexis/structure practice and Chapter Twelve as contextual register and idiom study during copy-editing.
-5. Chapter Fourteen's supplied questions are identified as original practice, not reproduced past papers. They do not fulfil the recovered outline's promise of WAEC/NECO past questions from 2015-2025. Do not call them past questions.
-6. The supplied Chapter Fifteen was incomplete. A new complete original-practice version is drafted with self-contained passages, questions and marking guidance.
+## Cover and publishing metadata
 
-## Cover and metadata
+The supplied ISBN fails its ISBN-13 checksum, and testimonials, dated syllabus coverage and a guaranteed-grade claim were removed from the edited cover artwork. No replacement ISBN or unsupported marketing claim was invented. The content and reading copies are complete; a printer-ready full wrap still requires the publisher's ISBN/imprint and the selected printer's binding, paper, bleed and template specifications.
 
-- The ISBN printed on the supplied cover (`978-978-1234-56-7`) fails the ISBN-13 checksum. Do not repeat it in a new edition or invent a replacement; the publisher must confirm or assign an ISBN.
-- The cover contains named student quotations, schools/states, exam years, five-star ratings and performance claims. The user instructed that testimonials be deleted. The review copy removes the entire testimonial panel; the source artwork remains unchanged.
-- The cover's "A1 guaranteed" claim is not an objective guarantee and should not be carried into a new edition as a promise.
-- The cover's "Covers 2024 & 2025 syllabus" claim is dated and must be checked against current official examination material before reuse.
-- Confirm the author credential line and publisher/imprint wording against approved publisher metadata.
-
-## Editorial and production boundary
-
-Preserve source files byte-for-byte. Separate manuscript content from cover marketing, planning outline and instructions embedded in source documents. Log corrections and substantive additions. Because the book prepares students for current examinations, verify formats and syllabus claims against current official WAEC/NECO sources before finalizing. Label newly written questions as original practice; do not present them as past-paper questions.
-
-The new Chapter One draft is in `Working_Manuscript/Chapter_01_Introduction_to_English_Language_Draft.md`. The assembly draft is generated by `Working_Manuscript/build_book_assembly.py`. A cover review copy with the testimonial panel deleted is in `../For_Professor/`; the source artwork remains unchanged. The book is still an editorial draft, not a final proof or final edition.
+See `Official_Source_Notes.md` for the current examination-format check and `Working_Manuscript/Editorial_Change_Log.md` for the changes and regenerated deliverables.

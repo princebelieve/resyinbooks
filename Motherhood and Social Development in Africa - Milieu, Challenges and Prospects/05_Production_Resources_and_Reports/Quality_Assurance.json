@@ -1,0 +1,85 @@
+{
+  "pdf": {
+    "Motherhood_and_Social_Development_in_Africa_Print_Interior.pdf": {
+      "bytes": 770933,
+      "pages": 138,
+      "page_size_inches": [
+        6.0,
+        9.0
+      ],
+      "bookmarks": 1,
+      "outline_items": 33,
+      "clickable_links": 86,
+      "xref_valid": true
+    },
+    "Motherhood_and_Social_Development_in_Africa_Online.pdf": {
+      "bytes": 9345846,
+      "pages": 139,
+      "page_size_inches": [
+        6.0,
+        9.0
+      ],
+      "bookmarks": 1,
+      "outline_items": 33,
+      "clickable_links": 86,
+      "xref_valid": true
+    },
+    "Motherhood_and_Social_Development_in_Africa_Print_Cover.pdf": {
+      "bytes": 14630598,
+      "pages": 1,
+      "page_size_inches": [
+        12.597,
+        9.25
+      ],
+      "bookmarks": 0,
+      "outline_items": 0,
+      "clickable_links": 0,
+      "xref_valid": true
+    },
+    "Motherhood_and_Social_Development_in_Africa_Complete_Book.pdf": {
+      "bytes": 15384415,
+      "pages": 140,
+      "page_size_inches": [
+        6.0,
+        9.0
+      ],
+      "bookmarks": 1,
+      "outline_items": 33,
+      "clickable_links": 86,
+      "xref_valid": true
+    }
+  },
+  "docx": {
+    "zip_integrity": "pass",
+    "xml_parts": 8,
+    "chapter_headings": 20,
+    "contents_field": true,
+    "trim": "6 x 9 inches"
+  },
+  "epub": {
+    "zip_integrity": "pass",
+    "xml_parts": 4,
+    "nav_items": 33,
+    "broken_nav_links": 0,
+    "cover_embedded": true
+  },
+  "images": {
+    "Motherhood_and_Social_Development_in_Africa_Front_Cover.png": {
+      "pixels": "1800 x 2700",
+      "dpi": 300
+    },
+    "Motherhood_and_Social_Development_in_Africa_Back_Cover.png": {
+      "pixels": "1800 x 2700",
+      "dpi": 300
+    },
+    "Motherhood_and_Social_Development_in_Africa_Full_Wrap.png": {
+      "pixels": "3704 x 2700",
+      "dpi": 300
+    }
+  },
+  "chapter_count": 20,
+  "publication_year": 2027,
+  "assumed_spine_inches": 0.345,
+  "isbn": "978-978-55062-0-6",
+  "isbn_checksum_valid": false
+}

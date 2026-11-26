@@ -155,7 +155,11 @@ if cover.exists():
     check("Cover PDF contains one high-resolution full-wrap image",len(re.findall(r"/Subtype\s*/Image",s))==1 and image_ok,(f"{image.group(1)}x{image.group(2)} px" if image else "image dictionary missing"))
     check("Cover artwork raster resolution is at least 300 ppi",dpi_ok,(f"{dpi_x:.2f} x {dpi_y:.2f} ppi" if image else "unavailable"))
 if svg_cover.exists():
-    try:ET.parse(svg_cover); check("Editable full-wrap SVG cover parses",True)
+    try:
+        cover_root=ET.parse(svg_cover).getroot()
+        cover_text="".join(node.text or "" for node in cover_root.iter() if node.tag.endswith("text"))
+        check("Editable full-wrap SVG cover parses",True)
+        check("Paperback cover uses requested author credential", "Doctor (Stress Management)" in cover_text)
     except Exception as exc:check("Editable full-wrap SVG cover parses",False,str(exc))
 
 toc_map=Path("TOC_PAGE_MAP_PDF.json")

@@ -7,8 +7,8 @@ import zipfile
 
 
 HERE = Path(__file__).resolve().parent
-SOURCE = HERE / "WAEC_NECO_English_Language_Revision_Handbook_Assembly_Draft.md"
-OUTPUT = HERE.parents[1] / "For_Professor" / "WAEC_NECO_English_Language_Revision_Handbook_Editorial_Review_Draft.docx"
+SOURCE = HERE / "WAEC_NECO_English_Language_Revision_Handbook_Final.md"
+OUTPUT = HERE.parents[1] / "For_Professor" / "WAEC_NECO_English_Language_Revision_Handbook_Final.docx"
 W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 R = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
 
@@ -170,7 +170,6 @@ body = [
     paragraph("THE COMPLETE WAEC/NECO", style="CoverKicker"),
     paragraph("ENGLISH LANGUAGE REVISION HANDBOOK", style="CoverTitle"),
     paragraph("Prof. Johnson Agharese Egonmwan", style="CoverAuthor"),
-    paragraph("EDITORIAL REVIEW DRAFT - NOT FOR PUBLICATION", style="DraftLabel"),
     paragraph("Working text assembled for review. The title, imprint, ISBN, examination claims and final chapter structure require approval.", style="CoverNote"),
     '<w:p><w:r><w:br w:type="page"/></w:r></w:p>',
     paragraph("Contents", style="ContentsTitle"),

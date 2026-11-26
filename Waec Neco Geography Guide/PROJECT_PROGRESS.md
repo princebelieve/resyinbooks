@@ -1,10 +1,10 @@
 # Project progress — Revision Handbook for WAEC/NECO Geography
 
-**Project state:** In progress; not publication-ready.  
-**Working author credit:** Prof. Johnson Agharese Egonmwan — subject to publication authorisation.  
+**Project state:** Deliverables built and checked; exact NECO syllabus crosswalk remains pending because the official syllabus is not available in the project materials.  
+**Author credit:** Prof. Johnson Agharese Egonmwan. Paperback credential wording: Doctor (Stress Management), as instructed by the user.
 **Baseline manuscript:** `WAEC_NECO_Geography_Expanded_18_Chapter_Manuscript.docx` (18 chapters; 13,280 extracted words; 717 non-empty paragraphs).  
 **Baseline companion files:** `WAEC_NECO_Geography_Expanded_18_Chapter_Manuscript.pdf` and a PNG cover image.  
-**Last update:** 23 November 2026.
+**Last update:** 25 November 2026.
 
 ## Work completed
 
@@ -214,3 +214,12 @@
 
 - The user confirmed that the NECO Geography syllabus could not be downloaded because it is not free and that they do not have a copy. This confirms the missing official syllabus is a source-access issue, not a failed project search. Continue using the completed official WAEC crosswalk; do not represent the exact NECO crosswalk as complete or substitute an unofficial list as official evidence.
 - Counted the 18 chapter source files: each has 15-21 original MCQs and ranges from about 1,680 to 3,900 words; all also have at least five structured questions per the DOCX QA.
+
+
+## Cover update - 25 November 2026
+
+- The prior cover preview shown in the project was stale. Rebuilt the full-wrap cover and refreshed the preview, online-store front-cover PNG, cover-first store PDF and EPUB cover image.
+- Replaced the outdated front-cover credential line with the user's exact wording, `Doctor (Stress Management)`. The interior author line contains no PhD claim, so it did not require alteration. Kept the supplied ISBN unchanged and did not test it.
+- Visually checked the refreshed full-wrap preview. Cover dimensions remain 12.49322 x 9.25 inches with a 0.24322-inch spine and 0.125-inch bleed; the refreshed front image is 1801 x 2700 pixels.
+- Re-ran automated delivery validation: 161/161 checks pass, including cover credential, 23 linked contents destinations, 23 bookmarks, all 88 complete reference URLs in print/store PDFs and EPUB, 109-page store PDF order, and DOCX/EPUB package checks.
+- Exact NECO topic crosswalk remains the only board-source verification item pending because the official syllabus is sold separately and the user confirmed they do not have a copy. Official WAEC crosswalk and all requested deliverables are complete.
