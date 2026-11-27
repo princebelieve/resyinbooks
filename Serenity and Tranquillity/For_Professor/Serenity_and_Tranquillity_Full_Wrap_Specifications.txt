@@ -1,0 +1,10 @@
+Paperback full-wrap specification
+Trim: 5.84667 x 8.26833 in (A5 interior)
+Page count: 346
+Paper basis: cream stock, matching the professor-sent 339-page cover
+Spine: 0.86500 in (62.28 pt)
+Bleed: 0.125 in
+Full cover: 12.80944 x 8.51806 in
+ISBN: 978-978-965-123-4
+The existing back cover, spine artwork, barcode and front cover are preserved.
+Reference artwork: Serenity_and_Tranquillity_Full_Wrap_A5_339p_Reference.jpg (339-page professor-sent edition); spine extended for 346 pages.

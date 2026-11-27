@@ -13,4 +13,4 @@ Link destinations are checked after saving the digital PDF. The print and digita
 
 The indexed DOCX contains hidden XE index markers and a native Word INDEX field. Open it in Word, select all, and press F9 to populate its page numbers. Its locators must not be copied from either PDF.
 
-No current full-wrap print cover is available. Obtain the selected printer template and paper/binding specifications before producing one. The two-up PDF is a print spread, not booklet imposition.
+The professor-sent full-wrap cover has been rebuilt for the current 346-page edition. The matching PDF, 300 dpi PNG, SVG and print specification are in `For_Professor`. The two-up PDF is a print spread, not booklet imposition.

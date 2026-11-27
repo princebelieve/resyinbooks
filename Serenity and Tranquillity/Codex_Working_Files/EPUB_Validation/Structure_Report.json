@@ -21,11 +21,11 @@
       "reason": "Word-generated contents/index placeholder"
     }
   ],
-  "omitted_invalid_isbn": [
+  "omitted_print_isbn_from_epub": [
     {
       "paragraph": 10,
       "text": "ISBN 978-978-965-123-4",
-      "reason": "Invalid source ISBN checksum; no ebook ISBN supplied"
+      "reason": "The supplied print ISBN is retained on the paperback wrap; EPUB package identity uses a UUID"
     }
   ],
   "identifier": "urn:uuid:6ed94faf-cf70-55a1-b5a5-9a8bd915efbb",

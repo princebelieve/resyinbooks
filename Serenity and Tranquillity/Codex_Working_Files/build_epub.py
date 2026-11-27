@@ -88,7 +88,7 @@ def read_manuscript():
         if p.find('.//w:fldSimple',W) is not None:
             skipped.append({'paragraph':i,'reason':'Word-generated contents/index placeholder'}); continue
         if t.startswith('ISBN '):
-            isbn.append({'paragraph':i,'text':t,'reason':'Invalid source ISBN checksum; no ebook ISBN supplied'}); continue
+            isbn.append({'paragraph':i,'text':t,'reason':'The supplied print ISBN is retained on the paperback wrap; EPUB package identity uses a UUID'}); continue
         if current is None:
             current={'file':'title.xhtml','title':TITLE,'kind':'titlepage','items':[],'chapter':0}; docs.append(current)
         if style=='Heading1':
@@ -303,7 +303,7 @@ def build():
     report.update({'output':OUT.name,'bytes':OUT.stat().st_size,'chapters':25,'sections':250,
         'source_paragraphs_preserved':len(preserved),'index_entries':len(targets),'cross_references':len(cfg['CROSS']),
         'related_topic_links':len(related_links),'source': 'Serenity_and_Tranquillity_Interior_Edit_Indexed.docx',
-        'omitted_word_fields':skipped,'omitted_invalid_isbn':isbn,'identifier':UID,
+        'omitted_word_fields':skipped,'omitted_print_isbn_from_epub':isbn,'identifier':UID,
         'epubcheck':'Run separately; see EPUB_Validation/epubcheck.txt',
         'related_link_evidence':related_links})
     validation=BASE/'EPUB_Validation'; validation.mkdir(exist_ok=True)

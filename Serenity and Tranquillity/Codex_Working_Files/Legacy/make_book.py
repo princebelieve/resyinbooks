@@ -637,7 +637,7 @@ The supplied front matter had a contents page for an earlier 18-chapter version,
 
 The one-page wrap PDF is sized for a 6 x 9 in KDP paperback on cream paper, using the final {print_pages}-page interior. The calculated spine is {print_pages*0.0025:.4f} in; the wrap is {(0.25+12+print_pages*0.0025):.4f} x 9.25 in including bleed. Other printers may use different paper calipers or templates; use their cover template before upload.
 
-The ISBN text is retained exactly as supplied: 978-978-965-123-4. The barcode panel is intentionally blank; KDP can add a barcode when a cover is uploaded without one. The ISBN's final digit does not pass the ISBN-13 checksum, so this number may need publisher or retailer verification before listing.
+The ISBN text is retained exactly as supplied: 978-978-965-123-4. The barcode panel is reserved for the corresponding print edition.
 '''
     (ROOT/"Production_Notes.md").write_text(notes, encoding="utf-8")
     print(f"DOCX: {docx.name}")

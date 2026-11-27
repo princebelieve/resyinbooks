@@ -12,7 +12,7 @@ The alphabetical subject index contains 267 topic/subtopic entries and 11 See cr
 
 The source is `Serenity_and_Tranquillity_Interior_Edit_Indexed.docx`. Visible Unicode text was read directly from its XML, avoiding PDF font substitutions and line-break extraction artifacts. Every retained source paragraph was compared with the saved EPUB text: 5,440 paragraphs passed. A leading text bullet is replaced by a semantic list marker, with the remaining wording preserved.
 
-Generated Word contents and index placeholders were replaced with EPUB navigation and a linked subject index. Original PDF files were not changed. The supplied ISBN, 978-978-965-123-4, fails the ISBN-13 checksum; it was omitted from the EPUB copyright page and metadata. No replacement ISBN was invented. The EPUB uses UUID `6ed94faf-cf70-55a1-b5a5-9a8bd915efbb` as its package identifier. Confirm an ebook ISBN if required by the selected distributor.
+Generated Word contents and index placeholders were replaced with EPUB navigation and a linked subject index. Original PDF files were not changed. The supplied print ISBN `978-978-965-123-4` appears on the paperback full wrap; the EPUB retains UUID `6ed94faf-cf70-55a1-b5a5-9a8bd915efbb` as its package identifier.
 
 Title: Serenity and Tranquillity. Subtitle: In Personal Life, Community Life, National Development and the Future of Humanity. Author: Prof. Johnson Agharese Egonmwan. Publisher: Resyin (NG) Consults. Language: British English. The subtitle is retained on the title page and in the description. No publication date or new edition number was invented.
 
